@@ -1,5 +1,13 @@
 [
  {
+  "title": "From LLM Prototype to Production: Building the System Around the Model",
+  "url": "https://medium.com/@malenezi/from-llm-prototype-to-production-building-the-system-around-the-model-1e7e8d9b7a8c",
+  "date": "November 29, 2026",
+  "source": "Medium",
+  "theme": "practice",
+  "summary": "A field guide to the architecture, patterns, and operating discipline that turn a working demo into a reliable AI product."
+ },
+ {
   "title": "كيف يستخدم أفضل 1% من المستخدمين الذكاء الاصطناعي؟ ست عادات تكشفها دراسة Anthropic",
   "url": "https://www.linkedin.com/pulse/%D9%83%D9%8A%D9%81-%D9%8A%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%A3%D9%81%D8%B6%D9%84-1-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B3%D8%AA-%D8%B9%D8%A7%D8%AF%D8%A7%D8%AA-alenezi-9p4wf/",
   "date": "November 26, 2026",
