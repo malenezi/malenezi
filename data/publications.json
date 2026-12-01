@@ -9,7 +9,7 @@
   "year": 2026,
   "doi": null,
   "url": "https://arxiv.org/abs/2611.23275",
-  "pdf": null
+  "pdf": "https://arxiv.org/pdf/2611.23275"
  },
  {
   "kind": "preprint",
@@ -21,7 +21,7 @@
   "year": 2026,
   "doi": null,
   "url": "https://arxiv.org/abs/2609.32414",
-  "pdf": null
+  "pdf": "https://arxiv.org/pdf/2609.32414"
  },
  {
   "kind": "preprint",
@@ -33,7 +33,7 @@
   "year": 2026,
   "doi": null,
   "url": "https://arxiv.org/abs/2608.17824",
-  "pdf": null
+  "pdf": "https://arxiv.org/pdf/2608.17824"
  },
  {
   "kind": "preprint",
@@ -45,7 +45,7 @@
   "year": 2026,
   "doi": null,
   "url": "https://arxiv.org/abs/2607.29610",
-  "pdf": null
+  "pdf": "https://arxiv.org/pdf/2607.29610"
  },
  {
   "kind": "preprint",
@@ -57,7 +57,7 @@
   "year": 2026,
   "doi": null,
   "url": "https://arxiv.org/abs/2607.16680",
-  "pdf": null
+  "pdf": "https://arxiv.org/pdf/2607.16680"
  },
  {
   "kind": "preprint",
@@ -69,7 +69,7 @@
   "year": 2026,
   "doi": null,
   "url": "https://arxiv.org/abs/2606.28791",
-  "pdf": null
+  "pdf": "https://arxiv.org/pdf/2606.28791"
  },
  {
   "kind": "preprint",
@@ -81,7 +81,7 @@
   "year": 2026,
   "doi": null,
   "url": "https://arxiv.org/abs/2606.12986",
-  "pdf": null
+  "pdf": "https://arxiv.org/pdf/2606.12986"
  },
  {
   "kind": "preprint",
@@ -93,7 +93,7 @@
   "year": 2026,
   "doi": null,
   "url": "https://arxiv.org/abs/2606.03394",
-  "pdf": null
+  "pdf": "https://arxiv.org/pdf/2606.03394"
  },
  {
   "kind": "preprint",
@@ -105,7 +105,7 @@
   "year": 2026,
   "doi": null,
   "url": "https://arxiv.org/abs/2604.10599",
-  "pdf": null
+  "pdf": "https://arxiv.org/pdf/2604.10599"
  },
  {
   "kind": "preprint",
@@ -117,7 +117,7 @@
   "year": 2026,
   "doi": null,
   "url": "https://arxiv.org/abs/2602.10479",
-  "pdf": null
+  "pdf": "https://arxiv.org/pdf/2602.10479"
  },
  {
   "kind": "preprint",
@@ -129,7 +129,7 @@
   "year": 2026,
   "doi": null,
   "url": "https://arxiv.org/abs/2601.03574",
-  "pdf": null
+  "pdf": "https://arxiv.org/pdf/2601.03574"
  },
  {
   "kind": "journal",
@@ -141,7 +141,7 @@
   "year": 2026,
   "doi": "https://doi.org/10.28991/HIJ-2026-07-04-024",
   "url": "https://hightechjournal.org/index.php/HIJ/article/view/2171",
-  "pdf": null
+  "pdf": "https://hightechjournal.org/index.php/HIJ/article/view/2171/414"
  },
  {
   "kind": "journal",
@@ -153,7 +153,7 @@
   "year": 2026,
   "doi": "https://doi.org/10.14716/ijtech.v17i4.8380",
   "url": "https://ijtech.eng.ui.ac.id/article/view/8380",
-  "pdf": null
+  "pdf": "https://ijtech.eng.ui.ac.id/download/article/8380"
  },
  {
   "kind": "journal",
@@ -177,7 +177,7 @@
   "year": 2024,
   "doi": "https://doi.org/10.4018/IJeC.351248",
   "url": null,
-  "pdf": null
+  "pdf": "https://www.igi-global.com/ViewTitle.aspx?TitleId=351248"
  },
  {
   "kind": "journal",
@@ -1029,7 +1029,7 @@
   "year": 2019,
   "doi": "https://doi.org/10.1109/ACCESS.2019.2946776",
   "url": null,
-  "pdf": "pdfs/Sustainable-Security of Web Applications.pdf"
+  "pdf": "pdfs/Sustainable-Security-of-Web-Applications.pdf"
  },
  {
   "kind": "journal",
@@ -1256,7 +1256,7 @@
   "venue": "Journal of Theoretical and Applied Informtion Technology, Vol. 96, No. 14, pp. 4690 - 4699 (2018)",
   "year": 2018,
   "doi": null,
-  "url": null,
+  "url": "https://www.jatit.org/volumes/ninetysix14.php",
   "pdf": "pdfs/30Vol96No14.pdf"
  },
  {
@@ -1472,7 +1472,7 @@
   "venue": "International Journal of Computer Science and Information Security (IJCSIS) Vol.14, No.1 (2016), pp.61-75",
   "year": 2016,
   "doi": null,
-  "url": null,
+  "url": "https://sites.google.com/site/ijcsis/all-volumes-issues/vol-14-special-feb-2016",
   "pdf": "pdfs/IJCSIS.pdf"
  },
  {
@@ -1581,7 +1581,7 @@
   "year": 2024,
   "doi": "https://doi.org/10.3233/ATDE241184",
   "url": null,
-  "pdf": null
+  "pdf": "pdfs/ATDE241184.pdf"
  },
  {
   "kind": "conference",
@@ -1593,7 +1593,7 @@
   "year": 2024,
   "doi": "https://doi.org/10.1145/3651781.3651796",
   "url": null,
-  "pdf": null
+  "pdf": "https://dl.acm.org/doi/pdf/10.1145/3651781.3651796"
  },
  {
   "kind": "conference",
@@ -1641,7 +1641,7 @@
   "year": 2020,
   "doi": "https://doi.org/10.1145/3393822.3432335",
   "url": null,
-  "pdf": null
+  "pdf": "pdfs/3393822.3432335.pdf"
  },
  {
   "kind": "conference",
@@ -1653,7 +1653,7 @@
   "year": 2020,
   "doi": "https://doi.org/10.1145/3396452.3396459",
   "url": null,
-  "pdf": null
+  "pdf": "pdfs/3396452.3396459.pdf"
  },
  {
   "kind": "conference",
