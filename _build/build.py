@@ -760,11 +760,22 @@ def build_index(insights, pubs):
             t=html.escape(p["title"]), a=ICONS["arrow"])
         for p in recent)
 
+    # Open-access PDF for a selected publication, looked up by title in publications.json.
+    pdf_by_title = {p["title"].strip().lower(): p["pdf"] for p in pubs if p.get("pdf")}
+
+    def pub_links(t, u):
+        out = '<a href="%s" rel="noopener" target="_blank">%s</a>' % (
+            u, "DOI" if "doi" in u else "Publisher")
+        pdf = pdf_by_title.get(t.strip().lower())
+        if pdf:
+            out += '<a href="%s" rel="noopener" target="_blank">PDF</a>' % html.escape(pdf, quote=True)
+        return '<p class="pub__links">%s</p>' % out
+
     pub_rows = "".join(
         '<li class="pub"><span class="pub__year">{y}</span><div>'
         '<h3 class="pub__title"><a href="{u}" rel="noopener" target="_blank">{t}</a></h3>'
-        '<p class="pub__meta"><em>{v}</em></p><p class="pub__meta">{n}</p></div></li>'.format(
-            y=y, u=u, t=html.escape(t), v=html.escape(v), n=html.escape(n))
+        '<p class="pub__meta"><em>{v}</em></p><p class="pub__meta">{n}</p>{l}</div></li>'.format(
+            y=y, u=u, t=html.escape(t), v=html.escape(v), n=html.escape(n), l=pub_links(t, u))
         for t, v, y, u, n in SELECTED_PUBS[:4])
 
     links = [("leadership.html", "See the experience record"),
@@ -1160,7 +1171,8 @@ def build_publications(pubs):
     programme = "".join(
         '<li><b>{t}</b><span>{i}</span><p>{d}</p></li>'.format(
             t=t, i='<a href="https://arxiv.org/abs/%s" rel="noopener" target="_blank">%s</a>'
-                   % (i.split(":")[1], i), d=d)
+                   ' · <a href="https://arxiv.org/pdf/%s" rel="noopener" target="_blank">PDF</a>'
+                   % (i.split(":")[1], i, i.split(":")[1]), d=d)
         for t, i, d in RESEARCH_PROGRAMME)
 
     body = page_head(
