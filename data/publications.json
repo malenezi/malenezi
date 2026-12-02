@@ -355,7 +355,7 @@
   "title": "Interoperability for intelligent traffic management systems in smart cities",
   "venue": "International Journal of Electrical and Computer Engineering (IJECE) Vol. 14, No. 2, April 2024, pp. 1864-1874",
   "year": 2024,
-  "doi": "https://doi.org/10.24294/jipd.v8i3.3085",
+  "doi": "https://doi.org/10.11591/ijece.v14i2.pp1864-1874",
   "url": null,
   "pdf": "pdfs/34450-68150-1-PB.pdf"
  },
@@ -919,7 +919,7 @@
   "title": "Test Suites Effectiveness Evolution in Open Source Systems: Empirical Study",
   "venue": "Indonesian Journal of Electrical Engineering and Computer Science, Volume 19, Number 2, pp. 1085 - 1092 March 2020",
   "year": 2020,
-  "doi": "https://doi.org/10.11591/ijeecs.v19.i2.pp1085-1092",
+  "doi": "https://doi.org/10.11591/ijeecs.v19.i2.pp992-999",
   "url": null,
   "pdf": "pdfs/21552-42980-1-PB.pdf"
  },
@@ -1208,7 +1208,7 @@
   "venue": "Journal of Management Information and Decision Sciences, Volume 21, Issue 1, (2018)",
   "year": 2018,
   "doi": null,
-  "url": null,
+  "url": "https://www.scholarscentral.com/articles/292571",
   "pdf": "pdfs/MNEs.pdf"
  },
  {
@@ -1233,7 +1233,7 @@
   "year": 2018,
   "doi": null,
   "url": null,
-  "pdf": null
+  "pdf": "https://www.publishingindia.com/storage/PDFBrochures/5147.pdf"
  },
  {
   "kind": "journal",
@@ -1277,8 +1277,8 @@
   "ref": "J-25",
   "authors": "Muhammad Abdullah, Saad Khan, Mamdouh Alenezi, Khaled Almustafa, and Waheed Iqbal",
   "title": "Application Centric Virtual Machine Placements to Minimize Bandwidth Utilization in Datacenters",
-  "venue": "Intelligent Automation and Soft Computing, 1–14",
-  "year": null,
+  "venue": "Intelligent Automation & Soft Computing, Vol. 26, No. 1 (2020), pp. 13–25",
+  "year": 2020,
   "doi": "https://doi.org/10.31209/2018.100000047",
   "url": null,
   "pdf": "pdfs/VM_Placement_Bandwith_DataCenters.pdf"
@@ -1400,7 +1400,7 @@
   "venue": "International Journal of Computer Science and Information Security (IJCSIS) Vol. 14, No. 10 (2016), pp. 65-78",
   "year": 2016,
   "doi": null,
-  "url": null,
+  "url": "https://sites.google.com/site/ijcsis/all-volumes-issues/vol-14-no-10-oct-2016",
   "pdf": "pdfs/SoftwareArchitectureUnderstandability.pdf"
  },
  {
@@ -1436,7 +1436,7 @@
   "venue": "International Journal of Computer Science and Information Security (IJCSIS) Vol.14, No.7 (2016), pp.12-16",
   "year": 2016,
   "doi": null,
-  "url": null,
+  "url": "https://sites.google.com/site/ijcsis/all-volumes-issues/vol-14-no-7-jul-2016",
   "pdf": "pdfs/30061603-Developer Companion-IJCSIS.pdf"
  },
  {
@@ -1495,7 +1495,7 @@
   "title": "Quality of Open Source Systems from Product Metrics Perspective",
   "venue": "International Journal of Computer Science Issues 12.5 (2015): 143-148",
   "year": 2015,
-  "doi": null,
+  "doi": "https://doi.org/10.48550/arXiv.1511.03194",
   "url": null,
   "pdf": "pdfs/IJCSI-12-5-143-148.pdf"
  },
