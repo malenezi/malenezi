@@ -950,6 +950,26 @@ def page_head(title, lede, eyebrow):
 </section>""".format(e=eyebrow, t=title, l=lede)
 
 
+# "How I lead" — four operating principles on the About page, each tied to a verifiable result.
+PRINCIPLES = [
+    ("Governance is how ambition becomes accountable.",
+     "AI and technology programs fail quietly when nobody owns decisions, standards and evidence. At Tahakom that "
+     "meant enterprise-architecture maturity raised from Level&nbsp;2 to Level&nbsp;4, CMMI Level&nbsp;3 for the AI "
+     "and Advanced Technologies sector, and an AI governance policy approved by the CEO."),
+    ("Measure outcomes, not activity.",
+     "Training completed is not capability built. The Academy&rsquo;s measurement system tracks skills, employment "
+     "and professional impact through 12 core KPIs and an executive scorecard, backed by a verification policy for "
+     "graduate success stories."),
+    ("Design the operating model before the program.",
+     "Integrating the Information Technology Institute meant one operating model, one communication plan and one "
+     "measurement system for 68+ programs before anything was renamed. At Tahakom, an enterprise PMO playbook did "
+     "the same for project delivery."),
+    ("Leave the institution more capable than you found it.",
+     "Accreditation systems, a quality management system, a seven-year strategic plan, a founded college and a "
+     "scholarship for five engineers are all things that keep working after the person who built them has moved on."),
+]
+
+
 def build_about(pubs):
     comps = "".join(
         '<article class="card reveal"><span class="card__num">{n:02d}</span><h3>{t}</h3><p>{d}</p></article>'.format(
@@ -957,6 +977,9 @@ def build_about(pubs):
     edu = "".join(
         '<article class="card reveal"><h3>{d}</h3><p><strong>{s}</strong><br>{p}</p><p>{n}</p></article>'.format(
             d=d, s=s, p=p, n=n) for d, s, p, n in EDUCATION)
+    principles = "".join(
+        '<article class="card reveal"><span class="card__num">{n:02d}</span><h3>{t}</h3><p>{d}</p></article>'.format(
+            n=i + 1, t=t, d=d) for i, (t, d) in enumerate(PRINCIPLES))
 
     c = peer_reviewed(pubs)
 
@@ -984,7 +1007,18 @@ def build_about(pubs):
   </div>
 </section>
 
-<section class="sec sec--tint">
+<section class="sec sec--tint" id="how-i-lead">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">How I lead</span>
+      <h2>Four operating principles, each with evidence behind it.</h2>
+      <p>These are working convictions, not slogans. Each one comes from something that was built and can be checked in the <a href="leadership.html">experience record</a>.</p>
+    </div>
+    <div class="grid grid--2x2">{principles}</div>
+  </div>
+</section>
+
+<section class="sec">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="eyebrow">Executive expertise</span>
@@ -995,7 +1029,7 @@ def build_about(pubs):
   </div>
 </section>
 
-<section class="sec">
+<section class="sec sec--tint">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="eyebrow">Education</span>
@@ -1014,7 +1048,7 @@ def build_about(pubs):
   </div>
 </section>
 
-<section class="sec sec--tint">
+<section class="sec">
   <div class="wrap">
     <div class="callout reveal">
       <h2>Where to go next.</h2>
@@ -1027,7 +1061,7 @@ def build_about(pubs):
     </div>
   </div>
 </section>
-""".format(comps=comps, edu=edu, reviewed=c["reviewed"])
+""".format(comps=comps, edu=edu, principles=principles, reviewed=c["reviewed"])
 
     return shell("about.html", "About — Prof. Mamdouh Alenezi",
                  "The career, executive expertise and academic foundations of Prof. Mamdouh Alenezi: "
