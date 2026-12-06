@@ -442,7 +442,7 @@ RESEARCH_PROGRAMME = [
 NUM_WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six",
              7: "seven", 8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve"}
 
-# Google Scholar, read on 3 Dec 2026: 8,707 citations (8,017 since 2021),
+# Google Scholar, read on 6 Dec 2026: 8,721 citations (8,031 since 2021),
 # h-index 38 (34 since 2021), i10-index 101 (84 since 2021).
 CITATIONS = "8,700+"
 H_INDEX = "38"
