@@ -1,11 +1,11 @@
 /* =====================================================================
    AI Strategy executive reference (/ai-strategy/)
    Page-specific components on top of site.css. Same paper, ink and
-   evergreen accent; the dark bands use a deep evergreen "night".
+   navy accent; the dark bands use a deep navy "night".
    ===================================================================== */
 .aisx{
-  --night:#0a2620;--night-2:#0f332b;--night-line:#1f4a40;
-  --on-night:#e9f1ee;--on-night-2:#b4cbc3;--glow:#9bd8c4;
+  --night:#0d1a32;--night-2:#14264a;--night-line:#26375a;
+  --on-night:#f4f1ea;--on-night-2:#b9c2d3;--glow:#cdb383;
   --ok:#1f7a55;--ok-wash:#ddf1e7;--warn:#a94d16;--warn-wash:#fbe9dc;
 }
 html{scroll-padding-top:calc(var(--nav-h) + 64px)}
@@ -24,7 +24,7 @@ html:not(.ax-js) .ax-panel{margin-bottom:1.2rem}
 
 /* ---------- hero ---------- */
 .ax-hero{
-  background:radial-gradient(1100px 560px at 85% 8%,#17483c 0,transparent 62%),var(--night);
+  background:radial-gradient(1100px 560px at 85% 8%,#1c355e 0,transparent 62%),var(--night);
   color:#fff;padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,6vw,5rem)
 }
 .ax-hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
@@ -44,17 +44,17 @@ html:not(.ax-js) .ax-panel{margin-bottom:1.2rem}
 .ax-byline a,.ax-gap figcaption a{color:var(--glow)}
 .ax-hero :focus-visible,.ax-band.night :focus-visible{outline-color:var(--glow)}
 .ax-gap__row{margin-bottom:20px}
-.ax-gap__lab{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:.98rem;color:#dbe8e3}
+.ax-gap__lab{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:.98rem;color:#dde3ee}
 .ax-gap__lab b{font-family:var(--display);font-size:2.1rem;font-weight:600;color:#fff;line-height:1}
-.ax-gap__track{height:10px;border-radius:6px;background:#143b32;margin-top:8px;overflow:hidden}
-.ax-gap__fill{height:100%;border-radius:6px;background:#5f9c8b;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.ax-gap__track{height:10px;border-radius:6px;background:#172b4e;margin-top:8px;overflow:hidden}
+.ax-gap__fill{height:100%;border-radius:6px;background:#a88b5a;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
 .ax-gap__row:last-of-type .ax-gap__fill{background:var(--glow)}
 .ax-gap__row:last-of-type b{color:var(--glow)}
 .ax-gap figcaption{font-size:.84rem;color:var(--on-night-2);margin-top:18px;max-width:52ch}
 
 /* ---------- in-page navigation ---------- */
 .ax-toc{
-  position:sticky;top:var(--nav-h);z-index:50;background:rgba(251,250,247,.94);
+  position:sticky;top:var(--nav-h);z-index:50;background:rgba(250,248,244,.94);
   backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);
   border-bottom:1px solid var(--line)
 }
@@ -128,7 +128,7 @@ html:not(.ax-js) .ax-panel{margin-bottom:1.2rem}
 .ax-dims{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .ax-dims button{text-align:left;background:var(--night-2);border:1px solid var(--night-line);border-radius:12px;padding:16px;color:var(--on-night);cursor:pointer;min-height:92px;font:inherit;font-size:.97rem;font-weight:600}
 .ax-dims button span{display:block;font-size:.84rem;color:var(--on-night-2);margin-top:4px;font-weight:400}
-.ax-dims button[aria-selected="true"]{border-color:var(--glow);background:#15443a}
+.ax-dims button[aria-selected="true"]{border-color:var(--glow);background:#1a3157}
 .ax-dim{margin-top:18px;background:var(--night-2);border:1px solid var(--night-line);border-radius:16px;padding:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
 .ax-dim h3{grid-column:1/-1;font-size:1.35rem}
 .ax-dim h4{color:var(--glow);margin-bottom:6px}

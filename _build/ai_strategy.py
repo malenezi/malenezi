@@ -406,7 +406,7 @@ def build(B, insights):
       <div>
         <span class="eyebrow">About this reference</span>
         <h2>Prepared by Prof. Mamdouh Alenezi</h2>
-        <p class="ax-lede" style="margin-bottom:1rem">General Manager of the SDAIA Academy and Full Professor of Software Engineering. I build and govern national AI and technology capability institutions, and write on AI strategy, governance and agentic software engineering.</p>
+        <p class="ax-lede" style="margin-bottom:1rem">Former General Manager of the SDAIA Academy and Full Professor of Software Engineering. I build and govern national AI and technology capability institutions, and write on AI strategy, governance and agentic software engineering.</p>
         <p class="ax-note">Evidence last checked in {checked}. Figures are reported as published by their sources; survey results describe respondents, not all organizations. Frameworks marked as the author’s synthesis are professional judgment, not external standards. Nothing here is legal advice.</p>
         <div class="btn-row" style="margin-top:1.4rem">
           <a class="btn btn--solid" href="../contact.html">Discuss your AI strategy {arrow}</a>
@@ -425,7 +425,7 @@ def build(B, insights):
     <div class="grid grid--3">{related}</div>
     <div class="btn-row" style="margin-top:1.6rem">
       <a class="btn btn--ghost" href="../myblog/">All insights {arrow}</a>
-      <a class="btn btn--ghost" href="../publications.html#programme">Research programme {arrow}</a>
+      <a class="btn btn--ghost" href="../publications.html#program">Research program {arrow}</a>
       <a class="btn btn--ghost" href="#top">Back to top</a>
     </div>
   </div>

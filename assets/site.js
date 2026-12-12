@@ -1,4 +1,5 @@
-/* Site behaviour: mobile nav, gentle reveal, publication filtering. */
+/* Site behaviour: navigation, on-this-page links, back to top, gentle reveal,
+   insight filters, publication filtering. */
 (function () {
   "use strict";
 
@@ -22,6 +23,56 @@
         btn.setAttribute("aria-expanded", "false");
         btn.focus();
       }
+    });
+  }
+
+  /* ---- "More" menu: click, Escape, outside click, arrow keys ---- */
+  var more = document.querySelector(".nav-more");
+  if (more) {
+    var mbtn = more.querySelector(".nav-more__btn");
+    var links = Array.prototype.slice.call(more.querySelectorAll(".nav-sub a"));
+    var setMore = function (open) {
+      more.classList.toggle("open", open);
+      mbtn.setAttribute("aria-expanded", String(open));
+    };
+    mbtn.addEventListener("click", function () { setMore(!more.classList.contains("open")); });
+    document.addEventListener("click", function (e) { if (!more.contains(e.target)) setMore(false); });
+    more.addEventListener("focusout", function (e) { if (!more.contains(e.relatedTarget)) setMore(false); });
+    more.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { setMore(false); mbtn.focus(); return; }
+      if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+      e.preventDefault();
+      setMore(true);
+      var i = links.indexOf(document.activeElement);
+      var next = e.key === "ArrowDown" ? (i + 1) % links.length : (i <= 0 ? links.length - 1 : i - 1);
+      links[next].focus();
+    });
+  }
+
+  /* ---- back to top ---- */
+  var top = document.querySelector(".to-top");
+  if (top) {
+    var onScroll = function () { top.classList.toggle("is-on", window.scrollY > 700); };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* ---- on-this-page navigation: mark the section in view ---- */
+  var subLinks = Array.prototype.slice.call(document.querySelectorAll(".subnav a[href^='#']"));
+  if (subLinks.length && "IntersectionObserver" in window) {
+    var byId = {};
+    subLinks.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        subLinks.forEach(function (a) { a.classList.remove("is-active"); a.removeAttribute("aria-current"); });
+        var a = byId[entry.target.id];
+        if (a) { a.classList.add("is-active"); a.setAttribute("aria-current", "true"); }
+      });
+    }, { rootMargin: "-25% 0px -65% 0px" });
+    Object.keys(byId).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) spy.observe(el);
     });
   }
 
@@ -64,27 +115,42 @@
     b.addEventListener("click", function () { window.print(); });
   });
 
-  /* ---- insights: filter by theme ---- */
+  /* ---- insights: filter by topic and by language ---- */
   var tchips = Array.prototype.slice.call(document.querySelectorAll(".chip[data-theme]"));
-  if (tchips.length) {
+  var lchips = Array.prototype.slice.call(document.querySelectorAll(".chip[data-lang]"));
+  if (tchips.length || lchips.length) {
     var tcount = document.getElementById("theme-count");
     var tbase = tcount ? tcount.textContent : "";
-    tchips.forEach(function (chip) {
-      chip.addEventListener("click", function () {
-        var theme = chip.getAttribute("data-theme"), shown = 0;
-        tchips.forEach(function (c) { c.setAttribute("aria-pressed", String(c === chip)); });
-        Array.prototype.forEach.call(document.querySelectorAll(".ins-year"), function (group) {
-          var any = false;
-          Array.prototype.forEach.call(group.querySelectorAll("[data-theme-item]"), function (li) {
-            var ok = theme === "all" || li.getAttribute("data-theme-item") === theme;
-            li.hidden = !ok;
-            if (ok) { any = true; shown++; }
-          });
-          group.hidden = !any;
+    var state = { theme: "all", lang: "all" };
+    var applyInsights = function () {
+      var shown = 0;
+      Array.prototype.forEach.call(document.querySelectorAll(".ins-year"), function (group) {
+        var any = false;
+        Array.prototype.forEach.call(group.querySelectorAll("[data-theme-item]"), function (li) {
+          var ok = (state.theme === "all" || li.getAttribute("data-theme-item") === state.theme) &&
+                   (state.lang === "all" || li.getAttribute("data-lang-item") === state.lang);
+          li.hidden = !ok;
+          if (ok) { any = true; shown++; }
         });
-        if (tcount) tcount.textContent = theme === "all" ? tbase : shown + (shown === 1 ? " essay" : " essays") + " in this theme.";
+        group.hidden = !any;
       });
-    });
+      if (tcount) {
+        tcount.textContent = state.theme === "all" && state.lang === "all"
+          ? tbase
+          : shown + (shown === 1 ? " essay matches" : " essays match") + " this selection.";
+      }
+    };
+    var wire = function (chips, key, attr) {
+      chips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          state[key] = chip.getAttribute(attr);
+          chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c === chip)); });
+          applyInsights();
+        });
+      });
+    };
+    wire(tchips, "theme", "data-theme");
+    wire(lchips, "lang", "data-lang");
   }
 
   /* ---- publications: search + filter ---- */
@@ -95,7 +161,7 @@
   var items = [];
   try { items = JSON.parse(dataEl.textContent); } catch (err) { items = []; }
 
-  var LABEL = { journal: "Journal article", conference: "Conference paper", chapter: "Book chapter", preprint: "Preprint" };
+  var LABEL = { journal: "Journal article", conference: "Conference paper", chapter: "Book chapter", preprint: "Working paper" };
   var search = document.getElementById("pub-search");
   var chips = Array.prototype.slice.call(document.querySelectorAll(".chip[data-kind]"));
   var countEl = document.getElementById("pub-count");
@@ -130,7 +196,8 @@
         return '<li class="pub">' +
           '<span class="pub__year">' + (p.year ? esc(p.year) : "&mdash;") + "</span>" +
           "<div><h3 class=\"pub__title\">" + head +
-            '<span class="pub__kind">' + esc(LABEL[p.kind] || p.kind) + "</span></h3>" +
+            '<span class="pub__kind' + (p.kind === "preprint" ? " badge--working" : "") + '">' +
+            esc(LABEL[p.kind] || p.kind) + "</span></h3>" +
             (p.authors ? '<p class="pub__meta">' + authorMarkup(p.authors) + "</p>" : "") +
             (p.venue ? '<p class="pub__meta">' + esc(p.venue) + "</p>" : "") +
             (links.length ? '<p class="pub__links">' + links.join("") + "</p>" : "") +
