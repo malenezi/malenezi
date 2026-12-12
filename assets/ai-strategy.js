@@ -65,10 +65,10 @@ var A=store.get('assess',DIM.map(function(){return 3}));
 if(!Array.isArray(A)||A.length!==DIM.length)A=DIM.map(function(){return 3});
 $('#assessRows').innerHTML=DIM.map(function(d,i){return '<div class="ax-rate"><label for="as'+i+'">'+(i+1)+'. '+esc(d)+'</label><input type="range" id="as'+i+'" min="1" max="5" step="1" value="'+A[i]+'" data-i="'+i+'"><output for="as'+i+'">'+A[i]+'</output></div>'}).join('');
 function radar(v){var n=v.length,c=150,R=105,pts=[],g='';
-  for(var r=1;r<=5;r++){var ring=[];for(var i=0;i<n;i++){var a=-Math.PI/2+i*2*Math.PI/n;ring.push((c+R*r/5*Math.cos(a)).toFixed(1)+','+(c+R*r/5*Math.sin(a)).toFixed(1))}g+='<polygon points="'+ring.join(' ')+'" fill="none" stroke="#e4e0d8"/>'}
+  for(var r=1;r<=5;r++){var ring=[];for(var i=0;i<n;i++){var a=-Math.PI/2+i*2*Math.PI/n;ring.push((c+R*r/5*Math.cos(a)).toFixed(1)+','+(c+R*r/5*Math.sin(a)).toFixed(1))}g+='<polygon points="'+ring.join(' ')+'" fill="none" stroke="#e2ddd2"/>'}
   for(var j=0;j<n;j++){var b=-Math.PI/2+j*2*Math.PI/n;pts.push((c+R*v[j]/5*Math.cos(b)).toFixed(1)+','+(c+R*v[j]/5*Math.sin(b)).toFixed(1));
     g+='<text x="'+(c+(R+18)*Math.cos(b)).toFixed(1)+'" y="'+(c+(R+18)*Math.sin(b)+4).toFixed(1)+'" text-anchor="middle" font-size="11" fill="#6b7383">'+(j+1)+'</text>'}
-  return '<svg viewBox="0 0 300 300" width="100%" role="img" aria-label="Radar chart of the twelve ratings, numbered in the order listed">'+g+'<polygon points="'+pts.join(' ')+'" fill="rgba(15,86,70,.2)" stroke="#0f5646" stroke-width="2"/></svg>'}
+  return '<svg viewBox="0 0 300 300" width="100%" role="img" aria-label="Radar chart of the twelve ratings, numbered in the order listed">'+g+'<polygon points="'+pts.join(' ')+'" fill="rgba(15,86,70,.2)" stroke="#1c355e" stroke-width="2"/></svg>'}
 function drawAssess(){var avg=A.reduce(function(a,b){return a+b},0)/A.length;
   var band=avg<2?'Experimenting: activity without shared direction. Fix ownership and ambition first.':avg<3?'Piloting: capabilities exist in pockets. The work now is choosing what to scale.':avg<4?'Scaling: foundations are in place. Focus on workflow redesign and reuse.':'Embedded: AI is part of how the organization runs. Guard against drift and keep measuring.';
   $('#assessScore').textContent=avg.toFixed(1)+' / 5';$('#assessBand').textContent=band;$('#radar').innerHTML=radar(A);
@@ -118,7 +118,7 @@ function drawBC(){var real=Math.min(100,Math.max(0,+$('#bcReal').value||0))/100,
   var roi=tc?((tb-tc)/tc*100):0;
   $('#bcKpis').innerHTML=[[fmt(tb-tc),'Three-year net value'],[roi.toFixed(0)+'%','Return on investment'],[fmt(npv),'Net present value'],[pay?'Year '+pay:'Beyond year 3','Payback']].map(function(k){return '<div class="ax-kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>'}).join('');
   var mx=Math.max.apply(null,net.map(Math.abs).concat([1])),bars='';
-  net.forEach(function(v,i){var h=Math.abs(v)/mx*70,x=60+i*130;bars+='<rect x="'+x+'" y="'+(v>=0?90-h:90)+'" width="70" height="'+h.toFixed(1)+'" rx="4" fill="'+(v>=0?'#1f7a55':'#a94d16')+'"/><text x="'+(x+35)+'" y="186" text-anchor="middle" font-size="12" fill="#6b7383">Year '+(i+1)+'</text><text x="'+(x+35)+'" y="'+(v>=0?90-h-6:90+h+14).toFixed(1)+'" text-anchor="middle" font-size="12" fill="#15181d">'+fmt(v)+'</text>'});
+  net.forEach(function(v,i){var h=Math.abs(v)/mx*70,x=60+i*130;bars+='<rect x="'+x+'" y="'+(v>=0?90-h:90)+'" width="70" height="'+h.toFixed(1)+'" rx="4" fill="'+(v>=0?'#1f7a55':'#a94d16')+'"/><text x="'+(x+35)+'" y="186" text-anchor="middle" font-size="12" fill="#6b7383">Year '+(i+1)+'</text><text x="'+(x+35)+'" y="'+(v>=0?90-h-6:90+h+14).toFixed(1)+'" text-anchor="middle" font-size="12" fill="#101820">'+fmt(v)+'</text>'});
   $('#bcChart').innerHTML='<svg viewBox="0 0 460 195" style="max-width:520px;width:100%" role="img" aria-label="Net value by year: '+net.map(function(v,i){return 'year '+(i+1)+' '+fmt(v)}).join(', ')+'"><line x1="30" x2="440" y1="90" y2="90" stroke="#6b7383"/>'+bars+'</svg>';
   store.set('bc',B)}
 $('#bcTable').addEventListener('input',function(e){var t=e.target;if(t.dataset.k){B[t.dataset.k][+t.dataset.y]=Math.max(0,+t.value||0);drawBC()}});
