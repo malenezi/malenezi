@@ -498,7 +498,7 @@ def build_home(B, pubs, insights):
     <div>
       <span class="eyebrow">أ.د. ممدوح العنزي · الرياض، المملكة العربية السعودية</span>
       <h1>تحويل الطموح الوطني في الذكاء الاصطناعي إلى <em>قدرات مستدامة</em>.</h1>
-      <p class="lede">أبني المؤسسات ومنظومات الحوكمة والكفاءات التي تحوّل استراتيجية الذكاء الاصطناعي إلى نتائج تستطيع الحكومات ومجالس الإدارة والمنشآت والجامعات قياسها.</p>
+      <p class="lede">أبني المؤسسات، وأطوّر منظومات الحوكمة والكفاءات، بما يحوّل استراتيجيات الذكاء الاصطناعي إلى نتائج ملموسة وقابلة للقياس لدى الحكومات ومجالس الإدارة والمنشآت والجامعات.</p>
       <ul class="hero__ids">
         <li>قيادي تنفيذي في استراتيجية الذكاء الاصطناعي وحوكمته والتحول المؤسسي</li>
         <li>المدير العام السابق لأكاديمية سدايا</li>
@@ -508,7 +508,7 @@ def build_home(B, pubs, insights):
         <a class="btn btn--solid" href="mailto:{email}">ابدأ الحوار</a>
         <a class="doc" href="myCV-Arabic.pdf">{dl}<span><b>السيرة الذاتية بالعربية</b><small>ملف <span class="ltr">PDF</span></small></span></a>
         <a class="doc" href="My_Resume.pdf" hreflang="en">{dl}<span><b>السيرة التنفيذية المختصرة</b><small>صفحتان، بالإنجليزية</small></span></a>
-        <a class="doc" href="myCV.pdf" hreflang="en">{dl}<span><b>السيرة الأكاديمية</b><small>بالإنجليزية</small></span></a>
+        <a class="doc" href="myCV.pdf" hreflang="en">{dl}<span><b>السيرة الذاتية</b><small>بالإنجليزية</small></span></a>
       </div>
       {profiles}
     </div>
@@ -544,7 +544,7 @@ def build_home(B, pubs, insights):
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="eyebrow">نتائج تنفيذية مختارة</span>
-      <h2>ما وُجد بعدها ولم يكن موجوداً قبلها.</h2>
+      <h2>أثرٌ مؤسسي يتجاوز حدود الدور الوظيفي.</h2>
       <p>سجلّ تحوّل مؤسسي لا سرد وظيفي. تفتح كل بطاقة الحالة كاملة: السياق، والتحدي، والدور القيادي، والنتيجة، وسبب أهميتها.</p>
     </div>
     <div class="portfolio">{folio}</div>
