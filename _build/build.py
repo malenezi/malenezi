@@ -1031,7 +1031,7 @@ def build_index(insights, pubs):
       <div class="cta">
         <a class="btn btn--solid" href="contact.html">Start a Conversation {arrow}</a>
         <a class="doc" href="My_Resume.pdf">{dl}<span><b>Download Executive Resume</b><small>Two pages: leadership, results, board relevance</small></span></a>
-        <a class="doc" href="myCV.pdf">{dl}<span><b>Download Academic CV</b><small>Appointments, research, supervision, service</small></span></a>
+        <a class="doc" href="myCV.pdf">{dl}<span><b>Download CV</b><small>Appointments, research, supervision, service</small></span></a>
       </div>
       {profiles}
     </div>
@@ -1417,7 +1417,7 @@ def build_leadership():
         <a class="btn btn--solid" href="projects.html">Impact &amp; cases</a>
         <a class="btn btn--ghost" href="bio.html">Executive bio</a>
         <a class="btn btn--ghost" href="My_Resume.pdf">Executive Resume (PDF)</a>
-        <a class="btn btn--ghost" href="myCV.pdf">Academic CV (PDF)</a>
+        <a class="btn btn--ghost" href="myCV.pdf">CV (PDF)</a>
       </div>
     </div>
   </div>
@@ -1994,7 +1994,7 @@ def build_contact():
         </dl>
         <div style="margin-top:1.8rem">
           <a class="doc" href="My_Resume.pdf">{dl}<span><b>Executive Resume</b><small>Two pages: leadership, results, board relevance</small></span></a>
-          <a class="doc" href="myCV.pdf">{dl}<span><b>Academic CV</b><small>Appointments, research, supervision, service</small></span></a>
+          <a class="doc" href="myCV.pdf">{dl}<span><b>CV</b><small>Appointments, research, supervision, service</small></span></a>
           <a class="doc" href="myCV-Arabic.pdf">{dl}<span><b>CV in Arabic</b><small lang="ar">السيرة الذاتية بالعربية</small></span></a>
           <a class="doc" href="bio.html">{arrow}<span><b>Executive bio</b><small>One page, printable</small></span></a>
         </div>
@@ -2163,7 +2163,7 @@ def build_bio(pubs):
       <button class="btn btn--solid" type="button" data-print>Print or save as PDF</button>
       <a class="btn btn--ghost" href="projects.html#cases">The cases in detail</a>
       <a class="btn btn--ghost" href="My_Resume.pdf">Executive Resume (PDF)</a>
-      <a class="btn btn--ghost" href="myCV.pdf">Academic CV (PDF)</a>
+      <a class="btn btn--ghost" href="myCV.pdf">CV (PDF)</a>
     </div>
   </div>
 </section>
