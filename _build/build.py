@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static builder for mamdouhalenezi.com (hosted on GitHub Pages, repository malenezi/malenezi).
+"""Static builder for malenezi.github.io/malenezi (hosted on GitHub Pages, repository malenezi/malenezi).
 
 Assembles the site's pages from one shared shell (head, header, footer) plus
 per-page content, so every page stays visually and structurally consistent.
@@ -9,7 +9,7 @@ import json, os, re, sys, html, subprocess
 from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://mamdouhalenezi.com/"
+SITE = "https://malenezi.github.io/malenezi/"
 NAME = "Prof. Mamdouh Alenezi"
 # Site positioning approved 20 Dec 2026 (descriptor). Headline and statement below; data/site.json carries the same lines for the home pages.
 HEADLINE = "Technology Leadership. AI Transformation. Institutional Impact."
@@ -2166,7 +2166,7 @@ def build_bio(pubs):
     <ul class="bullets" style="margin-top:.9rem">{expertise}</ul>
     <h2 style="font-size:1.35rem;margin-top:2rem">Education &amp; credentials</h2>
     <p style="margin-top:.7rem">Ph.D. in Software Engineering, North Dakota State University · M.S. in Software Engineering, DePaul University · B.S. in Computer Science, Prince Sultan University · Prosci&reg; Certified Change Practitioner · Specialization in Strategy, Harvard Business School Online.</p>
-    <p style="margin-top:1.6rem"><a href="mailto:{email}">{email}</a> · <a href="{site}">mamdouhalenezi.com</a> · <a href="https://sa.linkedin.com/in/mamdouhalenezi">linkedin.com/in/mamdouhalenezi</a></p>
+    <p style="margin-top:1.6rem"><a href="mailto:{email}">{email}</a> · <a href="{site}">malenezi.github.io/malenezi</a> · <a href="https://sa.linkedin.com/in/mamdouhalenezi">linkedin.com/in/mamdouhalenezi</a></p>
     <div class="btn-row" style="margin-top:1.6rem">
       <button class="btn btn--solid" type="button" data-print>Print or save as PDF</button>
       <a class="btn btn--ghost" href="projects.html#cases">The cases in detail</a>

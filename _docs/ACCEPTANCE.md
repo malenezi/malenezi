@@ -22,7 +22,7 @@ No merge to `master` until every line is checked and the owner has approved the 
 - [ ] The initial 20 pieces, as selected and reviewed by the owner
 - [ ] The AI Strategy reference layout
 - [ ] The research hub and publication links
-- [ ] Domain and canonical configuration: `mamdouhalenezi.com` registered by the owner; DNS points to GitHub Pages; `CNAME` file added at launch; HTTPS enforced; every canonical, feed and sitemap URL uses the new domain; the old github.io address redirects to it; `malenezi.ai` redirects if registered
+- [ ] Address and canonical configuration: the site stays at `https://malenezi.github.io/malenezi/` (owner, 21 Dec 2026; no custom domain). Every canonical, feed and sitemap URL uses that address;
 - [ ] Existing URLs preserved; redirect stubs work
 - [ ] Feeds in both languages; newsletter sign-up works
 - [ ] Contact routes

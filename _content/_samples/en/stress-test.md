@@ -19,7 +19,7 @@ The original publication date above (March 5, 2024) must survive migration uncha
 
 ## Mixed-language terminology
 
-The Arabic term المَلَكة المستعارة (borrowed capability) sits inside an English sentence, followed by a number, 147, and a second term, الدَّين المعرفي. A long address must wrap without widening the page: https://mamdouhalenezi.com/ideas/a-very-long-slug-that-should-never-be-used-in-practice-but-tests-wrapping/.
+The Arabic term المَلَكة المستعارة (borrowed capability) sits inside an English sentence, followed by a number, 147, and a second term, الدَّين المعرفي. A long address must wrap without widening the page: https://malenezi.github.io/malenezi/ideas/a-very-long-slug-that-should-never-be-used-in-practice-but-tests-wrapping/.
 
 ## A wide table
 

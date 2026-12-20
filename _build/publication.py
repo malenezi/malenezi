@@ -16,7 +16,8 @@ from datetime import date, datetime
 import markdown
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://mamdouhalenezi.com/"          # keep in step with build.py
+SITE = "https://malenezi.github.io/malenezi/"   # the GitHub Pages address stays (owner, 21 Dec 2026); keep in step with build.py
+GOATCOUNTER = "malenezi"                        # same counter as build.py; empty string turns analytics off
 AUTHOR = {"en": "Mamdouh Alenezi", "ar": "ممدوح العنزي"}
 CONTENT = os.path.join(ROOT, "_content")
 # Sections that exist in code but are not public yet. Set in data/site.json under "live".
@@ -278,10 +279,11 @@ def shell(site, lang, page, title, description, body, register="read", alternate
 {subscribe_line}    <p class="pub-foot__meta"><a href="{pub}{home}feed.xml">{feed}</a> · <a href="{root}contact.html">{contact}</a> · &copy; {year} {brand}</p>
   </div>
 </footer>
-<script src="{root}assets/site.js" defer></script>
+{analytics}<script src="{root}assets/site.js" defer></script>
 </body>
 </html>
 """.format(lang=lang, dir=t["dir"], title=esc(title), desc=esc(description or ""), canonical=canonical, alt=alt,
+           analytics=('<script data-goatcounter="https://%s.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n' % GOATCOUNTER) if GOATCOUNTER else "",
            site=SITE, home=t["home"], brand=esc(t["brand"]), root=root, pub=pub, og_type=og_type,
            locale=t["locale"], ld=ld_tags, register=register, skip=t["skip"], menu=t["menu"],
            nav=nav, switch_href=switch_href, sl=t["switch_lang"], switch_label=t["switch_label"],
