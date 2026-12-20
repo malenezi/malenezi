@@ -134,12 +134,18 @@ for i in M['items']:
     md=re.sub(r'\n\n[^\n]*was originally published in[^\n]*\n?$','\n',md)
     paras=[p for p in md.split('\n\n') if p and not p.startswith(('#','>','-','```','LI'))]
     first=re.sub(r'\[([^\]]+)\]\([^)]+\)',r'\1',paras[0]).replace('**','').replace('*','') if paras else ''
-    summ=first if len(first)<=260 else first[:260].rsplit(' ',1)[0]+'…'
+    blocks=md.split('\n\n')
+    if paras and len(first)<=300 and blocks and blocks[0]==paras[0]:
+        summ=first; md='\n\n'.join(blocks[1:]); moved='lead moved to standfirst'
+    else:
+        import re as _re
+        sent=_re.split(r'(?<=[.!?؟])\s+',first)
+        summ=sent[0] if len(sent[0])<=300 else first[:240].rsplit(' ',1)[0]+'…'; moved='standfirst repeats first sentence'
     head=['---','title: '+i['title'],'slug: '+i['slug'],'language: '+i['language'],'type: '+i['type'].lower(),'theme: '+(i['theme'] or ''),
           'collection: '+(i['collection'] or ''),'evidence: practitioner-analysis','first_published: '+iso(i['first_published']),
           'original_venue: '+i['original_host'],'original_url: '+i['original_url'],'updated: ','counterpart_slug: ','research: []','merged_from: []','summary: '+summ.replace('\n',' '),'---','']
     p=R+'_content/%s/%s.md'%(i['language'],i['slug'])
     open(p,'w',encoding='utf-8').write('\n'.join(head)+'\n'+md)
-    rep.append((i['id'],i['language'],i['slug'],'words',len(md.split()),'h',md.count('\n## ')+md.count('\n### '),'links',c.links,'imgs omitted',len(c.imgs),iso(i['first_published'])))
+    rep.append((i['id'],i['language'],i['slug'],'words',len(md.split()),'h',md.count('\n## ')+md.count('\n### '),'links',c.links,'imgs omitted',len(c.imgs),iso(i['first_published']),moved))
     json.dump(c.imgs,open('raw/%s.imgs.json'%i['id'],'w'))
 for r in rep: print(r)
