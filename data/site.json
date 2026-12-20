@@ -1,5 +1,5 @@
 {
- "note": "Editorial settings for the home pages. Each language has its own selections; nothing here is mirrored automatically. Keep h_index in step with the Scholar figures in _build/build.py until the two builds are joined.",
+ "note": "Editorial settings for the home pages. Each language has its own selections; nothing here is mirrored automatically. Keep h_index in step with the Scholar figures in _build/build.py until the two builds are joined. \"live\" switches Cases and Subscribe on: while false they are not built, not linked and not in the navigation.",
  "h_index": 38,
  "en": {
   "descriptor": "Technology Executive & Professor of Software Engineering",
@@ -90,5 +90,9 @@
    ]
   ],
   "ai_strategy": "مرجع تنفيذي في استراتيجية الذكاء الاصطناعي: الأدلة، وتسعة أطر، وست حالات، وسبع أدوات عملية، مع مصادرها وحدودها. متاح حالياً بالإنجليزية، والنسخة العربية قيد الإعداد."
+ },
+ "live": {
+  "cases": false,
+  "subscribe": false
  }
 }

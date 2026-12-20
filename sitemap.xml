@@ -249,24 +249,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/technology-and-innovation/"/>
   </url>
   <url>
-    <loc>https://mamdouhalenezi.com/cases/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/cases/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/cases/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/cases/"/>
-  </url>
-  <url>
-    <loc>https://mamdouhalenezi.com/subscribe/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/subscribe/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/subscribe/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/subscribe/"/>
-  </url>
-  <url>
     <loc>https://mamdouhalenezi.com/ar/collections/governing-ai-agents/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -373,23 +355,5 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/technology-and-innovation/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/technology-and-innovation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/technology-and-innovation/"/>
-  </url>
-  <url>
-    <loc>https://mamdouhalenezi.com/ar/cases/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/cases/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/cases/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/cases/"/>
-  </url>
-  <url>
-    <loc>https://mamdouhalenezi.com/ar/subscribe/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/subscribe/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/subscribe/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/subscribe/"/>
   </url>
 </urlset>

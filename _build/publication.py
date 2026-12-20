@@ -19,12 +19,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://mamdouhalenezi.com/"          # keep in step with build.py
 AUTHOR = {"en": "Mamdouh Alenezi", "ar": "ممدوح العنزي"}
 CONTENT = os.path.join(ROOT, "_content")
+# Sections that exist in code but are not public yet. Set in data/site.json under "live".
+LIVE = {"cases": False, "subscribe": False}
 
 L = {
     "en": dict(
         dir="ltr", locale="en_US", home="", brand="Mamdouh Alenezi", skip="Skip to content", menu="Menu",
         nav=[("ideas/", "Ideas"), ("research/", "Research"), ("ai-strategy/", "AI Strategy"),
-             ("cases/", "Cases"), ("about.html", "About")],
+             ("about.html", "About")], nav_cases=("cases/", "Cases"),
         switch="العربية", switch_lang="ar", switch_label="العربية: النسخة العربية",
         types={"essay": "Essay", "cornerstone": "Cornerstone", "perspective": "Perspective",
                "executive-seat": "Executive seat", "brief": "Research brief", "case": "Case"},
@@ -62,7 +64,7 @@ L = {
     "ar": dict(
         dir="rtl", locale="ar_SA", home="ar/", brand="ممدوح العنزي", skip="انتقل إلى المحتوى", menu="القائمة",
         nav=[("ar/ideas/", "أفكار"), ("ar/research/", "أبحاث"), ("ai-strategy/", "استراتيجية الذكاء الاصطناعي"),
-             ("ar/cases/", "حالات"), ("leadership_arabic.html", "عن الكاتب")],
+             ("leadership_arabic.html", "عن الكاتب")], nav_cases=("ar/cases/", "حالات"),
         switch="English", switch_lang="en", switch_label="English edition",
         types={"essay": "مقال", "cornerstone": "مقال مرجعي", "perspective": "رؤى وتأملات",
                "executive-seat": "من مقعد القيادة", "brief": "موجز بحثي", "case": "حالة"},
@@ -221,7 +223,7 @@ def shell(site, lang, page, title, description, body, register="read", alternate
     canonical = SITE + (page[:-len("index.html")] if page.endswith("index.html") else page)
     alt = "".join('\n<link rel="alternate" hreflang="%s" href="%s">' % (k, SITE + v) for k, v in (alternates or []))
     nav = "".join('<li><a href="%s%s"%s>%s</a></li>' % (
-        pub, h, ' aria-current="page"' if page.startswith(h) and h not in ("", "ar/") else "", esc(label)) for h, label in t["nav"])
+        pub, h, ' aria-current="page"' if page.startswith(h) and h not in ("", "ar/") else "", esc(label)) for h, label in (t["nav"][:-1] + ([t["nav_cases"]] if LIVE["cases"] else []) + t["nav"][-1:]))
     other = L[t["switch_lang"]]
     switch_href = pub + dict(alternates or []).get(t["switch_lang"], other["home"])
     ld_tags = "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False)
@@ -272,8 +274,7 @@ def shell(site, lang, page, title, description, body, register="read", alternate
 </main>
 <footer class="pub-foot">
   <div class="pub-foot__in">
-    <p>{subscribe} <a href="{pub}{home}subscribe/">{subscribe_link}</a></p>
-    <p class="pub-foot__meta"><a href="{pub}{home}feed.xml">{feed}</a> · <a href="{root}contact.html">{contact}</a> · &copy; {year} {brand}</p>
+{subscribe_line}    <p class="pub-foot__meta"><a href="{pub}{home}feed.xml">{feed}</a> · <a href="{root}contact.html">{contact}</a> · &copy; {year} {brand}</p>
   </div>
 </footer>
 <script src="{root}assets/site.js" defer></script>
@@ -283,7 +284,8 @@ def shell(site, lang, page, title, description, body, register="read", alternate
            site=SITE, home=t["home"], brand=esc(t["brand"]), root=root, pub=pub, og_type=og_type,
            locale=t["locale"], ld=ld_tags, register=register, skip=t["skip"], menu=t["menu"],
            nav=nav, switch_href=switch_href, sl=t["switch_lang"], switch_label=t["switch_label"],
-           switch=t["switch"], body=body, subscribe=t["subscribe"], subscribe_link=t["subscribe_link"],
+           switch=t["switch"], body=body,
+           subscribe_line=('    <p>%s <a href="%s%ssubscribe/">%s</a></p>\n' % (t["subscribe"], pub, t["home"], t["subscribe_link"])) if LIVE["subscribe"] else "",
            feed=t["feed"], contact=t["contact"], year=date.today().year)
 
 
@@ -600,7 +602,7 @@ def research(site, lang, pubs, colls, cfg_themes):
     def counts(items):
         peer = sum(1 for p in items if p["kind"] != "preprint")
         work = len(items) - peer
-        return '<span dir="ltr">%d</span> %s' % (peer, t["r_count"]) + (' · <span dir="ltr">%d</span> %s' % (work, t["r_wcount"]) if work else "")
+        return '<span dir="ltr">%d</span> %s' % (peer, t["r_count"]) + (' · <span dir="ltr">%d</span> %s' % (work, "working paper" if (work == 1 and lang == "en") else t["r_wcount"]) if work else "")
 
     page = t["home"] + "research/index.html"
     pub, root = site.rel(page, site.out), site.rel(page, ROOT)
@@ -771,6 +773,7 @@ def build(out="_preview", samples=False, person_ld=None):
     colls = {c["slug"]: c for c in load_json("collections.json")["collections"]}
     pubs = load_json("publications.json")
     cfg = load_json("site.json")
+    LIVE.update(cfg.get("live") or {})
     themes = load_json("research-themes.json")
     check(pieces, colls)
     for lang in ("en", "ar"):
@@ -788,8 +791,10 @@ def build(out="_preview", samples=False, person_ld=None):
             collection(site, c, lang, catalog, pubs)
         ideas_index(site, lang, catalog, colls)
         research(site, lang, pubs, colls, themes)
-        cases(site, lang)
-        subscribe(site, lang)
+        if LIVE["cases"]:
+            cases(site, lang)
+        if LIVE["subscribe"]:
+            subscribe(site, lang)
         home(site, lang, catalog, colls, pubs, cfg, person_ld)
         feed(site, lang, pieces)
     return site.written
