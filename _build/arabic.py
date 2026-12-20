@@ -269,8 +269,8 @@ def shell(B, slug, en_slug, title, desc, og_title, body):
     en_url = site + ("" if en_slug == "index.html" else en_slug)
     ld = [{"@context": "https://schema.org", "@type": "Person", "@id": site + "#person", "name": "Mamdouh Alenezi",
            "alternateName": "ممدوح العنزي", "honorificPrefix": "Prof.", "honorificSuffix": "Ph.D.",
-           "jobTitle": "قيادي تنفيذي في استراتيجية الذكاء الاصطناعي وحوكمته والتحول المؤسسي",
-           "description": "قيادي تنفيذي في استراتيجية الذكاء الاصطناعي وحوكمته والتحول المؤسسي، يبني ويحوكم المؤسسات الوطنية لقدرات الذكاء الاصطناعي والتقنية، وأستاذ هندسة البرمجيات.",
+           "jobTitle": "قيادي تقني وأستاذ هندسة البرمجيات",
+           "description": "قيادي تقني وأستاذ هندسة البرمجيات. بحوثٌ ورؤى وتجارب تنفيذية في تحويل التقنيات الناشئة إلى قدراتٍ مؤسسية راسخة وأثرٍ ملموس.",
            "url": site + HOME, "image": site + "images/newprofile.png",
            "address": {"@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA"},
            "knowsLanguage": ["ar", "en"],
