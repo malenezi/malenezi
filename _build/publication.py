@@ -64,7 +64,7 @@ L = {
     "ar": dict(
         dir="rtl", locale="ar_SA", home="ar/", brand="ممدوح العنزي", skip="انتقل إلى المحتوى", menu="القائمة",
         nav=[("ar/ideas/", "أفكار"), ("ar/research/", "أبحاث"), ("ai-strategy/", "استراتيجية الذكاء الاصطناعي"),
-             ("leadership_arabic.html", "عن الكاتب")], nav_cases=("ar/cases/", "حالات"),
+             ("ar/about/", "عن الكاتب")], nav_cases=("ar/cases/", "حالات"),
         switch="English", switch_lang="en", switch_label="English edition",
         types={"essay": "مقال", "cornerstone": "مقال مرجعي", "perspective": "رؤى وتأملات",
                "executive-seat": "من مقعد القيادة", "brief": "موجز بحثي", "case": "حالة"},
@@ -849,9 +849,39 @@ def research(site, lang, pubs, colls, cfg_themes):
             ld["sameAs"] = same
         if is_wp:
             ld["creativeWorkStatus"] = "Working paper, not peer-reviewed"
-        desc = (c.get("note") or p["title"]).rstrip(".") + "."
-        site.write(page, shell(site, "en", page, "%s — %s" % (p["title"], AUTHOR["en"]), desc, body, "read",
+        desc = "%s. %s, %s." % ((c.get("note") or p["title"]).rstrip("."), p["venue"].rstrip("."), p["year"])
+        head_title = "%s (%s, %s)" % (p["title"], r["kinds"][p["kind"]].lower(), p["year"]) if i in dup else p["title"]
+        site.write(page, shell(site, "en", page, "%s — %s" % (head_title, AUTHOR["en"]), desc, body, "read",
                                [("en", "research/publications/%s/" % i)], [ld], "article"))
+
+
+def about_ar(site, pubs, cfg):
+    """Arabic About page: written natively in _content/_pages/ar/about.md, not generated from the English page."""
+    path = os.path.join(CONTENT, "_pages", "ar", "about.md")
+    if not os.path.exists(path):
+        return
+    t, c = L["ar"], cfg["ar"]
+    page = "ar/about/index.html"
+    pub, root = site.rel(page, site.out), site.rel(page, ROOT)
+    dup = {x for grp in load_json("research-records.json")["same_work"] for x in grp[1:]}
+    reviewed = sum(1 for p in pubs if p["kind"] != "preprint" and pid(p) not in dup)
+    text = open(path, encoding="utf-8").read().replace("{reviewed}", str(reviewed)).replace("{root}", root).replace("{ar}", pub + "ar/")
+    md = markdown.Markdown(extensions=["extra", "sane_lists", "smarty"], output_format="html5")
+    body = """<article class="read">
+  <header class="read__head">
+    <p class="label-row"><span>عن الكاتب</span><span>·</span><span>{descriptor}</span></p>
+    <h1>{headline}</h1>
+    <p class="standfirst">{statement}</p>
+  </header>
+  <div class="prose">
+{html}
+  </div>
+</article>""".format(descriptor=esc(c["descriptor"]), headline=esc(c["headline"]), statement=esc(c["statement"]), html=md.convert(text))
+    ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "inLanguage": "ar", "url": SITE + "ar/about/",
+           "mainEntity": {"@type": "Person", "@id": SITE + "#person", "name": "Mamdouh Alenezi", "alternateName": "ممدوح العنزي",
+                          "jobTitle": c["descriptor"], "description": c["statement"]}}]
+    site.write(page, shell(site, "ar", page, "عن الكاتب — %s" % AUTHOR["ar"], "%s. %s" % (c["descriptor"], c["statement"]), body, "read",
+                           [("ar", "ar/about/"), ("en", "about.html"), ("x-default", "about.html")], ld, "profile"))
 
 
 def cases(site, lang):
@@ -990,6 +1020,8 @@ def build(out="_preview", samples=False, person_ld=None):
             collection(site, c, lang, catalog, pubs)
         ideas_index(site, lang, catalog, colls)
         research(site, lang, pubs, colls, themes)
+        if lang == "ar":
+            about_ar(site, pubs, cfg)
         if LIVE["cases"]:
             cases(site, lang)
         if LIVE["subscribe"]:
