@@ -16,8 +16,6 @@ merged_from: []
 summary: Software engineering education should not become “AI education.” It should prepare graduates to engineer trustworthy systems when implementation is abundant, fast, partially autonomous — and still capable of being wrong.
 ---
 
-*Software engineering education should not become “AI education.” It should prepare graduates to engineer trustworthy systems when implementation is abundant, fast, partially autonomous — and still capable of being wrong.*
-
 For most of computing history, writing code was the expensive part.
 
 A programmer translated a requirement into logic, then translated that logic into syntax, line by line. Software engineering education grew around that constraint. Students spent years learning to produce implementations, while requirements, architecture, testing, operations, and governance often appeared later in the degree — or in a single course.

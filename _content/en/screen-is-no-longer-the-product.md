@@ -16,8 +16,6 @@ merged_from: []
 summary: Agentic AI is not killing enterprise software. It is moving the value somewhere most organizations are not yet looking.
 ---
 
-*Agentic AI is not killing enterprise software. It is moving the value somewhere most organizations are not yet looking.*
-
 For twenty years, enterprise software competed on the screen. The vendor with the cleaner dashboard, the smarter form, and the longer feature list won the deal. Users logged in, clicked through workflows, and the seat count grew with headcount.
 
 That bargain is coming apart. When an agent can read a ticket, query the CRM, update the ERP, and draft the customer reply without anyone opening an application, the screen stops being where work happens. In July 2026, Gartner put a number on it: up to **$234 billion** of enterprise application spending exposed to what it calls *agentic arbitrage* by 2030, roughly 20% of enterprise SaaS spending.

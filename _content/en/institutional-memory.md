@@ -16,8 +16,6 @@ merged_from: []
 summary: Designing sovereign graph memory with separation of concerns, governed writes, and portable context.
 ---
 
-*Designing sovereign graph memory with separation of concerns, governed writes, and portable context.*
-
 An organization builds an AI assistant over its training catalog. The assistant answers questions, remembers conversations, and recommends programs. Six months later, the organization adopts a stronger model.
 
 The inference endpoint changes in an afternoon. The memory migration takes weeks.

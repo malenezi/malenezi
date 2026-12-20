@@ -16,8 +16,6 @@ merged_from: []
 summary: Agentic AI pilots don’t die because the model is weak. They die because nobody built a way for the organization to trust what the agent does next.
 ---
 
-*Agentic AI pilots don’t die because the model is weak. They die because nobody built a way for the organization to trust what the agent does next.*
-
 Every enterprise now has an agent demo that works. It reads the ticket, checks three systems, drafts the fix, and closes the loop while the room nods. Six months later the same agent is still a demo.
 
 The usual diagnosis blames the technology: the model hallucinated, the integration was hard, the use case was wrong. Those things happen. But they miss the pattern underneath.

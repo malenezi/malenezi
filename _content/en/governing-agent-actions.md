@@ -16,8 +16,6 @@ merged_from: []
 summary: Why human oversight of AI coding agents needs a new unit of analysis, and the empirical study I am designing to test it.
 ---
 
-*Why human oversight of AI coding agents needs a new unit of analysis, and the empirical study I am designing to test it.*
-
 ## The question has changed
 
 For most of the last three years, the enterprise conversation about AI in software engineering has been a conversation about output. Is the generated code correct? Is it secure? Does it pass the tests? Will a reviewer catch the bug before it merges?

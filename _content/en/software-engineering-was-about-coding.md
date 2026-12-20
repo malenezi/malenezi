@@ -16,8 +16,6 @@ merged_from: []
 summary: The uncomfortable truth about AI, the future of our profession, and what the next generation of engineers must understand.
 ---
 
-*The uncomfortable truth about AI, the future of our profession, and what the next generation of engineers must understand.*
-
 ## The comfortable lie
 
 There is a sentence our profession reaches for every time a new AI coding tool arrives: “Software engineering was never about coding.” I have said it myself, in lecture halls and in boardrooms. It sounds wise. Lately, it sounds like anesthesia.

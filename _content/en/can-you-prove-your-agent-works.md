@@ -16,8 +16,6 @@ merged_from: []
 summary: Why validation became the bottleneck of AI engineering, and what it takes to fix it
 ---
 
-*Why validation became the bottleneck of AI engineering, and what it takes to fix it*
-
 Building an AI feature has never been cheaper. Knowing whether it works has never been more expensive.
 
 Most teams shipping LLM applications and agents have felt this. A prompt change takes ten minutes. Confirming that the change did not break something else takes the rest of the week. Engineers reread outputs, domain experts grade spreadsheets of responses, and every model upgrade restarts the cycle.
