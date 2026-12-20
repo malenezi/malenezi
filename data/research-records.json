@@ -1,5 +1,5 @@
 {
- "note": "How the research hub counts and relates records. 'same_work' lists records of one underlying work published in more than one form: the first id is the primary record and the others are not counted again. 'related' lists distinct publications that share substantial content (for example a journal article that extends a conference paper); both are counted. 'selected' is the owner's choice of publications for the hub; chosen on 20 Dec 2026 by Google Scholar citations: the most cited peer-reviewed work in each theme, then the next most cited, at most three per theme and ten in all.",
+ "note": "How the research hub counts and relates records. 'same_work' lists records of one underlying work published in more than one form: the first id is the primary record and the others are not counted again. 'related' lists distinct publications that share substantial content (for example a journal article that extends a conference paper); both are counted. 'selected' is the owner's choice of publications for the hub; chosen on 20 Dec 2026 by Google Scholar citations: the most cited peer-reviewed work in each theme, then the next most cited, at most three per theme and ten in all. P-12 is the preprint of J-108 (confirmed by the owner, 21 Dec 2026).",
  "verified": "2026-12-20",
  "same_work": [
   [
@@ -15,6 +15,10 @@
   [
    "j-10",
    "c-9"
+  ],
+  [
+   "j-108",
+   "p-12"
   ]
  ],
  "selected": [
