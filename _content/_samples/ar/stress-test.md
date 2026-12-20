@@ -19,7 +19,7 @@ summary: صفحة اختبارية فيها عنوان طويل وجدول عر�
 
 ## المصطلحات المتجاورة
 
-يرد مصطلح Agentic AI ومصطلح Retrieval-Augmented Generation (RAG) وسط جملة عربية، يليهما الرقم 147 ثم النسبة 92%، ثم عنوان طويل يجب أن ينكسر دون أن يوسّع الصفحة: https://mamdouhalenezi.com/ar/ideas/a-very-long-slug-that-should-never-be-used-in-practice-but-tests-wrapping/.
+يرد مصطلح Agentic AI ومصطلح Retrieval-Augmented Generation (RAG) وسط جملة عربية، يليهما الرقم 147 ثم النسبة 92%، ثم عنوان طويل يجب أن ينكسر دون أن يوسّع الصفحة: https://malenezi.github.io/malenezi/ar/ideas/a-very-long-slug-that-should-never-be-used-in-practice-but-tests-wrapping/.
 
 ## جدول عريض
 

@@ -1,6 +1,6 @@
 # robots.txt — Prof. Mamdouh Alenezi
-# Site: https://mamdouhalenezi.com/
+# Site: https://malenezi.github.io/malenezi/
 User-agent: *
 Allow: /
 
-Sitemap: https://mamdouhalenezi.com/sitemap.xml
+Sitemap: https://malenezi.github.io/malenezi/sitemap.xml
