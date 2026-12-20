@@ -1,0 +1,35 @@
+{
+ "note": "Collection names and theses are drafts until the owner approves them. Order here is the default display order.",
+ "collections": [
+  {
+   "slug": "governing-ai-agents",
+   "en": {"name": "Governing AI agents", "thesis": "Capability is not authority. This collection sets out how organizations decide what an agent may do, on what evidence, and who answers for it."},
+   "ar": {"name": "حوكمة وكلاء الذكاء الاصطناعي", "thesis": "القدرة على التنفيذ لا تعني امتلاك الصلاحية. تتناول هذه المجموعة كيف تقرّر المؤسسة ما يُسمح للوكيل بفعله، وعلى أي دليل، ومن يتحمّل المسؤولية عنه."},
+   "cornerstone": {"en": "governing-agent-actions", "ar": "trusting-an-agent-with-authority"}
+  },
+  {
+   "slug": "evidence-and-verification",
+   "en": {"name": "Evidence and verification in AI-built software", "thesis": "When machines write the code, verification becomes the scarce engineering work. These pieces cover what counts as proof, and what that means for the profession and its education."},
+   "ar": {"name": "الدليل والتحقق في هندسة البرمجيات", "thesis": "حين تكتب الآلة الشيفرة يصبح التحقق هو العمل الهندسي النادر. تبحث هذه المجموعة في ما يُعدّ دليلاً، وفي أثر ذلك على المهنة وتعليمها."},
+   "cornerstone": {"en": "can-you-prove-your-agent-works", "ar": null}
+  },
+  {
+   "slug": "pilot-to-value",
+   "en": {"name": "From pilot to value", "thesis": "Most organizations use AI and few can show what it earned. The constraint is the enterprise's capacity to absorb the technology, not the supply of talent or models."},
+   "ar": {"name": "من التجربة إلى القيمة", "thesis": "تستخدم معظم المؤسسات الذكاء الاصطناعي، وقليلٌ منها يستطيع أن يبيّن ما جناه منه. العائق في قدرة المؤسسة على استيعاب التقنية، لا في وفرة الكفاءات أو النماذج."},
+   "cornerstone": {"en": "absorption-problem", "ar": "ai-adoption-to-value"}
+  },
+  {
+   "slug": "owned-memory-and-sovereignty",
+   "en": {"name": "Owned memory and sovereignty", "thesis": "Models change. What an institution knows should outlast them. These pieces treat memory, context and dependency as questions of ownership."},
+   "ar": {"name": "الذاكرة المؤسسية والسيادة", "thesis": "تتبدّل النماذج، وما تعرفه المؤسسة ينبغي أن يبقى بعدها. تعالج هذه المجموعة الذاكرة والسياق والاعتماد على المورّدين بوصفها مسائل ملكية."},
+   "cornerstone": {"en": "institutional-memory", "ar": null}
+  },
+  {
+   "slug": "capability-in-the-age-of-ai",
+   "en": {"name": "Capability in the age of AI", "thesis": "What can people, institutions and nations do without the machine? These pieces examine how capability is formed, measured and kept when AI produces the output."},
+   "ar": {"name": "القدرة في عصر الذكاء الاصطناعي", "thesis": "ما الذي يستطيعه الفرد والمؤسسة والدولة حقاً حين تُنجز الآلةُ العمل؟ تبحث هذه المجموعة في تكوّن القدرة وقياسها وصونها."},
+   "cornerstone": {"en": null, "ar": "borrowed-capability"}
+  }
+ ]
+}

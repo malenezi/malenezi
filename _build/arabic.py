@@ -1,4 +1,4 @@
-"""Arabic pages for malenezi.github.io/malenezi.
+"""Arabic pages for mamdouhalenezi.com.
 
 Called from build.py's main(); never run on its own. Everything numeric (publication count,
 Scholar figures) is read from the build module that is passed in, so the Arabic pages always
@@ -315,7 +315,7 @@ def shell(B, slug, en_slug, title, desc, og_title, body):
 <meta name="description" content="{desc}">
 <meta name="author" content="Mamdouh Alenezi">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0d1a32">
+<meta name="theme-color" content="#101820">
 <link rel="canonical" href="{site}{slug}">
 <link rel="alternate" hreflang="ar" href="{site}{slug}">
 <link rel="alternate" hreflang="en" href="{en_url}">
@@ -341,9 +341,6 @@ def shell(B, slug, en_slug, title, desc, og_title, body):
 <meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{site}{ogimg}">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 {css}<script>if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){{document.documentElement.className+=" js";}}</script>
 {ld}

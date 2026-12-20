@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static builder for malenezi.github.io/malenezi.
+"""Static builder for mamdouhalenezi.com (hosted on GitHub Pages, repository malenezi/malenezi).
 
 Assembles the site's pages from one shared shell (head, header, footer) plus
 per-page content, so every page stays visually and structurally consistent.
@@ -9,7 +9,7 @@ import json, os, re, sys, html, subprocess
 from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://malenezi.github.io/malenezi/"
+SITE = "https://mamdouhalenezi.com/"
 NAME = "Prof. Mamdouh Alenezi"
 # Executive positioning: the headline of the executive CV and resume (11 Dec 2026). Keep the three in step.
 POSITIONING = "AI Strategy, Governance &amp; Institutional Transformation Executive"
@@ -193,7 +193,7 @@ def shell(slug, title, description, body, base="", extra_head="", extra_ld=None,
 <meta name="description" content="{desc}">
 <meta name="author" content="Mamdouh Alenezi">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0d1a32">
+<meta name="theme-color" content="#101820">
 <link rel="canonical" href="{canonical}">{alternates}
 <link rel="icon" href="{base}images/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="{base}images/apple-touch-icon.png">
@@ -216,9 +216,6 @@ def shell(slug, title, description, body, base="", extra_head="", extra_ld=None,
 <meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{site}{ogimg}">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="{base}assets/site.css">
 <script>if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){{document.documentElement.className+=" js";}}</script>
 {ld}
@@ -2158,7 +2155,7 @@ def build_bio(pubs):
     <ul class="bullets" style="margin-top:.9rem">{expertise}</ul>
     <h2 style="font-size:1.35rem;margin-top:2rem">Education &amp; credentials</h2>
     <p style="margin-top:.7rem">Ph.D. in Software Engineering, North Dakota State University · M.S. in Software Engineering, DePaul University · B.S. in Computer Science, Prince Sultan University · Prosci&reg; Certified Change Practitioner · Specialization in Strategy, Harvard Business School Online.</p>
-    <p style="margin-top:1.6rem"><a href="mailto:{email}">{email}</a> · <a href="{site}">malenezi.github.io/malenezi</a> · <a href="https://sa.linkedin.com/in/mamdouhalenezi">linkedin.com/in/mamdouhalenezi</a></p>
+    <p style="margin-top:1.6rem"><a href="mailto:{email}">{email}</a> · <a href="{site}">mamdouhalenezi.com</a> · <a href="https://sa.linkedin.com/in/mamdouhalenezi">linkedin.com/in/mamdouhalenezi</a></p>
     <div class="btn-row" style="margin-top:1.6rem">
       <button class="btn btn--solid" type="button" data-print>Print or save as PDF</button>
       <a class="btn btn--ghost" href="projects.html#cases">The cases in detail</a>
@@ -2221,9 +2218,11 @@ def build_404():
   </div>
 </section>
 """
+    # Root-absolute links follow SITE: "/" on a custom domain, "/malenezi/" on the github.io address.
+    root = "/" + SITE.split("//", 1)[1].split("/", 1)[1]
     page = shell("404.html", "Page not found — Prof. Mamdouh Alenezi",
-                 "The page you were looking for is not on this site.", body,
-                 base="/malenezi/")
+                 "The page you were looking for is not on this site.", body.replace("/malenezi/", root),
+                 base=root)
     return page.replace('<meta name="robots" content="index, follow, max-image-preview:large">',
                         '<meta name="robots" content="noindex, follow">')
 

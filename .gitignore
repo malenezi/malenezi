@@ -2,3 +2,5 @@
 /_archive/
 Thumbs.db
 __pycache__/
+# Preview builds of the publication layer (never published).
+/_preview/
