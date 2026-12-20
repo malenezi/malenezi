@@ -8,19 +8,19 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/index_arabic.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/"/>
     <image:image>
       <image:loc>https://mamdouhalenezi.com/images/newprofile.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://mamdouhalenezi.com/index_arabic.html</loc>
+    <loc>https://mamdouhalenezi.com/ar/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/index_arabic.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/"/>
     <image:image>
       <image:loc>https://mamdouhalenezi.com/images/newprofile.png</image:loc>
@@ -139,5 +139,257 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/collections/governing-ai-agents/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/collections/governing-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/collections/governing-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/collections/governing-ai-agents/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/collections/evidence-and-verification/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/collections/evidence-and-verification/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/collections/evidence-and-verification/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/collections/evidence-and-verification/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/collections/ai-adoption-to-institutional-value/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/collections/ai-adoption-to-institutional-value/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/collections/ai-adoption-to-institutional-value/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/collections/ai-adoption-to-institutional-value/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/collections/institutional-memory-and-ai-sovereignty/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/collections/institutional-memory-and-ai-sovereignty/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/collections/institutional-memory-and-ai-sovereignty/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/collections/institutional-memory-and-ai-sovereignty/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/collections/institutional-and-national-capabilities/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/collections/institutional-and-national-capabilities/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/collections/institutional-and-national-capabilities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/collections/institutional-and-national-capabilities/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ideas/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/ideas/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/ideas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/ideas/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/research/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/research/ai-native-software-engineering/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/ai-native-software-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/ai-native-software-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/ai-native-software-engineering/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/research/software-security/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/software-security/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/software-security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/software-security/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/research/engineering-education/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/engineering-education/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/engineering-education/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/engineering-education/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/research/software-quality/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/software-quality/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/software-quality/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/software-quality/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/research/technology-and-innovation/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/technology-and-innovation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/technology-and-innovation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/technology-and-innovation/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/cases/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/cases/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/subscribe/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/subscribe/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/subscribe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/subscribe/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/collections/governing-ai-agents/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/collections/governing-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/collections/governing-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/collections/governing-ai-agents/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/collections/evidence-and-verification/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/collections/evidence-and-verification/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/collections/evidence-and-verification/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/collections/evidence-and-verification/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/collections/ai-adoption-to-institutional-value/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/collections/ai-adoption-to-institutional-value/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/collections/ai-adoption-to-institutional-value/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/collections/ai-adoption-to-institutional-value/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/collections/institutional-memory-and-ai-sovereignty/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/collections/institutional-memory-and-ai-sovereignty/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/collections/institutional-memory-and-ai-sovereignty/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/collections/institutional-memory-and-ai-sovereignty/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/collections/institutional-and-national-capabilities/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/collections/institutional-and-national-capabilities/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/collections/institutional-and-national-capabilities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/collections/institutional-and-national-capabilities/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/ideas/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/ideas/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/ideas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/ideas/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/research/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/research/ai-native-software-engineering/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/ai-native-software-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/ai-native-software-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/ai-native-software-engineering/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/research/software-security/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/software-security/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/software-security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/software-security/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/research/engineering-education/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/engineering-education/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/engineering-education/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/engineering-education/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/research/software-quality/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/software-quality/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/software-quality/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/software-quality/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/research/technology-and-innovation/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/research/technology-and-innovation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/research/technology-and-innovation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/research/technology-and-innovation/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/cases/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/cases/"/>
+  </url>
+  <url>
+    <loc>https://mamdouhalenezi.com/ar/subscribe/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mamdouhalenezi.com/subscribe/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mamdouhalenezi.com/ar/subscribe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mamdouhalenezi.com/subscribe/"/>
   </url>
 </urlset>

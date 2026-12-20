@@ -1,0 +1,26 @@
+{
+ "note": "Themes approved by the owner on 20 Dec 2026. Papers are assigned by the rules below, first match wins, with 'overrides' (publication title -> theme slug) taking precedence. The assignment is provisional until the owner reviews it.",
+ "themes": [
+  {"slug": "ai-native-software-engineering", "lead": true, "from_year": 2023,
+   "match": "\\bAI\\b|artificial intelligence|agentic|\\bLLM|generative|large language|AI-assisted|AI-driven|AI-native|specification-driven|VSM and GQM",
+   "en": {"name": "AI-Native and Agentic Software Engineering", "overview": "The current research program. It examines how software engineering changes when AI systems write, review and operate code: architecture for agentic systems, specification and verification, human–AI collaboration, governance in regulated settings, and what this means for educating engineers."},
+   "ar": {"name": "هندسة البرمجيات في عصر الذكاء الاصطناعي والوكلاء", "overview": "البرنامج البحثي الحالي. يدرس ما يتغيّر في هندسة البرمجيات حين تكتب أنظمة الذكاء الاصطناعي الشيفرة وتراجعها وتشغّلها: معمارية الأنظمة الوكيلة، والمواصفات والتحقق، وتعاون الإنسان والآلة، والحوكمة في البيئات المنظَّمة، وأثر ذلك كلّه في إعداد المهندسين."}},
+  {"slug": "software-security",
+   "match": "secur|vulnerab|malware|attack|privacy|intrusion|phishing|breach|buffer overflow|integrity|ransomware|authenticat|cyber|threat",
+   "en": {"name": "Software Security and Vulnerability Prediction", "overview": "Work on predicting and preventing software vulnerabilities, secure development practice, and the security of applications and data. Most of this body of work was published between 2015 and 2022."},
+   "ar": {"name": "أمن البرمجيات والتنبؤ بالثغرات", "overview": "أبحاث في التنبؤ بثغرات البرمجيات والوقاية منها، وممارسات التطوير الآمن، وأمن التطبيقات والبيانات. نُشر معظمها بين عامي 2015 و2022."}},
+  {"slug": "engineering-education",
+   "match": "educat|student|teaching|curricul|gamif|learning approach|microcredential|university|accredit|SWEBOK|course|e-learning|digital learning|digital institution",
+   "en": {"name": "Software Engineering Education and Human Capabilities", "overview": "Research on how engineers and institutions build capability: curricula, program evaluation, quality assurance in higher education, and the skills graduates need as the profession changes."},
+   "ar": {"name": "تعليم هندسة البرمجيات وبناء القدرات البشرية", "overview": "أبحاث في بناء قدرات المهندسين والمؤسسات: المناهج، وتقويم البرامج، وضمان الجودة في التعليم العالي، والمهارات التي يحتاج إليها الخريجون مع تحوّل المهنة."}},
+  {"slug": "software-quality",
+   "match": "quality|maintain|refactor|architect|defect|bug|smell|metric|technical debt|test|evolution|open.source|modular|co-change|fault|devops|agile|process|requirement|pipeline|repositor|software|code|cohesion|coupling",
+   "en": {"name": "Software Quality and Mining Software Repositories", "overview": "Empirical studies of software quality, maintainability, architecture and evolution, many based on data mined from open-source repositories, together with work on development processes and DevOps."},
+   "ar": {"name": "جودة البرمجيات وتحليل مستودعاتها", "overview": "دراسات تجريبية في جودة البرمجيات وقابليتها للصيانة ومعماريتها وتطوّرها، يستند كثيرٌ منها إلى بيانات مستخرجة من المستودعات المفتوحة، ومعها أبحاث في منهجيات التطوير وعمليات DevOps."}},
+  {"slug": "technology-and-innovation",
+   "match": ".",
+   "en": {"name": "Technology, Innovation and Emerging Research", "overview": "Applied work across cloud and serverless computing, intelligent transportation and smart cities, digital transformation, and other emerging areas."},
+   "ar": {"name": "التقنية والابتكار والبحوث الناشئة", "overview": "أبحاث تطبيقية في الحوسبة السحابية، والنقل الذكي والمدن الذكية، والتحول الرقمي، ومجالات ناشئة أخرى."}}
+ ],
+ "overrides": {}
+}

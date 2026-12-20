@@ -4,7 +4,7 @@ slug:
 language: en            # en | ar
 type: essay             # essay | cornerstone | perspective | executive-seat | brief | case
 theme: 
-collection:             # governing-ai-agents | evidence-and-verification | pilot-to-value | owned-memory-and-sovereignty | capability-in-the-age-of-ai
+collection:             # a slug from data/collections.json
 evidence: practitioner-analysis   # peer-reviewed | working-paper | practitioner-analysis | opinion | case
 first_published: 2026-01-01
 original_venue:         # Medium | LinkedIn | (blank when the site is the first venue)

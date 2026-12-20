@@ -1,35 +1,113 @@
 {
- "note": "Collection names and theses are drafts until the owner approves them. Order here is the default display order.",
+ "note": "Collection names approved by the owner on 20 Dec 2026. Theses are written natively in each language, not translated. Research is split into direct evidence and background; do not add unrelated papers to balance collections.",
  "collections": [
   {
    "slug": "governing-ai-agents",
-   "en": {"name": "Governing AI agents", "thesis": "Capability is not authority. This collection sets out how organizations decide what an agent may do, on what evidence, and who answers for it."},
-   "ar": {"name": "حوكمة وكلاء الذكاء الاصطناعي", "thesis": "القدرة على التنفيذ لا تعني امتلاك الصلاحية. تتناول هذه المجموعة كيف تقرّر المؤسسة ما يُسمح للوكيل بفعله، وعلى أي دليل، ومن يتحمّل المسؤولية عنه."},
-   "cornerstone": {"en": "governing-agent-actions", "ar": "trusting-an-agent-with-authority"}
+   "en": {
+    "name": "Governing AI Agents",
+    "thesis": "Capability is not authority. An agent's permission to act should be granted on evidence, scaled to risk, and answerable to a named owner."
+   },
+   "ar": {
+    "name": "حوكمة وكلاء الذكاء الاصطناعي",
+    "thesis": "قدرة الوكيل على الفعل لا تمنحه حقّ الفعل. الصلاحية تُمنح بالدليل، وتُقدَّر بقدر المخاطرة، ويبقى عنها مسؤولٌ معلوم."
+   },
+   "cornerstone": {
+    "en": "governing-agent-actions",
+    "ar": "trusting-an-agent-with-authority"
+   },
+   "research": {
+    "direct": [
+     "10.14716/ijtech.v17i4.8380",
+     "10.28991/HIJ-2026-07-04-024"
+    ],
+    "background": [
+     "2606.28791"
+    ]
+   }
   },
   {
    "slug": "evidence-and-verification",
-   "en": {"name": "Evidence and verification in AI-built software", "thesis": "When machines write the code, verification becomes the scarce engineering work. These pieces cover what counts as proof, and what that means for the profession and its education."},
-   "ar": {"name": "الدليل والتحقق في هندسة البرمجيات", "thesis": "حين تكتب الآلة الشيفرة يصبح التحقق هو العمل الهندسي النادر. تبحث هذه المجموعة في ما يُعدّ دليلاً، وفي أثر ذلك على المهنة وتعليمها."},
-   "cornerstone": {"en": "can-you-prove-your-agent-works", "ar": null}
+   "en": {
+    "name": "Evidence and Verification in AI-Enabled Software Engineering",
+    "thesis": "When machines write the code, proving that it works becomes the scarce engineering skill, and the one the profession must teach."
+   },
+   "ar": {
+    "name": "الدليل والتحقق في هندسة البرمجيات المدعومة بالذكاء الاصطناعي",
+    "thesis": "حين تكتب الآلة الشيفرة يصير إثبات صحّتها هو المهارة النادرة، وهي المهارة التي على المهنة أن تعلّمها."
+   },
+   "cornerstone": {
+    "en": "can-you-prove-your-agent-works",
+    "ar": null
+   },
+   "research": {
+    "direct": [
+     "2611.23275",
+     "2607.16680"
+    ],
+    "background": [
+     "2607.29610",
+     "2606.03394"
+    ]
+   }
   },
   {
-   "slug": "pilot-to-value",
-   "en": {"name": "From pilot to value", "thesis": "Most organizations use AI and few can show what it earned. The constraint is the enterprise's capacity to absorb the technology, not the supply of talent or models."},
-   "ar": {"name": "من التجربة إلى القيمة", "thesis": "تستخدم معظم المؤسسات الذكاء الاصطناعي، وقليلٌ منها يستطيع أن يبيّن ما جناه منه. العائق في قدرة المؤسسة على استيعاب التقنية، لا في وفرة الكفاءات أو النماذج."},
-   "cornerstone": {"en": "absorption-problem", "ar": "ai-adoption-to-value"}
+   "slug": "ai-adoption-to-institutional-value",
+   "en": {
+    "name": "From AI Adoption to Institutional Value",
+    "thesis": "Most institutions have adopted AI and few can show what it earned. Value depends on what the institution can absorb, and maturity is measured in changed work, not purchased tools."
+   },
+   "ar": {
+    "name": "من تبنّي الذكاء الاصطناعي إلى تحقيق القيمة المؤسسية",
+    "thesis": "تبنّت معظم المؤسسات الذكاء الاصطناعي، وقليلٌ منها يملك دليلاً على ما جناه. القيمة رهنٌ بما تستطيع المؤسسة استيعابه، والنضج يُقاس بما تغيّر في العمل لا بما اقتُني من أدوات."
+   },
+   "cornerstone": {
+    "en": "absorption-problem",
+    "ar": "ai-adoption-to-value"
+   },
+   "research": {
+    "direct": [],
+    "background": []
+   }
   },
   {
-   "slug": "owned-memory-and-sovereignty",
-   "en": {"name": "Owned memory and sovereignty", "thesis": "Models change. What an institution knows should outlast them. These pieces treat memory, context and dependency as questions of ownership."},
-   "ar": {"name": "الذاكرة المؤسسية والسيادة", "thesis": "تتبدّل النماذج، وما تعرفه المؤسسة ينبغي أن يبقى بعدها. تعالج هذه المجموعة الذاكرة والسياق والاعتماد على المورّدين بوصفها مسائل ملكية."},
-   "cornerstone": {"en": "institutional-memory", "ar": null}
+   "slug": "institutional-memory-and-ai-sovereignty",
+   "en": {
+    "name": "Institutional Memory and AI Sovereignty",
+    "thesis": "Models will be replaced. What an institution knows should not be. Sovereignty is decided by the dependency the institution controls least."
+   },
+   "ar": {
+    "name": "الذاكرة المؤسسية والسيادة في عصر الذكاء الاصطناعي",
+    "thesis": "النماذج تُستبدل، وما تعرفه المؤسسة لا ينبغي أن يُستبدل معها. وسيادتها تُحسم عند أضعف ما تملك أمره من تبعيّاتها."
+   },
+   "cornerstone": {
+    "en": "institutional-memory",
+    "ar": null
+   },
+   "research": {
+    "direct": [],
+    "background": []
+   }
   },
   {
-   "slug": "capability-in-the-age-of-ai",
-   "en": {"name": "Capability in the age of AI", "thesis": "What can people, institutions and nations do without the machine? These pieces examine how capability is formed, measured and kept when AI produces the output."},
-   "ar": {"name": "القدرة في عصر الذكاء الاصطناعي", "thesis": "ما الذي يستطيعه الفرد والمؤسسة والدولة حقاً حين تُنجز الآلةُ العمل؟ تبحث هذه المجموعة في تكوّن القدرة وقياسها وصونها."},
-   "cornerstone": {"en": null, "ar": "borrowed-capability"}
+   "slug": "institutional-and-national-capabilities",
+   "en": {
+    "name": "Institutional and National Capabilities",
+    "thesis": "AI lets people and institutions produce more than they are able to do. Lasting capability has to be formed, tested and kept, in universities, organizations and states."
+   },
+   "ar": {
+    "name": "القدرات المؤسسية والوطنية",
+    "thesis": "يتيح الذكاء الاصطناعي للفرد والمؤسسة أن ينتجا فوق ما يُحسنان. أمّا القدرة الباقية فتُبنى وتُختبر وتُصان، في الجامعة والمؤسسة والدولة."
+   },
+   "cornerstone": {
+    "en": null,
+    "ar": "borrowed-capability"
+   },
+   "research": {
+    "direct": [
+     "2607.29610"
+    ],
+    "background": []
+   }
   }
  ]
 }

@@ -4,7 +4,7 @@ slug: stress-test
 language: ar
 type: cornerstone
 theme: استراتيجية الذكاء الاصطناعي والتحوّل
-collection: pilot-to-value
+collection: ai-adoption-to-institutional-value
 evidence: peer-reviewed
 first_published: 2024-03-05
 original_venue: LinkedIn
