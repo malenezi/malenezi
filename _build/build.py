@@ -524,6 +524,12 @@ def peer_reviewed(pubs):
     for p in pubs:
         counts[p["kind"]] = counts.get(p["kind"], 0) + 1
     counts["reviewed"] = counts.get("journal", 0) + counts.get("conference", 0) + counts.get("chapter", 0)
+    # One work published in two forms is counted once (data/research-records.json, "same_work").
+    try:
+        _rec = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "research-records.json"), encoding="utf-8"))
+        counts["reviewed"] -= sum(len(g) - 1 for g in _rec.get("same_work", []))
+    except (IOError, OSError):
+        pass
     return counts
 
 

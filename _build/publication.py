@@ -482,7 +482,8 @@ def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
     pub, root = site.rel(page, site.out), site.rel(page, ROOT)
     mine = sorted((p for p in pieces.values() if p["language"] == lang),
                   key=lambda p: str(p["first_published"]), reverse=True)
-    n_peer = sum(1 for p in pubs if p["kind"] != "preprint")
+    dup = {x for grp in load_json("research-records.json")["same_work"] for x in grp[1:]}   # one work, counted once
+    n_peer = sum(1 for p in pubs if p["kind"] != "preprint" and pid(p) not in dup)
     n_work = sum(1 for p in pubs if p["kind"] == "preprint")
 
     feat = colls[c["featured_collection"]]
@@ -590,46 +591,174 @@ def theme_of(p, themes, overrides):
     return themes[-1]["slug"]
 
 
+KIND_ID = {"journal": "J", "conference": "C", "chapter": "BC", "preprint": "P"}
+
+RL = {
+    "en": dict(
+        lede="Research in software engineering since 2013, now centered on how the discipline changes when AI systems write, review and operate code.",
+        ov="Overview and academic contribution",
+        ov_body=["The record begins with empirical software engineering: mining open-source repositories to study how quality, architecture and defects evolve, and building models that predict where vulnerabilities will appear.",
+                 "A second strand studies how engineers and institutions build capability, through curricula, program evaluation, quality assurance and the digital transformation of universities.",
+                 "Since 2023 the work has turned to AI-native and agentic software engineering: specification, verification, governance, and the education of engineers who direct and supervise autonomous systems."],
+        n_peer="peer-reviewed works", n_work="working papers and preprints", verified="Verified",
+        themes="Research themes", selected="Selected publications", inventory="Full publication inventory",
+        inv_lede="Every peer-reviewed work, newest first. Each entry opens its own record.",
+        inv_link="Open the inventory", searchable="Searchable list with filters",
+        wp="Working papers and preprints", wp_lede="Working papers are not peer-reviewed. They are listed apart from the peer-reviewed record and never counted with it.",
+        wp_link="All working papers", kinds={"journal": "Journal article", "conference": "Conference paper", "chapter": "Book chapter", "preprint": "Working paper"},
+        peer_note="Peer-reviewed", wp_note="Working paper. Not peer-reviewed.", authors="Authors", venue="Published in", theme="Theme", also="Also relevant to",
+        contribution="Research contribution", method="Method", abstract="Abstract",
+        abs_lic={"arxiv": "Author's abstract, from the arXiv record.", "cc": "Abstract reproduced under the article's Creative Commons license (%s)."},
+        abs_none="The abstract is available with the publisher's record.", links="Links", doi="DOI", arxiv="arXiv record", pdf="Open-access PDF", publisher="Publisher's record",
+        related="Related records", same="The same work, also published as", rel="Shares substantial content with", cite="Cite", also_as="Also published as",
+        by_type="By type", recent="Recent peer-reviewed publications", all_in_theme="All records in this theme are in the inventory.", record_lang=""),
+    "ar": dict(
+        lede="أبحاث في هندسة البرمجيات منذ عام 2013، يتركّز اهتمامها اليوم على ما يتغيّر في هذا الحقل حين تكتب أنظمة الذكاء الاصطناعي الشيفرة وتراجعها وتشغّلها.",
+        ov="نظرة عامة والإسهام العلمي",
+        ov_body=["بدأ هذا السجلّ بهندسة البرمجيات التجريبية: تحليل مستودعات البرمجيات المفتوحة لدراسة تطوّر الجودة والمعمارية والعيوب، وبناء نماذج تتنبأ بمواضع الثغرات قبل ظهورها.",
+                 "ويتناول مسارٌ ثانٍ كيف يبني المهندسون والمؤسسات قدراتهم، عبر المناهج وتقويم البرامج وضمان الجودة والتحوّل الرقمي في الجامعات.",
+                 "ومنذ عام 2023 اتجه العمل إلى هندسة البرمجيات في عصر الذكاء الاصطناعي والوكلاء: المواصفات والتحقق والحوكمة، وإعداد المهندس الذي يوجّه الأنظمة المستقلة ويشرف عليها."],
+        n_peer="عملاً علمياً محكّماً", n_work="ورقة عمل ومسوّدة بحثية", verified="تاريخ التحقق",
+        themes="المحاور البحثية", selected="منشورات مختارة", inventory="السجلّ الكامل للمنشورات",
+        inv_lede="جميع الأعمال المحكّمة، الأحدث أولاً. لكل عمل صفحة خاصة ببياناته.",
+        inv_link="افتح السجلّ", searchable="القائمة القابلة للبحث والتصفية",
+        wp="أوراق العمل والمسوّدات البحثية", wp_lede="أوراق العمل غير محكّمة، ولذلك تُدرج منفصلةً عن السجلّ المحكّم ولا تُحتسب ضمنه.",
+        wp_link="جميع أوراق العمل", kinds={"journal": "مقالة في مجلة", "conference": "ورقة مؤتمر", "chapter": "فصل في كتاب", "preprint": "ورقة عمل"},
+        by_type="بحسب النوع", recent="أحدث الأبحاث المحكّمة", all_in_theme="جميع أعمال هذا المحور مدرجة في السجلّ الكامل.", also_as="نُشر أيضاً بصيغة",
+        record_lang="صفحة العمل بالإنجليزية"),
+}
+
+
+def pid(p):
+    return (p.get("ref") or "%s-%s" % (KIND_ID[p["kind"]], p["num"])).lower()
+
+
+def doi_url(p):
+    d = p.get("doi") or ""
+    return d if (not d or d.startswith("http")) else "https://doi.org/" + d
+
+
 def research(site, lang, pubs, colls, cfg_themes):
-    """Research hub and one page per theme. Peer-reviewed work and working papers are never mixed."""
-    t = L[lang]
+    """Research hub, theme pages, inventory, working papers and one record page per publication.
+    Peer-reviewed work and working papers are never mixed or counted together."""
+    t, r = L[lang], RL[lang]
     themes = cfg_themes["themes"]
-    by = {th["slug"]: [] for th in themes}
-    for p in pubs:
-        by[theme_of(p, themes, cfg_themes.get("overrides") or {})].append(p)
+    cls = load_json("research-classification.json")["papers"]
+    rec = load_json("research-records.json")
+    try:
+        abstracts = load_json("research-abstracts.json")["abstracts"]
+    except (IOError, OSError):
+        abstracts = {}
+    byid = {pid(p): p for p in pubs}
+    dup = {x: grp[0] for grp in rec["same_work"] for x in grp[1:]}           # secondary record -> primary
+    twins = {}
+    for grp in rec["same_work"]:
+        for x in grp:
+            twins.setdefault(x, []).extend(("same", y) for y in grp if y != x)
+    for grp in rec["related"]:
+        for x in grp:
+            twins.setdefault(x, []).extend(("rel", y) for y in grp if y != x)
+    theme_slug = lambda p: cls[pid(p)]["theme"] if pid(p) in cls else theme_of(p, themes, cfg_themes.get("overrides") or {})
+    tname = {th["slug"]: th[lang]["name"] for th in themes}
+    unique = [p for p in pubs if pid(p) not in dup]
+    peer = sorted([p for p in unique if p["kind"] != "preprint"], key=lambda p: (-p["year"], p["title"]))
+    work = sorted([p for p in unique if p["kind"] == "preprint"], key=lambda p: (-p["year"], pid(p)))
     other = L[t["switch_lang"]]
+    en_pub = lambda page: site.rel(page, site.out)          # record pages exist in English only
 
-    def counts(items):
-        peer = sum(1 for p in items if p["kind"] != "preprint")
-        work = len(items) - peer
-        return '<span dir="ltr">%d</span> %s' % (peer, t["r_count"]) + (' · <span dir="ltr">%d</span> %s' % (work, "working paper" if (work == 1 and lang == "en") else t["r_wcount"]) if work else "")
+    def rec_href(page, p):
+        return "%sresearch/publications/%s/" % (en_pub(page), pid(p))
 
+    def item(page, p, with_kind=True):
+        extra = "".join(' · %s: %s, %s' % (r["also_as"], r["kinds"][byid[y]["kind"]], byid[y]["year"])
+                        for k, y in twins.get(pid(p), []) if k == "same" and lang in ("en", "ar"))
+        kind = '<span class="label" dir="auto">%s</span>' % r["kinds"][p["kind"]] if with_kind else ""
+        return ('<li>%s<span class="pub-ref" dir="ltr" lang="en"><a href="%s" hreflang="en"><b>%s</b></a><br>%s. <i>%s</i>, %s</span>%s</li>'
+                % (kind, rec_href(page, p), esc(p["title"]), esc(p["authors"].rstrip(".")), esc(p["venue"]), p["year"],
+                   '<span class="label" dir="auto">%s</span>' % extra.lstrip(" ·") if extra else ""))
+
+    def count_line(items):
+        a = sum(1 for p in items if p["kind"] != "preprint")
+        b = len(items) - a
+        return '<span dir="ltr">%d</span> %s' % (a, t["r_count"]) + (
+            ' · <span dir="ltr">%d</span> %s' % (b, "working paper" if (b == 1 and lang == "en") else t["r_wcount"]) if b else "")
+
+    def alts(path):
+        return [(lang, t["home"] + path), (t["switch_lang"], other["home"] + path), ("x-default", path)]
+
+    # ---- hub
     page = t["home"] + "research/index.html"
     pub, root = site.rel(page, site.out), site.rel(page, ROOT)
-    rows = "".join('<li class="entry"><a href="%s%sresearch/%s/"><b>%s</b></a><p>%s</p><p class="label">%s%s</p></li>' % (
-        pub, t["home"], th["slug"], esc(th[lang]["name"]), esc(th[lang]["overview"]), counts(by[th["slug"]]),
-        " · " + t["r_program"] if th.get("lead") else "") for th in themes)
+    base = pub + t["home"] + "research/"
+    rows = "".join('<li class="entry"><a href="%s%s/"><b>%s</b></a><p>%s</p><p class="label">%s%s</p></li>' % (
+        base, th["slug"], esc(th[lang]["name"]), esc(th[lang]["overview"]),
+        count_line([p for p in unique if theme_slug(p) == th["slug"]]), " · " + t["r_program"] if th.get("lead") else "") for th in themes)
+    selected = [byid[x] for x in rec.get("selected", []) if x in byid]
+    plural = {"journal": "journal articles", "conference": "conference papers", "chapter": "book chapters"}
+    types = " · ".join('<span dir="ltr">%d</span> %s' % (sum(1 for p in peer if p["kind"] == k), plural[k] if lang == "en" else r["kinds"][k])
+                       for k in ("journal", "conference", "chapter") if any(p["kind"] == k for p in peer))
     body = """<div class="coll">
   <header class="coll__head"><h1>{title}</h1><p class="standfirst">{lede}</p></header>
+  <section><h2 class="label">{ov}</h2>{ovb}
+    <p class="rec-count"><b dir="ltr">{np}</b> {lp} · <b dir="ltr">{nw}</b> {lw}</p>
+    <p class="notice">{method} {verified}: <span dir="ltr">{vdate}</span>.</p></section>
   <section><h2 class="label">{themes}</h2><ol class="entries entries--path">{rows}</ol></section>
-  <p class="notice"><a href="{root}publications.html">{all}</a></p>
-</div>""".format(title=t["r_title"], lede=t["r_lede"], themes=t["h_themes"], rows=rows, root=root, all=t["r_all"])
-    alternates = [(lang, t["home"] + "research/"), (t["switch_lang"], other["home"] + "research/"), ("x-default", "research/")]
-    site.write(page, shell(site, lang, page, "%s — %s" % (t["r_title"], AUTHOR[lang]), t["r_lede"], body, "read", alternates))
+  <section><h2 class="label">{selected}</h2><ul class="pub-list">{sel}</ul></section>
+  <section><h2 class="label">{inventory}</h2><p>{inv_lede}</p><p class="label">{types}</p>
+    <p><a href="{base}publications/"><b>{inv_link}</b></a> · <a href="{root}publications.html">{searchable}</a></p></section>
+  <section><h2 class="label">{wp}</h2><p>{wp_lede}</p><ul class="pub-list">{wps}</ul></section>
+</div>""".format(title=t["r_title"], lede=r["lede"], ov=r["ov"], ovb="".join("<p>%s</p>" % esc(x) for x in r["ov_body"]),
+                 np=len(peer), lp=r["n_peer"], nw=len(work), lw=r["n_work"], method=esc(rec["method"][lang]),
+                 verified=r["verified"], vdate=fmt_date(rec["verified"], lang), themes=r["themes"], rows=rows,
+                 selected=r["selected"], sel="".join(item(page, p) for p in selected), inventory=r["inventory"],
+                 inv_lede=r["inv_lede"], types=types, base=base, inv_link=r["inv_link"], root=root, searchable=r["searchable"],
+                 wp=r["wp"], wp_lede=r["wp_lede"], wps="".join(item(page, p, False) for p in work))
+    site.write(page, shell(site, lang, page, "%s — %s" % (t["r_title"], AUTHOR[lang]), r["lede"], body, "read", alts("research/")))
 
+    # ---- inventory and working papers
+    page = t["home"] + "research/publications/index.html"
+    pub = site.rel(page, site.out)
+    years = []
+    for p in peer:
+        if not years or years[-1][0] != p["year"]:
+            years.append((p["year"], []))
+        years[-1][1].append(p)
+    body = """<div class="coll">
+  <header class="coll__head"><p class="label-row"><span><a href="{base}">{research}</a></span><span>·</span><span><span dir="ltr">{n}</span> {lp}</span></p>
+    <h1>{title}</h1><p class="standfirst">{lede}</p><p class="notice">{method} {verified}: <span dir="ltr">{vdate}</span>.</p></header>
+  {years}
+</div>""".format(base=pub + t["home"] + "research/", research=t["r_title"], n=len(peer), lp=r["n_peer"], title=r["inventory"],
+                 lede=r["inv_lede"], method=esc(rec["method"][lang]), verified=r["verified"], vdate=fmt_date(rec["verified"], lang),
+                 years="\n  ".join('<section><h2 class="label" dir="ltr">%d</h2><ul class="pub-list">%s</ul></section>' % (
+                     y, "".join(item(page, p) for p in items)) for y, items in years))
+    site.write(page, shell(site, lang, page, "%s — %s" % (r["inventory"], AUTHOR[lang]), r["inv_lede"], body, "read",
+                           alts("research/publications/")))
+
+    page = t["home"] + "research/working-papers/index.html"
+    pub = site.rel(page, site.out)
+    body = """<div class="coll">
+  <header class="coll__head"><p class="label-row"><span><a href="{base}">{research}</a></span><span>·</span><span><span dir="ltr">{n}</span> {lw}</span></p>
+    <h1>{title}</h1><p class="standfirst">{lede}</p></header>
+  <section><ul class="pub-list">{items}</ul></section>
+</div>""".format(base=pub + t["home"] + "research/", research=t["r_title"], n=len(work), lw=r["n_work"], title=r["wp"],
+                 lede=r["wp_lede"], items="".join(item(page, p, False) for p in work))
+    site.write(page, shell(site, lang, page, "%s — %s" % (r["wp"], AUTHOR[lang]), r["wp_lede"], body, "read",
+                           alts("research/working-papers/")))
+
+    # ---- theme pages
     for th in themes:
         page = t["home"] + "research/%s/index.html" % th["slug"]
         pub, root = site.rel(page, site.out), site.rel(page, ROOT)
-        items = sorted(by[th["slug"]], key=lambda p: -p["year"])
-        work = [p for p in items if p["kind"] == "preprint"]
-        peer = [p for p in items if p["kind"] != "preprint"][:10]
+        items = [p for p in unique if theme_slug(p) == th["slug"]]
+        tw = [p for p in work if p in items]
+        tp = [p for p in peer if p in items]
         parts = []
-        if peer:
+        if tp:
+            parts.append('<section><h2 class="label">%s</h2><ul class="pub-list">%s</ul><p class="notice">%s <a href="%s%sresearch/publications/">%s</a></p></section>' % (
+                r["recent"], "".join(item(page, p) for p in tp[:10]), r["all_in_theme"], pub, t["home"], r["inventory"]))
+        if tw:
             parts.append('<section><h2 class="label">%s</h2><ul class="pub-list">%s</ul></section>' % (
-                t["r_selected"], "".join(pub_item(p, t, root) for p in peer)))
-        if work:
-            parts.append('<section><h2 class="label">%s</h2><ul class="pub-list">%s</ul></section>' % (
-                t["r_wp"], "".join(pub_item(p, t, root) for p in work)))
+                t["r_wp"], "".join(item(page, p, False) for p in tw)))
         refs = set()
         for p in items:
             refs.update(x for x in (p.get("ref"), (p.get("doi") or "").replace("https://doi.org/", ""),
@@ -646,13 +775,82 @@ def research(site, lang, pubs, colls, cfg_themes):
     <h1>{name}</h1><p class="standfirst">{overview}</p>
   </header>
   {parts}
-  <p class="notice"><a href="{root}publications.html">{all}</a></p>
-</div>""".format(pub=pub, home=t["home"], research=t["r_title"], counts=counts(items), name=esc(th[lang]["name"]),
-                 overview=esc(th[lang]["overview"]), parts="\n  ".join(parts), root=root, all=t["r_all"])
-        path = "research/%s/" % th["slug"]
-        alternates = [(lang, t["home"] + path), (t["switch_lang"], other["home"] + path), ("x-default", path)]
+</div>""".format(pub=pub, home=t["home"], research=t["r_title"], counts=count_line(items), name=esc(th[lang]["name"]),
+                 overview=esc(th[lang]["overview"]), parts="\n  ".join(parts))
         site.write(page, shell(site, lang, page, "%s — %s" % (th[lang]["name"], AUTHOR[lang]), th[lang]["overview"],
-                               body, "read", alternates))
+                               body, "read", alts("research/%s/" % th["slug"])))
+
+    # ---- one record per publication (English only: the bibliographic record is in English)
+    if lang != "en":
+        return
+    for p in pubs:
+        i = pid(p)
+        c = cls.get(i, {})
+        page = "research/publications/%s/index.html" % i
+        pub, root = site.rel(page, site.out), site.rel(page, ROOT)
+        is_wp = p["kind"] == "preprint"
+        links = []
+        if p.get("doi"):
+            links.append('<a href="%s">%s</a>' % (esc(doi_url(p)), r["doi"]))
+        if p.get("url"):
+            links.append('<a href="%s">%s</a>' % (esc(p["url"]), r["arxiv"] if "arxiv.org" in p["url"] else r["publisher"]))
+        if p.get("pdf"):
+            links.append('<a href="%s">%s</a>' % (esc(p["pdf"] if p["pdf"].startswith("http") else root + p["pdf"]), r["pdf"]))
+        a = abstracts.get(i)
+        if a:
+            lic = r["abs_lic"]["arxiv"] if a["license"] == "arxiv" else r["abs_lic"]["cc"] % a["license"].upper().replace("CC-", "CC ")
+            abstract = '<section><h2 class="label">%s</h2><p class="rec-abstract">%s</p><p class="notice">%s</p></section>' % (
+                r["abstract"], esc(a["text"]), lic)
+        else:
+            abstract = '<section><h2 class="label">%s</h2><p class="notice">%s</p></section>' % (r["abstract"], r["abs_none"])
+        contrib = ""
+        if c.get("note"):
+            contrib = '<section><h2 class="label">%s</h2><p>%s.</p>%s</section>' % (
+                r["contribution"], esc(c["note"].rstrip(".")),
+                '<p class="label">%s: %s</p>' % (r["method"], esc(c["method"])) if c.get("method") and "title" not in c["method"].lower() else "")
+        th = '<a href="%sresearch/%s/">%s</a>' % (pub, c["theme"], esc(tname[c["theme"]])) if c.get("theme") else ""
+        if c.get("secondary"):
+            th += ' · %s <a href="%sresearch/%s/">%s</a>' % (r["also"], pub, c["secondary"], esc(tname[c["secondary"]]))
+        rel = "".join('<li>%s <a href="%sresearch/publications/%s/">%s</a> (%s, %s)</li>' % (
+            r["same"] if k == "same" else r["rel"], pub, y, esc(byid[y]["title"]), r["kinds"][byid[y]["kind"]], byid[y]["year"])
+            for k, y in twins.get(i, []))
+        cite = "%s (%s). %s. %s.%s" % (p["authors"].rstrip("."), p["year"], p["title"], p["venue"],
+                                      " " + doi_url(p) if p.get("doi") else (" " + p["url"] if p.get("url") else ""))
+        body = """<div class="coll rec">
+  <header class="coll__head">
+    <p class="label-row"><span><a href="{pub}research/">{research}</a></span><span>·</span><span>{kind}</span><span>·</span><span>{year}</span></p>
+    <h1>{title}</h1>
+    <p class="notice">{status}</p>
+    <p class="rec-meta"><span class="label">{l_authors}</span> {authors}</p>
+    <p class="rec-meta"><span class="label">{l_venue}</span> <i>{venue}</i>, {year}</p>
+    {theme}
+  </header>
+  {contrib}
+  {abstract}
+  {links}
+  {rel}
+  <section><h2 class="label">{l_cite}</h2><p class="rec-cite">{cite}</p></section>
+</div>""".format(pub=pub, research=t["r_title"], kind=r["kinds"][p["kind"]], year=p["year"], title=esc(p["title"]),
+                 status=r["wp_note"] if is_wp else r["peer_note"], l_authors=r["authors"], authors=esc(p["authors"].rstrip(".")),
+                 l_venue=r["venue"], venue=esc(p["venue"]),
+                 theme='<p class="rec-meta"><span class="label">%s</span> %s</p>' % (r["theme"], th) if th else "",
+                 contrib=contrib, abstract=abstract,
+                 links='<section><h2 class="label">%s</h2><p>%s</p></section>' % (r["links"], " · ".join(links)) if links else "",
+                 rel='<section><h2 class="label">%s</h2><ul class="entries">%s</ul></section>' % (r["related"], rel) if rel else "",
+                 l_cite=r["cite"], cite=esc(cite))
+        names = [n.strip() for n in re.split(r",\s*(?:and\s+)?|\s+and\s+", p["authors"].rstrip(".")) if n.strip()]
+        ld = {"@context": "https://schema.org", "@type": "ScholarlyArticle" if p["kind"] != "chapter" else "Chapter",
+              "headline": p["title"], "name": p["title"], "author": [{"@type": "Person", "name": n} for n in names],
+              "datePublished": str(p["year"]), "isPartOf": {"@type": "Periodical" if p["kind"] == "journal" else "CreativeWork", "name": p["venue"]},
+              "url": SITE + "research/publications/%s/" % i, "inLanguage": "en"}
+        same = [x for x in (doi_url(p), p.get("url")) if x]
+        if same:
+            ld["sameAs"] = same
+        if is_wp:
+            ld["creativeWorkStatus"] = "Working paper, not peer-reviewed"
+        desc = (c.get("note") or p["title"]).rstrip(".") + "."
+        site.write(page, shell(site, "en", page, "%s — %s" % (p["title"], AUTHOR["en"]), desc, body, "read",
+                               [("en", "research/publications/%s/" % i)], [ld], "article"))
 
 
 def cases(site, lang):

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Code Producers to System Stewards: Rebuilding the BSSE for the Agentic AI Era — Mamdouh Alenezi</title>
+<meta name="description" content="Software engineering education should not become “AI education.” It should prepare graduates to engineer trustworthy systems when implementation is abundant, fast, partially autonomous — and still capable of being wrong.">
+<meta name="author" content="Mamdouh Alenezi">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101820">
+<link rel="canonical" href="https://mamdouhalenezi.com/ideas/rebuilding-the-bsse/">
+<link rel="alternate" type="application/atom+xml" href="https://mamdouhalenezi.com/feed.xml" title="Mamdouh Alenezi">
+<link rel="icon" href="../../images/favicon.ico" sizes="any">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mamdouh Alenezi">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="From Code Producers to System Stewards: Rebuilding the BSSE for the Agentic AI Era — Mamdouh Alenezi">
+<meta property="og:description" content="Software engineering education should not become “AI education.” It should prepare graduates to engineer trustworthy systems when implementation is abundant, fast, partially autonomous — and still capable of being wrong.">
+<meta property="og:url" content="https://mamdouhalenezi.com/ideas/rebuilding-the-bsse/">
+<meta property="og:image" content="https://mamdouhalenezi.com/images/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/publication.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "From Code Producers to System Stewards: Rebuilding the BSSE for the Agentic AI Era", "inLanguage": "en", "datePublished": "2026-08-30", "dateModified": "2026-08-30", "author": {"@type": "Person", "name": "Mamdouh Alenezi", "url": "https://mamdouhalenezi.com/"}, "mainEntityOfPage": "https://mamdouhalenezi.com/ideas/rebuilding-the-bsse/", "description": "Software engineering education should not become “AI education.” It should prepare graduates to engineer trustworthy systems when implementation is abundant, fast, partially autonomous — and still capable of being wrong."}</script>
+</head>
+<body class="publication publication--read">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="site-head__in">
+    <a class="brand" href="../../">Mamdouh Alenezi</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-wrap" aria-label="Primary">
+    <ul class="nav" id="primary-nav">
+      <li><a href="../../ideas/" aria-current="page">Ideas</a></li><li><a href="../../research/">Research</a></li><li><a href="../../ai-strategy/">AI Strategy</a></li><li><a href="../../about.html">About</a></li>
+      <li class="nav-util"><a class="nav-lang" href="../../ar/" hreflang="ar" lang="ar" aria-label="العربية: النسخة العربية">العربية</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="read">
+  <header class="read__head">
+    <p class="label-row"><span><a href="../../collections/evidence-and-verification/">Evidence and Verification in AI-Enabled Software Engineering</a></span><span>·</span><span>Essay</span><span>·</span><span>Practitioner analysis</span></p>
+    <h1>From Code Producers to System Stewards: Rebuilding the BSSE for the Agentic AI Era</h1>
+    <p class="standfirst">Software engineering education should not become “AI education.” It should prepare graduates to engineer trustworthy systems when implementation is abundant, fast, partially autonomous — and still capable of being wrong.</p>
+    <p class="byline">First published August 30, 2026 on <a href="https://medium.com/@malenezi/from-code-producers-to-system-stewards-rebuilding-the-bsse-for-the-agentic-ai-era-ca846735978b">Medium</a></p>
+  </header>
+  <div class="prose">
+<p><em>Software engineering education should not become “AI education.” It should prepare graduates to engineer trustworthy systems when implementation is abundant, fast, partially autonomous — and still capable of being wrong.</em></p>
+<p>For most of computing history, writing code was the expensive part.</p>
+<p>A programmer translated a requirement into logic, then translated that logic into syntax, line by line. Software engineering education grew around that constraint. Students spent years learning to produce implementations, while requirements, architecture, testing, operations, and governance often appeared later in the degree — or in a single course.</p>
+<p>Agentic AI changes the constraint.</p>
+<p>A modern coding agent can inspect a repository, search across files, propose a plan, modify several components, run commands, interpret test failures, revise its work, and prepare a patch. It does not merely complete the next line. It can perform a bounded software-engineering task.</p>
+<p>That does not make software engineering obsolete. It changes where the engineering value sits.</p>
+<p>The graduate entering industry around 2030 may write less code personally while being accountable for far more code produced by people and machines. The central curriculum question is therefore no longer only, “Can this student build software?” It is also:</p>
+<p>Can this student specify, supervise, verify, secure, integrate, and take responsibility for software produced with autonomous assistance?</p>
+<p>That is a different educational target — and universities should start designing for it now.</p>
+<h2 id="adoption-is-rising-faster-than-trust">Adoption is rising faster than trust</h2>
+<p>The strongest case for curriculum change is not a speculative claim that AI will replace programmers. The evidence points to a subtler and more consequential transition: AI use is becoming normal while confidence in its output remains limited.</p>
+<p>In the <a href="https://survey.stackoverflow.co/2025/ai">2025 Stack Overflow Developer Survey</a>, 84% of respondents said they were using or planning to use AI tools in development, and 51% of professional developers reported daily use. Yet only 33% trusted the accuracy of AI output, while 46% distrusted it. The most common frustration, reported by 66%, was that AI solutions were “almost right, but not quite”; 45% said debugging AI-generated code could take more time.</p>
+<p>Those figures describe the emerging job with unusual clarity. Generation is easy to access. Verification is not.</p>
+<p>The productivity evidence reinforces the point. In a controlled GitHub experiment, developers using Copilot completed a bounded JavaScript HTTP-server task <a href="https://github.blog/wp-content/uploads/2023/06/Sea-Change-in-Software-Dev.pdf">55.8% faster</a>. But a 2025 randomized controlled trial by METR studied 16 experienced open-source developers completing 246 real tasks in repositories they knew well. With then-current AI tools, they took <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">19% longer</a>. Before the trial, they expected a 24% speedup; afterward, they still believed they had been 20% faster.</p>
+<p>These findings are not contradictory. They show that “AI productivity” is not one variable. It depends on the task, codebase, developer expertise, quality bar, and cost of reviewing plausible mistakes. A tool can accelerate a short, greenfield implementation while slowing a high-context maintenance task.</p>
+<p>That distinction belongs in a software engineering degree. Graduates should learn to measure productivity and quality, not infer them from how quickly code appears on screen.</p>
+<h2 id="the-object-of-software-engineering-is-changing">The object of software engineering is changing</h2>
+<p>The purpose of software engineering has never been to maximize code production. It is to create and evolve software that satisfies human needs under real constraints.</p>
+<p>Agentic AI makes that definition more important. When implementation becomes cheaper, the bottleneck moves upstream to intent and downstream to assurance:</p>
+<p>Programming remains fundamental. A student who does not understand state, control flow, data structures, memory, concurrency, complexity, networking, databases, and operating systems cannot reliably review what an agent generates.</p>
+<p>The change is not “programming out, prompting in.” It is a rebalancing: less curriculum time spent on repetitive syntax production after mastery has been demonstrated, and more time spent on specification, architecture, diagnosis, verification, security, and engineering judgment.</p>
+<p>This direction is compatible with existing professional expectations. The <a href="https://www.abet.org/wp-content/uploads/2024/11/2025-2026_EAC_Criteria.pdf">ABET 2025–2026 criteria for software engineering programs</a> already require computing fundamentals, software design and construction, requirements analysis, security, verification and validation, and processes appropriate to complex systems. Agentic AI does not invalidate that foundation. It makes the neglected parts of it more urgent.</p>
+<h2 id="the-durable-skill-is-specification-not-prompting">The durable skill is specification — not prompting</h2>
+<p>It is tempting to respond by adding a course called “Prompt Engineering.” That would solve the wrong problem.</p>
+<p>Prompts are an interface. Interfaces change. The durable capability is expressing intent precisely enough that work can be delegated and objectively evaluated.</p>
+<p>Students should become unusually good at turning ambiguity into:</p>
+<p>· requirements and constraints;</p>
+<p>· domain models and architecture decisions;</p>
+<p>· interface contracts and schemas;</p>
+<p>· invariants, preconditions, and postconditions;</p>
+<p>· acceptance criteria and executable examples;</p>
+<p>· test oracles and measurable quality attributes;</p>
+<p>· explicit non-goals and failure behavior.</p>
+<p>An agent can generate a large amount of locally plausible code from a weak specification. That is precisely the danger. Ambiguity no longer produces one developer’s misunderstanding at human speed; it can produce system-wide inconsistency at machine speed.</p>
+<p>Specification should therefore become a studio practice across the degree, not a document students write once in a requirements course. Before delegating a change, students should have to define how success will be observed. After the agent completes it, they should have to show evidence that the implementation satisfies the intent.</p>
+<h2 id="architecture-becomes-more-important-not-less">Architecture becomes more important, not less</h2>
+<p>Coding agents are often impressive inside a well-bounded local context. Real systems are governed by relationships beyond that context: domain rules, security boundaries, deployment assumptions, data contracts, service-level objectives, historical decisions, and organizational ownership.</p>
+<p>This creates the risk of <strong>local correctness with global incoherence</strong>.</p>
+<p>An agent may produce a working component while increasing coupling, duplicating domain logic, weakening authorization, changing a public contract, or creating an operational failure that no unit test detects. The faster code is produced, the faster architectural drift can accumulate.</p>
+<p><a href="https://dora.dev/research/2025/dora-report/">DORA’s 2025 research</a> describes AI as an amplifier of an organization’s existing strengths and weaknesses. Its platform-engineering analysis warns that individual coding gains can disappear into downstream disorder in testing, security, and deployment. High-quality internal platforms and clear feedback loops help convert local speed into system performance; weak delivery systems absorb or reverse the gain.</p>
+<p>A modern BSSE should therefore give architecture more practice, not merely more lecture hours. Students need repeated experience making and defending decisions about modularity, coupling, interfaces, data ownership, failure isolation, deployment, observability, security, and technical debt. They should also learn “architecture as context”: structuring repositories, documentation, decision records, and interfaces so that humans and agents can navigate them safely.</p>
+<h2 id="verification-becomes-the-defining-engineering-discipline">Verification becomes the defining engineering discipline</h2>
+<p>When code is scarce, producing it feels like the main event. When code is abundant, evidence becomes scarce.</p>
+<p>The agentic-era engineer must answer:</p>
+<p>· What claim is this change making?</p>
+<p>· What evidence would falsify it?</p>
+<p>· Which tests are independent of the generated implementation?</p>
+<p>· What important behavior is not captured by the test suite?</p>
+<p>· What happens under malformed input, concurrency, partial failure, or adversarial use?</p>
+<p>· What changed beyond the requested scope?</p>
+<p>· Can the change be traced, monitored, and reversed?</p>
+<p>This requires a curriculum that extends beyond conventional unit testing. Graduates should be comfortable with property-based and metamorphic testing, mutation testing, fuzzing, static and dynamic analysis, differential testing, performance testing, security testing, runtime assertions, observability, and regression analysis.</p>
+<p>They also need to understand a new failure pattern: an agent can generate the implementation and the tests from the same mistaken interpretation. A green test suite is weak evidence when the code and its oracle share a blind spot. Strong assignments should require independent test design, adversarial cases, and explicit evaluation of test quality.</p>
+<p>The scarce engineering capability is shifting from code generation to <strong>confidence generation</strong>.</p>
+<h2 id="debugging-should-move-to-the-center-of-the-degree">Debugging should move to the center of the degree</h2>
+<p>Many programming assignments begin with a blank file and a cleanly stated problem. Professional software engineering rarely does.</p>
+<p>Agentic-era assignments should increasingly begin with an unfamiliar repository and an imperfect change:</p>
+<p>An agent modified this 4,000-line system. The feature appears to work, but one architectural constraint has been violated and a failure occurs only under a particular sequence of events. Find the defect, explain the causal chain, repair it, and demonstrate that the repair is sufficient.</p>
+<p>This format assesses whether a student can build a mental model, navigate evidence, form hypotheses, use tools, isolate a fault, and justify a correction. It also resists superficial outsourcing: generating more code does not substitute for explaining why the system failed.</p>
+<p>Reading, reviewing, debugging, and refactoring unfamiliar code should receive at least as much deliberate practice as greenfield construction.</p>
+<h2 id="a-2030-ready-bsse-eight-competency-pillars">A 2030-ready BSSE: eight competency pillars</h2>
+<p>The answer is not to add “Generative AI 101” to an unchanged degree. The curriculum should be organized around enduring competencies that remain valuable as tools evolve.</p>
+<p>Students do not all need the mathematical depth of machine-learning specialists. But every software engineering graduate should understand how probabilistic components behave in a deterministic system: context limits, structured output, retrieval, tool calling, model selection, latency, cost, caching, evaluation, guardrails, fallbacks, permissions, and human approval.</p>
+<p>The <a href="https://www.sei.cmu.edu/artificial-intelligence-engineering/">Software Engineering Institute</a> frames AI engineering as the combination of systems engineering, software engineering, computer science, and human-centered design needed to create robust, secure, scalable AI systems. That is the right educational lens: AI is not a magic layer placed above software engineering. It is another difficult component that must be engineered.</p>
+<h2 id="a-practical-four-year-progression">A practical four-year progression</h2>
+<p>Universities can introduce this model without allowing AI to hollow out foundational learning.</p>
+<h2 id="year-1-understand">Year 1 — Understand</h2>
+<p>Use AI-restricted assessments where independent mastery matters. Students build mental models of programming, data structures, algorithms, state, debugging, and basic systems. Oral explanation, code tracing, and live diagnosis help establish that the understanding is the student’s own.</p>
+<h2 id="year-2-collaborate">Year 2 — Collaborate</h2>
+<p>Permit AI with disclosure. Students compare human- and AI-produced solutions, review generated code, design independent tests, refactor weak implementations, and document where AI helped or misled them. Requirements, design, version control, teamwork, and software quality become the center of assignments.</p>
+<h2 id="year-3-delegate">Year 3 — Delegate</h2>
+<p>Introduce repository-scale agents and tool-enabled workflows. Students decompose work, prepare context, define acceptance tests, set permissions, inspect diffs, manage rollbacks, and evaluate cost and quality. Courses in architecture, DevSecOps, distributed systems, and verification share a common project environment.</p>
+<h2 id="year-4-orchestrate">Year 4 — Orchestrate</h2>
+<p>Capstones become human–AI engineering projects with production-style accountability. Teams may use multiple agents, but they are assessed on requirements traceability, architecture, verification evidence, security, reliability, operational readiness, and the quality of their delegation decisions — not on lines of code.</p>
+<p>The progression is deliberate:</p>
+<p><strong>Coder → AI-assisted engineer → agent supervisor → software-system steward.</strong></p>
+<h2 id="assessment-must-change-before-the-course-catalog-does">Assessment must change before the course catalog does</h2>
+<p>Curriculum reform often begins by inventing new course titles. A faster and more powerful intervention is to change what existing courses reward.</p>
+<p>A working program is no longer sufficient evidence of competence. An agent can often produce one. Assessment should require a portfolio of accountability:</p>
+<p>\1. problem formulation and assumptions;</p>
+<p>\2. specification and acceptance criteria;</p>
+<p>\3. architecture decisions and trade-offs;</p>
+<p>\4. a record of delegated work and material agent interactions;</p>
+<p>\5. review of generated changes;</p>
+<p>\6. independent verification evidence;</p>
+<p>\7. security and privacy analysis;</p>
+<p>\8. failure and rollback analysis;</p>
+<p>\9. performance, latency, and cost analysis;</p>
+<p>\10. reflection on what should — and should not — have been delegated.</p>
+<p>This is not surveillance of students’ prompts. It is engineering traceability. In professional practice, consequential decisions need a rationale and evidence trail regardless of whether the implementation was written by a person, generated by an agent, or assembled by both.</p>
+<p>Three assignment patterns are especially useful:</p>
+<p><strong>The adversarial handoff.</strong> One team specifies and builds a system; another reviews it, attacks its assumptions, and produces evidence of failure.</p>
+<p><strong>The independent oracle.</strong> An agent may implement the feature, but students must design the test strategy before seeing the generated code and explain why the tests are capable of detecting plausible faults.</p>
+<p><strong>The maintenance capstone.</strong> Students inherit a substantial existing codebase, make a constrained change, preserve its architecture, and operate it. This values code comprehension and system evolution over greenfield spectacle.</p>
+<h2 id="what-to-reduce-and-what-not-to-remove">What to reduce — and what not to remove</h2>
+<p>Curriculum time is finite. More architecture, verification, security, and agentic practice means reducing something else.</p>
+<p>Programs should reduce, but not necessarily eliminate:</p>
+<p>· repeated syntax drills after fluency is demonstrated;</p>
+<p>· predictable greenfield CRUD assignments;</p>
+<p>· framework-specific trivia;</p>
+<p>· manual reproduction of standard algorithms after conceptual mastery;</p>
+<p>· assignments whose only artifact is working code;</p>
+<p>· documentation exercises that reward volume rather than precision and usefulness.</p>
+<p>They should not reduce foundational computer science. The probabilistic nature of AI makes deterministic reasoning more valuable. Students still need concurrency, memory models, algorithmic complexity, type systems, networking, databases, operating systems, and distributed-systems failure modes. These are the tools that let a human recognize when a plausible implementation is unsound.</p>
+<p>The right principle is: <strong>fundamentals first, then deliberate amplification</strong>.</p>
+<h2 id="why-this-matters-for-saudi-arabia">Why this matters for Saudi Arabia</h2>
+<p>The case for reform is particularly strong in fast-digitizing economies.</p>
+<p>The <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/5-region-economy-and-industry-insights/">World Economic Forum’s Future of Jobs Report 2025</a> found that more than 70% of surveyed employers in Saudi Arabia identified technological literacy as a rising skill, followed by networks and cybersecurity and AI and big data. These employers projected that technology could perform 45% of work tasks predominantly autonomously by 2030 — above the global average.</p>
+<p>This is not evidence that software engineering graduates will be unnecessary. Globally, software and applications developers remain among the <a href="https://www.weforum.org/stories/2025/01/future-of-jobs-report-2025-the-fastest-growing-and-declining-jobs/">fastest-growing roles</a>, while 39% of workers’ key skills are expected to change by 2030. The regional opportunity is to graduate engineers who can build and govern the systems driving that transformation, not merely consume tools produced elsewhere.</p>
+<p>For Saudi universities, capstones can be tied to real national-scale domains — digital government, health, logistics, energy, finance, and Arabic-language services — where reliability, security, localization, and accountability are not optional. Industry partners should supply realistic repositories, constraints, and failure scenarios, not only project ideas.</p>
+<h2 id="design-for-the-capabilities-students-will-face-at-graduation">Design for the capabilities students will face at graduation</h2>
+<p>Curricula move slowly; agent capability does not.</p>
+<p>METR’s research uses a “task-completion time horizon”: the length of software task, measured by human expert completion time, at which an agent is predicted to succeed 50% of the time. Its historical results estimated that this horizon doubled roughly every six to seven months. METR also stresses an essential caveat: a 50% horizon does <strong>not</strong> mean tasks below that length can safely be delegated, especially where high reliability or difficult-to-verify outcomes are required. The benchmark tasks are cleaner and more objectively scored than most real work. See METR’s <a href="https://metr.org/time-horizons/">current methodology</a> and <a href="https://metr.org/notes/2026-01-22-time-horizon-limitations/">limitations</a>.</p>
+<p>That caveat is the curriculum argument in miniature. Capability is advancing; reliability and accountability remain engineering problems.</p>
+<p>A student who begins a four-year degree in 2026 enters the workforce around 2030. Designing the program around the limitations of today’s chatbot is as shortsighted as designing an earlier software degree around one programming language. Universities should anchor the curriculum in capabilities that become more valuable as automation improves: abstraction, specification, decomposition, architecture, verification, debugging, security, systems thinking, trade-off analysis, human communication, and professional accountability.</p>
+<h2 id="the-graduate-we-should-be-producing">The graduate we should be producing</h2>
+<p>The agentic era does not reduce software engineering to prompt writing. It reveals what software engineering was supposed to be all along.</p>
+<p>In the past, students learned to communicate with machines through syntax. Now they must also learn to communicate intent through specifications, provide context without losing control, and hold machine-produced work to an engineering standard.</p>
+<p>The BSSE graduate of 2030 should be able to open an unfamiliar system, understand its boundaries, translate an ambiguous need into a verifiable change, decide what to delegate, constrain an agent’s access, evaluate the resulting implementation, detect subtle failures, defend architectural coherence, and produce evidence that the software is safe enough to release.</p>
+<p>That graduate may type fewer lines of code.</p>
+<p>But they will exercise more judgment over more code, more complex systems, and more capable autonomous tools than any previous generation of software engineer.</p>
+<p>That is not the end of software engineering. It is the moment the discipline becomes indispensable.</p>
+  </div>
+  <footer class="read__foot">
+<section class="aside"><h2>Next in this collection</h2><ul class="entries"><li class="entry"><a href="../../ideas/can-you-prove-your-agent-works/" lang="en" dir="auto"><b>Your AI Agent Works. Can You Prove It?</b></a><p dir="auto" lang="en">Why validation became the bottleneck of AI engineering, and what it takes to fix it</p><p class="label">Essay · December 9, 2026</p></li></ul><p><a href="../../collections/evidence-and-verification/">Collection: Evidence and Verification in AI-Enabled Software Engineering</a></p></section>
+<p class="notice">This piece is available in English only. <a href="../../ar/collections/evidence-and-verification/">Related reading in Arabic</a></p>
+<p class="cite"><span class="label">Cite this piece</span> <span dir="auto">Mamdouh Alenezi (2026). From Code Producers to System Stewards: Rebuilding the BSSE for the Agentic AI Era. https://mamdouhalenezi.com/ideas/rebuilding-the-bsse/</span></p>
+  </footer>
+</article>
+</main>
+<footer class="pub-foot">
+  <div class="pub-foot__in">
+    <p class="pub-foot__meta"><a href="../../feed.xml">Feed</a> · <a href="../../contact.html">Contact</a> · &copy; 2026 Mamdouh Alenezi</p>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

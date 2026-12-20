@@ -168,3 +168,12 @@ h2.label{margin:0 0 .2rem;padding-bottom:.7rem;border-bottom:1px solid var(--acc
   .aisx:has(.ref) .ax-toc{display:none}
 }
 }
+
+/* Research records */
+.rec-count{font-size:1.15rem;margin:1.2rem 0 .4rem}
+.rec-count b{font-family:var(--mono);font-weight:500;color:var(--navy)}
+.rec .rec-meta{margin:.35rem 0;color:var(--ink-2)}
+.rec .rec-meta .label{display:inline-block;min-width:7.5rem}
+.rec-abstract{max-width:68ch}
+.rec-cite{font-size:.95rem;color:var(--ink-2);max-width:72ch;overflow-wrap:anywhere}
+.pub-list li>.label{display:block;margin-bottom:.15rem}
