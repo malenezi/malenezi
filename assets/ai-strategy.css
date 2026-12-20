@@ -6,7 +6,7 @@
 .aisx{
   --night:#0d1a32;--night-2:#14264a;--night-line:#26375a;
   --on-night:#f4f1ea;--on-night-2:#b9c2d3;--glow:#cdb383;
-  --ok:#1f7a55;--ok-wash:#ddf1e7;--warn:#a94d16;--warn-wash:#fbe9dc;
+  --ok:#1a6b4a;--ok-wash:#ddf1e7;--warn:#a94d16;--warn-wash:#fbe9dc;
 }
 html{scroll-padding-top:calc(var(--nav-h) + 64px)}
 .aisx p{max-width:68ch}

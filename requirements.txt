@@ -1,0 +1,3 @@
+# Build dependency for the Markdown content layer (branch platform-v2).
+# The existing pages still build with the standard library alone.
+Markdown>=3.5,<4
