@@ -1,5 +1,5 @@
 {
- "note": "How the research hub counts and relates records. 'same_work' lists records of one underlying work published in more than one form: the first id is the primary record and the others are not counted again. 'related' lists distinct publications that share substantial content (for example a journal article that extends a conference paper); both are counted. 'selected' is the owner's choice of publications for the hub; the current list is a provisional seed.",
+ "note": "How the research hub counts and relates records. 'same_work' lists records of one underlying work published in more than one form: the first id is the primary record and the others are not counted again. 'related' lists distinct publications that share substantial content (for example a journal article that extends a conference paper); both are counted. 'selected' is the owner's choice of publications for the hub; chosen on 20 Dec 2026 by Google Scholar citations: the most cited peer-reviewed work in each theme, then the next most cited, at most three per theme and ten in all.",
  "verified": "2026-12-20",
  "same_work": [
   [
@@ -18,19 +18,35 @@
   ]
  ],
  "selected": [
-  "j-116",
-  "j-117",
-  "j-89",
-  "j-87",
-  "j-114",
-  "j-111",
-  "j-113",
-  "j-105",
-  "j-112",
-  "j-109"
+  "j-96",
+  "j-62",
+  "j-93",
+  "j-97",
+  "j-110",
+  "j-79",
+  "j-68",
+  "j-1",
+  "j-56",
+  "j-59"
  ],
  "method": {
   "en": "Counted from this site's publication inventory. A work that appeared in more than one form is counted once. Working papers and preprints are counted separately because they are not peer-reviewed.",
   "ar": "العدد مأخوذ من سجلّ المنشورات في هذا الموقع. العمل الذي نُشر بأكثر من صيغة يُحتسب مرة واحدة، وأوراق العمل والمسوّدات تُحتسب على حدة لأنها غير محكّمة."
+ },
+ "scholar": {
+  "date": "2026-12-20",
+  "rows": 174,
+  "citations": 8857,
+  "h_index": 38,
+  "i10_index": 102,
+  "unmatched_inventory": [
+   "c-25"
+  ],
+  "candidates_to_add": [
+   "A Security Perspective on Adoption and Migration to Mobile Cloud Technology (JOIV, 2017)",
+   "Agentic AI in DevOps: Boosting Software Automation and Collaboration (conference, 2025)",
+   "Complexity and Nesting Evolution in Open Source Software Systems: Experimental Study (Recent Patents on Computer Science, 2019)",
+   "Assessing DevOps Adoption in Saudi Software Teams (Journal of Posthumanism, 2025)"
+  ]
  }
 }
