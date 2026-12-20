@@ -143,7 +143,7 @@ h2.label{margin:0 0 .2rem;padding-bottom:.7rem;border-bottom:1px solid var(--acc
 .ref{display:grid;grid-template-columns:16.5rem minmax(0,1fr);align-items:start}
 .ref-body{min-width:0}
 .ref-rail{position:sticky;top:var(--nav-h);max-height:calc(100vh - var(--nav-h));overflow-y:auto;background:var(--navy);color:var(--on-navy);padding:1.6rem 1.4rem 2rem}
-.ref-rail summary{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brass);cursor:pointer;list-style:none;margin-bottom:1rem}
+.ref-rail summary{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brass-ink);cursor:pointer;list-style:none;margin-bottom:1rem}
 .ref-rail summary::-webkit-details-marker{display:none}
 .ref-rail ol{list-style:none;margin:0;padding:0;counter-reset:ref}
 .ref-rail li{counter-increment:ref;border-top:1px solid var(--navy-line)}
@@ -177,3 +177,10 @@ h2.label{margin:0 0 .2rem;padding-bottom:.7rem;border-bottom:1px solid var(--acc
 .rec-abstract{max-width:68ch}
 .rec-cite{font-size:.95rem;color:var(--ink-2);max-width:72ch;overflow-wrap:anywhere}
 .pub-list li>.label{display:block;margin-bottom:.15rem}
+
+/* Language switch stays visible beside the menu button on small screens */
+.lang-quick{display:none}
+@media (max-width:1080px){
+  .lang-quick{display:inline-flex;align-items:center;min-height:44px;padding:0 .8rem;margin-inline-start:auto;margin-inline-end:.5rem;border:1px solid var(--line);border-radius:6px;background:var(--paper-2);color:var(--ink);font-size:.85rem;font-weight:600;text-decoration:none}
+  .publication .menu-btn{min-width:44px;min-height:44px}
+}

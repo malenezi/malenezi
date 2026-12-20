@@ -258,6 +258,7 @@ def shell(site, lang, page, title, description, body, register="read", alternate
 <header class="site-head">
   <div class="site-head__in">
     <a class="brand" href="{pub}{home}">{brand}</a>
+    <a class="lang-quick" href="{switch_href}" hreflang="{sl}" lang="{sl}" aria-label="{switch_label}">{switch}</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="{menu}">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
