@@ -132,6 +132,123 @@
   "pdf": "https://arxiv.org/pdf/2601.03574"
  },
  {
+  "kind": "preprint",
+  "num": 12,
+  "ref": "P-12",
+  "authors": "Mamdouh Alenezi, Mohammed Akour",
+  "title": "Unlocking Lifelong Learning: A Framework for Integrating Microcredentials in Higher Education",
+  "venue": "SSRN preprint 4729887",
+  "year": 2024,
+  "doi": null,
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4729887",
+  "pdf": null
+ },
+ {
+  "kind": "preprint",
+  "num": 13,
+  "ref": "P-13",
+  "authors": "Mamdouh Alenezi",
+  "title": "Investigating the Software Engineering Roadmap for Smart City Infrastructure Development: Goals and Challenges",
+  "venue": "arXiv preprint arXiv:2305.05574",
+  "year": 2023,
+  "doi": null,
+  "url": "https://arxiv.org/abs/2305.05574",
+  "pdf": "https://arxiv.org/pdf/2305.05574"
+ },
+ {
+  "kind": "preprint",
+  "num": 14,
+  "ref": "P-14",
+  "authors": "Mamdouh Alenezi, Mohammad Zarour, Mohammad Akour",
+  "title": "Can Artificial Intelligence Transform DevOps?",
+  "venue": "arXiv preprint arXiv:2206.00225",
+  "year": 2022,
+  "doi": null,
+  "url": "https://arxiv.org/abs/2206.00225",
+  "pdf": "https://arxiv.org/pdf/2206.00225"
+ },
+ {
+  "kind": "preprint",
+  "num": 15,
+  "ref": "P-15",
+  "authors": "Mamdouh Alenezi",
+  "title": "Factors Hindering the Adoption of DevOps in the Saudi Software Industry",
+  "venue": "arXiv preprint arXiv:2204.09638",
+  "year": 2022,
+  "doi": null,
+  "url": "https://arxiv.org/abs/2204.09638",
+  "pdf": "https://arxiv.org/pdf/2204.09638"
+ },
+ {
+  "kind": "preprint",
+  "num": 16,
+  "ref": "P-16",
+  "authors": "Mamdouh Alenezi",
+  "title": "Investigating Software Testability and Test cases Effectiveness",
+  "venue": "arXiv preprint arXiv:2201.10090",
+  "year": 2022,
+  "doi": null,
+  "url": "https://arxiv.org/abs/2201.10090",
+  "pdf": "https://arxiv.org/pdf/2201.10090"
+ },
+ {
+  "kind": "preprint",
+  "num": 17,
+  "ref": "P-17",
+  "authors": "Mamdouh Alenezi",
+  "title": "Understanding Digital Government Transformation",
+  "venue": "arXiv preprint arXiv:2202.01797",
+  "year": 2022,
+  "doi": null,
+  "url": "https://arxiv.org/abs/2202.01797",
+  "pdf": "https://arxiv.org/pdf/2202.01797"
+ },
+ {
+  "kind": "preprint",
+  "num": 18,
+  "ref": "P-18",
+  "authors": "Mamdouh Alenezi",
+  "title": "Software and Security Engineering in Digital Transformation",
+  "venue": "arXiv preprint arXiv:2201.01359",
+  "year": 2021,
+  "doi": null,
+  "url": "https://arxiv.org/abs/2201.01359",
+  "pdf": "https://arxiv.org/pdf/2201.01359"
+ },
+ {
+  "kind": "journal",
+  "num": 120,
+  "authors": "Layla Alfawzan, Mamdouh Alenezi, Mohammed Akour",
+  "title": "Assessing DevOps Adoption in Saudi Software Teams",
+  "venue": "Journal of Posthumanism, 5(4), 725–747",
+  "year": 2025,
+  "doi": "https://doi.org/10.63332/joph.v5i4.1130",
+  "url": null,
+  "pdf": null
+ },
+ {
+  "kind": "journal",
+  "num": 119,
+  "authors": "Mamdouh Alenezi, Mohammad Zarour, Mohammed Akour",
+  "title": "Complexity and Nesting Evolution in Open Source Software Systems: Experimental Study",
+  "venue": "Recent Advances in Computer Science and Communications, 13(4), 572–578",
+  "year": 2020,
+  "doi": "https://doi.org/10.2174/2213275912666190204134206",
+  "url": null,
+  "pdf": null
+ },
+ {
+  "kind": "journal",
+  "num": 118,
+  "authors": "Mohammad Bin Ghudayyer, Yasir Javed, Mamdouh Alenezi",
+  "title": "A Security Perspective on Adoption and Migration to Mobile Cloud Technology",
+  "venue": "JOIV: International Journal on Informatics Visualization, 1(4), 143–149",
+  "year": 2017,
+  "doi": "https://doi.org/10.30630/joiv.1.4.54",
+  "url": null,
+  "pdf": null
+ },
+ {
   "kind": "journal",
   "num": 117,
   "ref": "",
@@ -1573,6 +1690,18 @@
  },
  {
   "kind": "conference",
+  "num": 28,
+  "ref": "C-28",
+  "authors": "Mohammed Akour, Mamdouh Alenezi",
+  "title": "Agentic AI in DevOps: Boosting Software Automation and Collaboration",
+  "venue": "2025 International Conference on Artificial Intelligence Security and Governance (ICAISG), 35–40",
+  "year": 2025,
+  "doi": "https://doi.org/10.1109/ICAISG68699.2025.11452134",
+  "url": null,
+  "pdf": null
+ },
+ {
+  "kind": "conference",
   "num": 27,
   "ref": "C-27",
   "authors": "Fayez Alanazi and Mamdouh Alenezi",
@@ -1604,7 +1733,7 @@
   "venue": "1st National Conference on Applied Computing and Smart Technologies (ACST'21), July 10, 2021, Sidi Bel Abbès, Algeria",
   "year": 2021,
   "doi": null,
-  "url": null,
+  "url": "https://www.researchgate.net/publication/353165681_Automatic_Feature_Extraction_Method_for_Software_Vulnerability_Prediction",
   "pdf": null
  },
  {

@@ -221,6 +221,17 @@
   "Bug Reports Prioritization: Which Features and Classifier to Use?": "software-quality",
   "DECOBA: Utilizing Developers Communities in Bug Assignment": "software-quality",
   "TRAM: An approach for assigning bug reports using their Metadata": "software-quality",
-  "Towards Test Focus Selection in Integration Testing using Method Level Software Metrics": "software-quality"
+  "Towards Test Focus Selection in Integration Testing using Method Level Software Metrics": "software-quality",
+  "Assessing DevOps Adoption in Saudi Software Teams": "software-quality",
+  "Complexity and Nesting Evolution in Open Source Software Systems: Experimental Study": "software-quality",
+  "A Security Perspective on Adoption and Migration to Mobile Cloud Technology": "software-security",
+  "Agentic AI in DevOps: Boosting Software Automation and Collaboration": "ai-native-software-engineering",
+  "Unlocking Lifelong Learning: A Framework for Integrating Microcredentials in Higher Education": "engineering-education",
+  "Investigating the Software Engineering Roadmap for Smart City Infrastructure Development: Goals and Challenges": "technology-and-innovation",
+  "Can Artificial Intelligence Transform DevOps?": "ai-native-software-engineering",
+  "Factors Hindering the Adoption of DevOps in the Saudi Software Industry": "software-quality",
+  "Investigating Software Testability and Test cases Effectiveness": "software-quality",
+  "Understanding Digital Government Transformation": "technology-and-innovation",
+  "Software and Security Engineering in Digital Transformation": "technology-and-innovation"
  }
 }

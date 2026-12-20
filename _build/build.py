@@ -1453,7 +1453,7 @@ def build_publications(pubs, insights=None):
     data = json.dumps(pubs, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
     arrow = ICONS["arrow"]
-    pre = counts.get("preprint", 0)
+    pre = sum(1 for p in pubs if p["kind"] == "preprint" and p["year"] >= 2026)   # the 2026 program series only
     papers = "".join(
         '<li><div><h3>{t} <span class="badge badge--working">Working paper</span></h3><p>{d}</p>'
         '<p class="pub__links"><a href="https://arxiv.org/abs/{n}" rel="noopener" target="_blank">{i}</a>'
@@ -1470,7 +1470,7 @@ def build_publications(pubs, insights=None):
     status = "".join("<li><b>%s</b><span>%s</span><small>%s</small></li>" % x for x in [
         (counts["reviewed"], "Peer-reviewed publications",
          "Journal articles, conference papers and book chapters, %s." % span),
-        (pre, "Working papers", "arXiv preprints from the 2026 program. Not peer-reviewed."),
+        (counts.get("preprint", 0), "Working papers", "Preprints on arXiv and SSRN, %d of them from the 2026 program. Not peer-reviewed." % pre),
         ("1", "Research program", "AI-native and agentic software engineering, 2026."),
         ("1", "Ongoing direction", "Governing enterprise context for agentic AI. Not yet published."),
     ])

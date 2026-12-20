@@ -39,14 +39,8 @@
   "citations": 8857,
   "h_index": 38,
   "i10_index": 102,
-  "unmatched_inventory": [
-   "c-25"
-  ],
-  "candidates_to_add": [
-   "A Security Perspective on Adoption and Migration to Mobile Cloud Technology (JOIV, 2017)",
-   "Agentic AI in DevOps: Boosting Software Automation and Collaboration (conference, 2025)",
-   "Complexity and Nesting Evolution in Open Source Software Systems: Experimental Study (Recent Patents on Computer Science, 2019)",
-   "Assessing DevOps Adoption in Saudi Software Teams (Journal of Posthumanism, 2025)"
-  ]
+  "unmatched_inventory": [],
+  "candidates_to_add": [],
+  "resolved": "C-25 confirmed by the owner (ResearchGate record). Four works found on Scholar were added on the owner's confirmation with DOIs checked against Crossref: J-118, J-119, J-120, C-28. Seven earlier preprints (2021–2024) were added as working papers P-12 to P-18."
  }
 }
