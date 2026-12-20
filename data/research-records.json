@@ -1,0 +1,36 @@
+{
+ "note": "How the research hub counts and relates records. 'same_work' lists records of one underlying work published in more than one form: the first id is the primary record and the others are not counted again. 'related' lists distinct publications that share substantial content (for example a journal article that extends a conference paper); both are counted. 'selected' is the owner's choice of publications for the hub; the current list is a provisional seed.",
+ "verified": "2026-12-20",
+ "same_work": [
+  [
+   "j-32",
+   "bc-3"
+  ]
+ ],
+ "related": [
+  [
+   "j-9",
+   "c-8"
+  ],
+  [
+   "j-10",
+   "c-9"
+  ]
+ ],
+ "selected": [
+  "j-116",
+  "j-117",
+  "j-89",
+  "j-87",
+  "j-114",
+  "j-111",
+  "j-113",
+  "j-105",
+  "j-112",
+  "j-109"
+ ],
+ "method": {
+  "en": "Counted from this site's publication inventory. A work that appeared in more than one form is counted once. Working papers and preprints are counted separately because they are not peer-reviewed.",
+  "ar": "العدد مأخوذ من سجلّ المنشورات في هذا الموقع. العمل الذي نُشر بأكثر من صيغة يُحتسب مرة واحدة، وأوراق العمل والمسوّدات تُحتسب على حدة لأنها غير محكّمة."
+ }
+}

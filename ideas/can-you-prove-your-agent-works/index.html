@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your AI Agent Works. Can You Prove It? — Mamdouh Alenezi</title>
+<meta name="description" content="Why validation became the bottleneck of AI engineering, and what it takes to fix it">
+<meta name="author" content="Mamdouh Alenezi">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101820">
+<link rel="canonical" href="https://mamdouhalenezi.com/ideas/can-you-prove-your-agent-works/">
+<link rel="alternate" type="application/atom+xml" href="https://mamdouhalenezi.com/feed.xml" title="Mamdouh Alenezi">
+<link rel="icon" href="../../images/favicon.ico" sizes="any">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mamdouh Alenezi">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Your AI Agent Works. Can You Prove It? — Mamdouh Alenezi">
+<meta property="og:description" content="Why validation became the bottleneck of AI engineering, and what it takes to fix it">
+<meta property="og:url" content="https://mamdouhalenezi.com/ideas/can-you-prove-your-agent-works/">
+<meta property="og:image" content="https://mamdouhalenezi.com/images/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/publication.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Your AI Agent Works. Can You Prove It?", "inLanguage": "en", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Person", "name": "Mamdouh Alenezi", "url": "https://mamdouhalenezi.com/"}, "mainEntityOfPage": "https://mamdouhalenezi.com/ideas/can-you-prove-your-agent-works/", "description": "Why validation became the bottleneck of AI engineering, and what it takes to fix it"}</script>
+</head>
+<body class="publication publication--read">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="site-head__in">
+    <a class="brand" href="../../">Mamdouh Alenezi</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-wrap" aria-label="Primary">
+    <ul class="nav" id="primary-nav">
+      <li><a href="../../ideas/" aria-current="page">Ideas</a></li><li><a href="../../research/">Research</a></li><li><a href="../../ai-strategy/">AI Strategy</a></li><li><a href="../../about.html">About</a></li>
+      <li class="nav-util"><a class="nav-lang" href="../../ar/" hreflang="ar" lang="ar" aria-label="العربية: النسخة العربية">العربية</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="read">
+  <header class="read__head">
+    <p class="label-row"><span><a href="../../collections/evidence-and-verification/">Evidence and Verification in AI-Enabled Software Engineering</a></span><span>·</span><span>Essay</span><span>·</span><span>Practitioner analysis</span></p>
+    <h1>Your AI Agent Works. Can You Prove It?</h1>
+    <p class="standfirst">Why validation became the bottleneck of AI engineering, and what it takes to fix it</p>
+    <p class="byline">First published December 9, 2026 on <a href="https://medium.com/@malenezi/your-ai-agent-works-can-you-prove-it-6192c6b48757">Medium</a></p>
+  </header>
+  <div class="prose">
+<p><em>Why validation became the bottleneck of AI engineering, and what it takes to fix it</em></p>
+<p>Building an AI feature has never been cheaper. Knowing whether it works has never been more expensive.</p>
+<p>Most teams shipping LLM applications and agents have felt this. A prompt change takes ten minutes. Confirming that the change did not break something else takes the rest of the week. Engineers reread outputs, domain experts grade spreadsheets of responses, and every model upgrade restarts the cycle.</p>
+<p>The usual diagnosis is that the team needs more testers or more time. I think the diagnosis is wrong. Validation is slow because we are applying the habits of deterministic software to systems that are probabilistic, context-dependent, and constantly changing. The fix is to redesign how trust gets established, and that starts with two words we tend to use as if they meant the same thing.</p>
+<h2 id="evaluation-measures-validation-earns-trust">Evaluation measures. Validation earns trust.</h2>
+<p><strong>AI evaluation</strong> is measurement. You give the system an input, apply grading logic to what it produces, and record the result. Does the answer hold up against the source material? Did the agent call the right tool with the right arguments? Did it finish the task? The output of evaluation is evidence: scores, pass rates, and a catalog of failures.</p>
+<p><strong>Validation</strong> asks a harder question: is this system fit for its purpose in the place where it will run, and can I trust the evidence that says so? An agent can score 95% on a benchmark and still fail in production because it mishandles unusual requests, misreads company policy, or produces answers that are technically correct and operationally useless.</p>
+<p>Validation also has a second job that teams routinely skip. It covers the evaluators themselves. A rigid string-match test will fail a perfectly good answer. An LLM judge will approve a fluent, confident, wrong one. If you have not checked your graders against expert judgment, your scores are numbers without meaning.</p>
+<p>Two neighboring activities complete the picture. <strong>Verification</strong> checks that the system was built to specification. <strong>Monitoring</strong> checks that it keeps performing after release. The four are a loop, and every production failure should travel back around it as a new test case.</p>
+<p>Here is the practical consequence. When validation swallows your team’s week, it is usually because automated evaluation is missing or uncalibrated. Nobody trusts the scores, so people become the test runner.</p>
+<h2 id="why-validation-eats-the-week">Why validation eats the week</h2>
+<p>The typical loop looks like this. A developer builds a feature and tries a few prompts. Something odd appears. The prompt changes. Someone retests the earlier scenarios by hand, finds a new problem, and the loop starts over. Nothing accumulates. Every cycle begins almost from zero and depends on whoever happens to be reviewing that day.</p>
+<p>Seven causes show up again and again:</p>
+<ul>
+<li><strong>Unclear requirements.</strong> Nobody has written down what success means, so every review becomes a debate.</li>
+<li><strong>No evaluation dataset.</strong> Test scenarios live in people’s heads and chat histories.</li>
+<li><strong>Manual assessment of checkable things.</strong> Humans confirm JSON structure, citations, and tool arguments that code could verify in milliseconds.</li>
+<li><strong>Weak criteria.</strong> Two reviewers read “helpful and accurate” and reach different verdicts.</li>
+<li><strong>Unvalidated LLM judges.</strong> The grader is as inconsistent as the system it grades.</li>
+<li><strong>No regression testing.</strong> Every change forces a full manual recheck.</li>
+<li><strong>Testing at the wrong level.</strong> Teams inspect individual responses while the real failures hide in multistep workflows.</li>
+</ul>
+<p>That last cause deserves a number. Agents chain decisions, and reliability compounds. An agent that gets each step right 95% of the time completes a 10-step task only about 60% of the time. At 20 steps it falls to roughly 36%. Spot-checking single responses will never reveal this, because each response looks fine.</p>
+<p>There is also a subtler trap: confusing the quality of the system with the quality of the evaluation. Anthropic’s engineering team describes <a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">a benchmark run where a model scored 42% until grading bugs were fixed, after which it scored about 95%</a>. The agent was fine. The grader was broken. Their advice is to read the transcripts until failures look fair.</p>
+<h2 id="six-shifts-in-how-we-think">Six shifts in how we think</h2>
+<p>Moving from manual to automated testing is only the surface of the change. Underneath it is a different engineering philosophy.</p>
+<p><strong>1. From testing at the end to evaluating from day one.</strong> Write the success criteria before the prompt. A feature without a measurable definition of “working” cannot be validated at any price.</p>
+<p><strong>2. From perfect answers to reliable outcomes.</strong> Stop expecting identical outputs. Ask whether different acceptable answers reach the intended result, and grade what the agent produced, not the route it took.</p>
+<p><strong>3. From inspecting every output to calibrating the judge.</strong> Human experts are too valuable to spend on reading everything. Use them to label a small, high-signal set of real cases, then tune an automated grader until it agrees with them. After that, people audit edge cases and drift.</p>
+<p><strong>4. From testing prompts to testing systems.</strong> Retrieval, reasoning, tool selection, permissions, execution, and the final state of the world all belong in scope.</p>
+<p><strong>5. From a release gate to a continuous loop.</strong> Every meaningful change triggers the relevant evaluations. Every production incident becomes a regression test.</p>
+<p><strong>6. From chasing a score to managing risk.</strong> A 95% pass rate says little until you know what sits in the other 5%, what those failures cost, and which safeguards catch them.</p>
+<p>A note on one popular debate. Some practitioners argue for nuanced quality scales; others insist on binary pass/fail. In my experience the two are compatible. A 1-to-5 rating invites endless argument about the difference between a 3 and a 4. A set of specific binary checks, such as “Does the response cite a source that is absent from the retrieved context?”, gives you nuance through the number of criteria and clarity within each one.</p>
+<p>The principle I would put above all six: do not try to prove the AI never fails. Understand how it fails, measure the consequences, and engineer the system to contain them. This is the risk-based stance of the <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf">NIST AI Risk Management Framework</a>, which treats test, evaluation, verification, and validation as work that runs across the entire AI lifecycle.</p>
+<h2 id="spend-human-attention-where-it-counts">Spend human attention where it counts</h2>
+<p>Automating everything is the wrong goal. The goal is to route each check to the cheapest grader that can be trusted with it. Three layers do the job.</p>
+<p><strong>Layer 1: Deterministic checks.</strong> Format, schema, permissions, calculations, tool parameters, execution results, latency and token budgets. These are code assertions: fast, nearly free, reproducible. Their weakness is brittleness, so use them for properties that have one right answer.</p>
+<p><strong>Layer 2: Model-based grading.</strong> Relevance, groundedness, completeness, instruction following. An LLM judge handles open-ended output well, but it is non-deterministic and must be calibrated against human labels before anyone relies on it. Give each quality dimension its own focused judge, and let the judge answer “unknown” when the evidence is thin.</p>
+<p><strong>Layer 3: Expert human review.</strong> Ambiguity, ethical weight, high-impact decisions, and disputed or low-confidence cases escalated from the layers below.</p>
+<p>Picture 1,000 evaluation cases. Perhaps 700 are settled by deterministic checks, 250 go to a calibrated judge, and 50 reach an expert. Those proportions are illustrative, and the right split depends on risk and task type. The point is the shape: human hours concentrate on the 50 cases where judgment changes the outcome.</p>
+<p>The open-source and commercial tooling for this is mature. DeepEval and Promptfoo cover test-style evaluation and red teaming, Ragas targets retrieval-augmented systems, Langfuse handles tracing and production monitoring, and OpenAI Evals offers graders and datasets. Choose the tool after you have defined what you need to measure. Teams that pick the platform first tend to measure whatever the platform makes easy.</p>
+<h2 id="the-skills-behind-the-shift">The skills behind the shift</h2>
+<p>Evaluation is a hybrid discipline. It borrows from software engineering, statistics, quality engineering, and domain expertise. Five capabilities matter most.</p>
+<p><strong>Evaluation design.</strong> Translating a vague requirement like “helpful and safe” into criteria a grader can apply: rubrics, acceptance thresholds, and datasets that mix normal cases, edge cases, and adversarial inputs. The core skill is deciding what deserves to be measured at all.</p>
+<p><strong>Error analysis.</strong> Reading raw traces, clustering failures into named categories (wrong tool call, hallucinated context, instruction drift), and defining each in one sentence. Aggregate scores tell you that something is wrong. Traces tell you what.</p>
+<p><strong>Judge engineering.</strong> Writing focused grader prompts anchored with boundary examples, then measuring agreement with human experts using precision, recall, or Cohen’s kappa. Equally important is knowing when an LLM judge is the wrong instrument and a regex or a human is the right one.</p>
+<p><strong>Statistical reasoning.</strong> Small test sets produce noisy conclusions. With 100 test cases and an 85% pass rate, the 95% confidence interval spans roughly plus or minus 7 points. A prompt change that moves the score from 85% to 88% has demonstrated nothing yet. Engineers who understand sample size, uncertainty, and distribution shift avoid weeks of chasing noise.</p>
+<p><strong>Evaluation engineering.</strong> Building reproducible harnesses and wiring them into CI/CD so that a regression fails the build automatically. This is what converts evaluation from a meeting into infrastructure.</p>
+<p>For systems that act, add a sixth: <strong>governance and risk judgment</strong>. Once an agent can modify records or execute transactions, someone must classify risks, define escalation paths, and set release criteria proportionate to the damage a failure could cause.</p>
+<p>These skills are reshaping job descriptions. The AI engineer who can connect a model to an application is becoming the baseline. The scarce profile is the engineer who can build, measure, and establish trust, and in small teams that has to be one person.</p>
+<h2 id="what-i-would-do-in-the-next-30-days">What I would do in the next 30 days</h2>
+<p>If I were leading an AI engineering team with a validation problem, I would run four one-week sprints.</p>
+<p><strong>Week 1: Find where the time goes.</strong> Log every hour spent on validation and what it was spent on. Most teams discover that a large share goes to checks a script could perform. Deliverable: a bottleneck assessment.</p>
+<p><strong>Week 2: Define success and build the first dataset.</strong> Write binary criteria for each feature. Collect 20 to 50 cases from real failures, which Anthropic’s team describes as a great start; you do not need hundreds. Deliverable: an initial evaluation suite.</p>
+<p><strong>Week 3: Automate.</strong> Implement the deterministic checks first, then add model-based graders for what remains. Deliverable: an evaluation pipeline that runs on every change.</p>
+<p><strong>Week 4: Calibrate and gate.</strong> Compare judge verdicts with expert labels, fix the disagreements, and connect the suite to CI as a regression gate. Deliverable: an operating model the team can sustain.</p>
+<p>Track five indicators along the way:</p>
+<ul>
+<li>Human validation hours per release</li>
+<li>Share of evaluation cases that run automatically</li>
+<li>Agreement between automated graders and human experts</li>
+<li>Regression detection rate</li>
+<li>Production failure rate and severity</li>
+</ul>
+<p>The fifth keeps the first honest. Cutting validation hours while production failures climb is not progress. The objective is to lower the cost of reliable evidence while holding the quality bar where it is.</p>
+<h2 id="engineering-trust">Engineering trust</h2>
+<p>Traditional software assumes the developer defines the logic and the machine executes it. AI systems behave in ways that are partly probabilistic and sometimes surprising, so pass/fail testing of code alone no longer tells us what we need to know. We are moving from code correctness to behavioral correctness, from test cases to evaluation datasets, from one-time QA to continuous evidence, and from confidence in the developer to measurable confidence in the system.</p>
+<p>That is why I would stop treating evaluation and validation as things that happen after development. They are core engineering capabilities, to be designed, built, automated, and maintained like any other part of the product.</p>
+<p>The advantage in the coming years may not go to the team that ships an agent first. It may go to the team that can show, with the least effort and the greatest confidence, that its agent works.</p>
+  </div>
+  <footer class="read__foot">
+<section class="aside"><h2>Next in this collection</h2><ul class="entries"><li class="entry"><a href="https://medium.com/@malenezi/your-ai-coding-agent-shouldnt-decide-when-code-is-ready-to-ship-f162fb9d724d" lang="en" dir="auto"><b>Your AI Coding Agent Shouldn’t Decide When Code Is Ready to Ship</b></a><p class="label">Essay · November 16, 2026 · on Medium</p></li></ul><p><a href="../../collections/evidence-and-verification/">Collection: Evidence and Verification in AI-Enabled Software Engineering</a></p></section>
+<p class="notice">This piece is available in English only. <a href="../../ar/collections/evidence-and-verification/">Related reading in Arabic</a></p>
+<p class="cite"><span class="label">Cite this piece</span> <span dir="auto">Mamdouh Alenezi (2026). Your AI Agent Works. Can You Prove It?. https://mamdouhalenezi.com/ideas/can-you-prove-your-agent-works/</span></p>
+  </footer>
+</article>
+</main>
+<footer class="pub-foot">
+  <div class="pub-foot__in">
+    <p class="pub-foot__meta"><a href="../../feed.xml">Feed</a> · <a href="../../contact.html">Contact</a> · &copy; 2026 Mamdouh Alenezi</p>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

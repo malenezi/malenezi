@@ -1,7 +1,7 @@
 {
- "note": "Per-paper classification from abstracts, 20 Dec 2026. Awaiting the owner's review. Abstract texts are not stored here.",
+ "note": "Per-paper classification from abstracts, 20 Dec 2026, keyed by record id. Five higher-education papers moved to Education on the owner's rule (20 Dec). Abstract texts are not stored here.",
  "papers": {
-  "P-01": {
+  "p-01": {
    "title": "AI Code Review Requires Revision-Aware Evidence of Concern Resolution",
    "theme": "ai-native-software-engineering",
    "secondary": null,
@@ -10,7 +10,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Argues that AI code review needs revision-specific evidence that a concern was resolved"
   },
-  "P-02": {
+  "p-02": {
    "title": "How AI Changes DevOps Performance: A Mechanism-Based Simulation",
    "theme": "ai-native-software-engineering",
    "secondary": "software-quality",
@@ -19,7 +19,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Separates AI-generated code from agentic AI and models their effects on DORA delivery measures"
   },
-  "P-03": {
+  "p-03": {
    "title": "Reshaping the SDLC for Data- and AI-Centric Systems",
    "theme": "ai-native-software-engineering",
    "secondary": null,
@@ -28,7 +28,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Rethinks the development lifecycle for systems whose behavior comes from data and models"
   },
-  "P-04": {
+  "p-04": {
    "title": "Educating the Agentic Engineer: Curricula, Collaboration, and Continuous Learning in the AI Era",
    "theme": "ai-native-software-engineering",
    "secondary": "engineering-education",
@@ -37,7 +37,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Defines the agentic engineer and the education that role requires"
   },
-  "P-05": {
+  "p-05": {
    "title": "Specification-Driven Development as the Foundation of AI-Native Enterprise Software Engineering",
    "theme": "ai-native-software-engineering",
    "secondary": null,
@@ -46,7 +46,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Sets specification-driven development against vibe coding as the basis for auditable AI-native engineering"
   },
-  "P-06": {
+  "p-06": {
    "title": "From Determinism to Delegation: AI-Native Software Engineering and the Evolution of the Agentic Engineer",
    "theme": "ai-native-software-engineering",
    "secondary": "engineering-education",
@@ -55,7 +55,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Traces the shift from writing deterministic code to supervising autonomous behavior"
   },
-  "P-07": {
+  "p-07": {
    "title": "The Rise of AI-Native Software Engineering: Implications for Practice, Education, and the Future Workforce",
    "theme": "ai-native-software-engineering",
    "secondary": "engineering-education",
@@ -64,7 +64,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Reviews what generative and agentic AI change in practice, education and the workforce"
   },
-  "P-08": {
+  "p-08": {
    "title": "Human-AI Collaboration and the Transformation of Software Engineering Work",
    "theme": "ai-native-software-engineering",
    "secondary": null,
@@ -73,7 +73,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Examines how human-AI collaboration changes software engineering work"
   },
-  "P-09": {
+  "p-09": {
    "title": "Rethinking Software Engineering for Agentic AI Systems",
    "theme": "ai-native-software-engineering",
    "secondary": null,
@@ -82,7 +82,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Asks whether the discipline should be reoriented around orchestration and verification"
   },
-  "P-10": {
+  "p-10": {
    "title": "From Prompt-Response to Goal-Directed Systems: The Evolution of Agentic AI Software Architecture",
    "theme": "ai-native-software-engineering",
    "secondary": null,
@@ -91,7 +91,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Connects agent theory to current agentic AI software architecture"
   },
-  "P-11": {
+  "p-11": {
    "title": "Auditable DevOps Automation via VSM and GQM",
    "theme": "software-quality",
    "secondary": null,
@@ -100,7 +100,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Links value stream mapping and goal-question-metric to prioritize DevOps automation; not an AI paper"
   },
-  "journal117": {
+  "j-117": {
    "title": "AI-Assisted Code Generation in Regulated Enterprises: Evidence, Trade-Offs, and a Risk-Tiered Governance Framework",
    "theme": "ai-native-software-engineering",
    "secondary": null,
@@ -109,7 +109,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Proposes a risk-tiered governance framework for AI code generation in regulated enterprises"
   },
-  "journal116": {
+  "j-116": {
    "title": "Agentic Artificial Intelligence in Software Engineering: Integration Points, Architectural Frameworks, Empirical Evaluation, and Governance",
    "theme": "ai-native-software-engineering",
    "secondary": null,
@@ -118,7 +118,7 @@
    "basis": "Abstract, opening only (OpenAlex)",
    "note": "Maps where agentic AI enters software engineering, with architecture, evaluation and governance"
   },
-  "journal114": {
+  "j-114": {
    "title": "The enduring impact of gamification on software engineering students’ engagement",
    "theme": "engineering-education",
    "secondary": null,
@@ -127,7 +127,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Measures the lasting effect of gamification on student engagement"
   },
-  "journal115": {
+  "j-115": {
    "title": "Research on the Implementation of Financial Risk Control Models and Algorithms Based on Machine Learning",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -136,7 +136,7 @@
    "basis": "Abstract (Crossref)",
    "note": "Financial risk-control modeling; outside the five themes and held under Technology for want of a better place"
   },
-  "journal113": {
+  "j-113": {
    "title": "A Unified Meta Model for Converting Architecture Decisions Into DevOps Pipelines",
    "theme": "software-quality",
    "secondary": null,
@@ -145,7 +145,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Converts architecture decisions into DevOps pipelines with traceability"
   },
-  "BC-3": {
+  "bc-3": {
    "title": "An Efficient, Secure, and Queryable Encryption for NoSQL-Based Databases Hosted on Untrusted Cloud Environments",
    "theme": "software-security",
    "secondary": "technology-and-innovation",
@@ -154,7 +154,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Queryable encryption for NoSQL databases on untrusted clouds; book-chapter version of J-32"
   },
-  "BC-2": {
+  "bc-2": {
    "title": "Anonymous Authentication for Privacy Preserving of Multimedia Data in the Cloud",
    "theme": "software-security",
    "secondary": "technology-and-innovation",
@@ -163,7 +163,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Anonymous authentication and privacy for multimedia data in the cloud"
   },
-  "BC-1": {
+  "bc-1": {
    "title": "Android Application Security Scanning Process",
    "theme": "software-security",
    "secondary": null,
@@ -172,7 +172,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Describes the security scanning process for Android applications"
   },
-  "J-112": {
+  "j-112": {
    "title": "Reducing Environmental Impact with Sustainable Serverless Computing",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -181,7 +181,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Assesses the environmental case for serverless computing"
   },
-  "J-111": {
+  "j-111": {
    "title": "A Framework to Evaluate Software Engineering Program Using SWEBOK Version 4",
    "theme": "engineering-education",
    "secondary": null,
@@ -190,7 +190,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Evaluates a software engineering program against SWEBOK version 4"
   },
-  "J-110": {
+  "j-110": {
    "title": "AI-Driven Innovations in Software Engineering: A Review of Current Practices and Future Directions",
    "theme": "ai-native-software-engineering",
    "secondary": null,
@@ -199,7 +199,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Reviews AI-driven practices across the software engineering lifecycle"
   },
-  "J-109": {
+  "j-109": {
    "title": "Transforming Application Development With Serverless Computing",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -208,7 +208,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Examines how serverless computing changes application development"
   },
-  "J-108": {
+  "j-108": {
    "title": "Evolving Microcredential Strategies for Enhancing Employability: Employer and Student Perspectives",
    "theme": "engineering-education",
    "secondary": null,
@@ -217,7 +217,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Updates a microcredential framework for employability"
   },
-  "J-107": {
+  "j-107": {
    "title": "Empowering student entrepreneurship skills: A software engineering course for innovation and real-world impact",
    "theme": "engineering-education",
    "secondary": null,
@@ -226,7 +226,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Reports a software entrepreneurship course at Prince Sultan University"
   },
-  "J-106": {
+  "j-106": {
    "title": "Integrating environmental social and governance values into higher education curriculum",
    "theme": "engineering-education",
    "secondary": null,
@@ -235,7 +235,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Integrates ESG values into higher education; institutional rather than software engineering education"
   },
-  "J-105": {
+  "j-105": {
    "title": "Enhancing Software Co-Change Prediction: Leveraging Hybrid Approaches for Improved Accuracy",
    "theme": "software-quality",
    "secondary": null,
@@ -244,7 +244,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Predicts software co-changes by combining traditional and deep learning methods"
   },
-  "J-104": {
+  "j-104": {
    "title": "Enhancing DevOps Engineering Education Through System-Based Learning Approach",
    "theme": "engineering-education",
    "secondary": "software-quality",
@@ -253,7 +253,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Teaches DevOps through system-based learning"
   },
-  "J-103": {
+  "j-103": {
    "title": "A framework for integrating intelligent transportation systems with smart city infrastructure",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -262,7 +262,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Integrates intelligent transportation systems with smart-city infrastructure"
   },
-  "J-102": {
+  "j-102": {
    "title": "Interoperability for intelligent traffic management systems in smart cities",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -271,7 +271,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Examines interoperability in intelligent traffic management systems"
   },
-  "J-101": {
+  "j-101": {
    "title": "Driving the future: Leveraging digital transformation for sustainable transportation",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -280,7 +280,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Digital transformation for sustainable transportation"
   },
-  "J-100": {
+  "j-100": {
    "title": "Software Engineering Techniques for Building Sustainable Cities with Electric Vehicles",
    "theme": "technology-and-innovation",
    "secondary": "software-quality",
@@ -289,16 +289,16 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Software engineering for electric-vehicle systems in sustainable cities"
   },
-  "J-99": {
+  "j-99": {
    "title": "Digital Transformation Blueprint in Higher Education: A Case Study of PSU",
-   "theme": "technology-and-innovation",
-   "secondary": "engineering-education",
+   "theme": "engineering-education",
+   "secondary": "technology-and-innovation",
    "method": "Case study",
    "fit": "strong",
    "basis": "Abstract (OpenAlex)",
-   "note": "Digital transformation blueprint at a university (PSU); an institutional transformation case"
+   "note": "Proposes a sustainable digital transformation environment for a university, with Prince Sultan University as the case"
   },
-  "J-98": {
+  "j-98": {
    "title": "A Case Study on Sustainable Quality Assurance in Higher Education",
    "theme": "engineering-education",
    "secondary": null,
@@ -307,25 +307,25 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Sustainable quality assurance and KPIs in higher education"
   },
-  "J-97": {
+  "j-97": {
    "title": "The Need of Integrating Digital Education in Higher Education: Challenges and Opportunities",
-   "theme": "technology-and-innovation",
-   "secondary": "engineering-education",
+   "theme": "engineering-education",
+   "secondary": "technology-and-innovation",
    "method": "Synthesis",
    "fit": "strong",
    "basis": "Abstract (OpenAlex)",
-   "note": "Challenges and opportunities of digital education in higher education"
+   "note": "Sets out the challenges and resources involved in bringing digital education into higher education"
   },
-  "J-96": {
+  "j-96": {
    "title": "Digital Learning and Digital Institution in Higher Education",
-   "theme": "technology-and-innovation",
-   "secondary": "engineering-education",
-   "method": "Review",
+   "theme": "engineering-education",
+   "secondary": "technology-and-innovation",
+   "method": "Overview study",
    "fit": "strong",
    "basis": "Abstract (OpenAlex)",
-   "note": "Digital learning and the digital institution in higher education"
+   "note": "Characterizes how digital transformation has been implemented in higher education institutions and where digital learning sits in that ecosystem"
   },
-  "J-95": {
+  "j-95": {
    "title": "Optimization of DevOps Transformation for Cloud-Based Applications",
    "theme": "software-quality",
    "secondary": "technology-and-innovation",
@@ -334,7 +334,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Optimizes DevOps transformation for cloud applications"
   },
-  "J-94": {
+  "j-94": {
    "title": "Ensemble and Base Learner ML Techniques for Traffic Accident Severity Prediction: A Comparison Study",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -343,16 +343,16 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Predicts traffic accident severity; related to the transportation work but not to software engineering"
   },
-  "J-93": {
+  "j-93": {
    "title": "Higher Education Future in the Era of Digital Transformation",
-   "theme": "technology-and-innovation",
-   "secondary": "engineering-education",
-   "method": "Study",
-   "fit": "strong",
+   "theme": "engineering-education",
+   "secondary": null,
+   "method": "Investigative study",
+   "fit": "partial",
    "basis": "Abstract (OpenAlex)",
-   "note": "Future of higher education under digital transformation"
+   "note": "Examines the digital shift that COVID-19 forced on education and the digital divides it exposed; concerns students and basic education more than engineering programs"
   },
-  "J-92": {
+  "j-92": {
    "title": "QoS-Aware Cloud Service Recommendation Using Metaheuristic Approach",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -361,7 +361,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Recommends cloud services by quality-of-service attributes"
   },
-  "J-91": {
+  "j-91": {
    "title": "Factor Prioritization for Effectively Implementing DevOps in Software Development Organizations: A SWOT-AHP Approach",
    "theme": "software-quality",
    "secondary": null,
@@ -370,7 +370,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Prioritizes the factors for implementing DevOps in software organizations"
   },
-  "J-90": {
+  "j-90": {
    "title": "Software Refactoring Prediction Using SVM and Optimization Algorithms",
    "theme": "software-quality",
    "secondary": null,
@@ -379,7 +379,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Predicts refactoring needs"
   },
-  "J-89": {
+  "j-89": {
    "title": "Hybrid Representation to Locate Vulnerable Lines of Code",
    "theme": "software-security",
    "secondary": null,
@@ -388,7 +388,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Locates vulnerable lines of code"
   },
-  "J-88": {
+  "j-88": {
    "title": "Methodical Software Testing Course in Higher Education",
    "theme": "engineering-education",
    "secondary": "software-quality",
@@ -397,7 +397,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Designs a software testing course aligned with standards and industry needs"
   },
-  "J-87": {
+  "j-87": {
    "title": "Synthesizing secure software development activities for linear and agile lifecycle models",
    "theme": "software-security",
    "secondary": null,
@@ -406,16 +406,16 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Synthesizes secure development activities for linear and agile lifecycles"
   },
-  "J-86": {
+  "j-86": {
    "title": "Deep Dive into Digital Transformation in Higher Education Institutions",
-   "theme": "technology-and-innovation",
-   "secondary": "engineering-education",
+   "theme": "engineering-education",
+   "secondary": "technology-and-innovation",
    "method": "Review",
    "fit": "strong",
    "basis": "Abstract (OpenAlex)",
-   "note": "Digital transformation in higher education institutions and its challenges"
+   "note": "Reviews models for digital transformation in higher education institutions and the challenges they face"
   },
-  "J-85": {
+  "j-85": {
    "title": "Open-Source Machine Learning Software Systems: Architectural Analysis",
    "theme": "software-quality",
    "secondary": null,
@@ -424,7 +424,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Analyzes the architecture of open-source machine-learning software"
   },
-  "J-84": {
+  "j-84": {
    "title": "The COVID-19 pandemic: when e-learning becomes mandatory not complementary",
    "theme": "engineering-education",
    "secondary": null,
@@ -433,7 +433,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "E-learning during COVID-19; general higher education rather than engineering education"
   },
-  "J-83": {
+  "j-83": {
    "title": "An Ontological Framework for Healthcare Web Applications Security",
    "theme": "software-security",
    "secondary": null,
@@ -442,7 +442,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Security of healthcare web applications"
   },
-  "J-82": {
+  "j-82": {
    "title": "Internal Quality Evolution of Open-Source Software Systems",
    "theme": "software-quality",
    "secondary": null,
@@ -451,7 +451,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Internal quality evolution of open-source systems"
   },
-  "J-81": {
+  "j-81": {
    "title": "Software process improvement initiative in medium size IT organization: a case study",
    "theme": "software-quality",
    "secondary": null,
@@ -460,7 +460,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Software process improvement in a mid-size IT organization"
   },
-  "J-80": {
+  "j-80": {
    "title": "Exploring Software Security Test Generation Techniques: Challenges and Opportunities",
    "theme": "software-security",
    "secondary": "software-quality",
@@ -469,7 +469,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Security test generation techniques"
   },
-  "J-79": {
+  "j-79": {
    "title": "Ensuring data integrity of healthcare information in the era of digital health",
    "theme": "software-security",
    "secondary": null,
@@ -478,7 +478,7 @@
    "basis": "Abstract (Crossref)",
    "note": "Data integrity of healthcare information"
   },
-  "J-78": {
+  "j-78": {
    "title": "Safeguarding Cloud Computing Infrastructure: A Security Analysis",
    "theme": "software-security",
    "secondary": "technology-and-innovation",
@@ -487,7 +487,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Security of cloud computing infrastructure"
   },
-  "J-77": {
+  "j-77": {
    "title": "Monitoring People’s Emotions and Symptoms from Arabic Tweets during the COVID-19 Pandemic",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -496,7 +496,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Emotion and symptom monitoring during COVID-19; outside the five themes"
   },
-  "J-76": {
+  "j-76": {
    "title": "Evaluating the Impact of Software Security Tactics: A Design Perspective",
    "theme": "software-security",
    "secondary": null,
@@ -505,7 +505,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Impact of security tactics in web application design"
   },
-  "J-75": {
+  "j-75": {
    "title": "A reference measurement framework of software security product quality (SPQNFSR)",
    "theme": "software-security",
    "secondary": "software-quality",
@@ -514,7 +514,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Measures security as a product-quality requirement"
   },
-  "J-74": {
+  "j-74": {
    "title": "Efficient Deep Features Learning for Vulnerability Detection Using Character N-Gram Embedding",
    "theme": "software-security",
    "secondary": null,
@@ -523,7 +523,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Vulnerability detection"
   },
-  "J-73": {
+  "j-73": {
    "title": "SQL injection attacks countermeasures assessments",
    "theme": "software-security",
    "secondary": null,
@@ -532,7 +532,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Countermeasures for SQL injection"
   },
-  "J-72": {
+  "j-72": {
    "title": "Evaluating the Impact of Malware Analysis Techniques for Securing Web Applications through a Decision-Making Framework under Fuzzy Environment",
    "theme": "software-security",
    "secondary": null,
@@ -541,7 +541,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Evaluates malware analysis techniques for web applications"
   },
-  "J-71": {
+  "j-71": {
    "title": "Security controls in infrastructure as code",
    "theme": "software-security",
    "secondary": "software-quality",
@@ -550,7 +550,7 @@
    "basis": "Abstract (Crossref)",
    "note": "Security controls in infrastructure as code"
   },
-  "J-70": {
+  "j-70": {
    "title": "A sustainable procedural method of software design process improvements",
    "theme": "software-quality",
    "secondary": null,
@@ -559,7 +559,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Software design process improvement"
   },
-  "J-69": {
+  "j-69": {
    "title": "Harnessing deep learning algorithms to predict software refactoring",
    "theme": "software-quality",
    "secondary": null,
@@ -568,7 +568,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Refactoring prediction"
   },
-  "J-68": {
+  "j-68": {
    "title": "Evaluating the Impact of Blockchain Models for Secure and Trustworthy Electronic Healthcare Records",
    "theme": "software-security",
    "secondary": null,
@@ -577,7 +577,7 @@
    "basis": "Abstract (Semantic Scholar)",
    "note": "Blockchain models for electronic health records; security of data more than software security"
   },
-  "J-67": {
+  "j-67": {
    "title": "Fuzzy Multi Criteria Decision Analysis Method for Assessing Security Design Tactics for Web Applications",
    "theme": "software-security",
    "secondary": null,
@@ -586,7 +586,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Assesses security design tactics for web applications"
   },
-  "J-66": {
+  "j-66": {
    "title": "Ontology-Based Context-sensitive Software Security Knowledge Management Modeling",
    "theme": "software-security",
    "secondary": null,
@@ -595,7 +595,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Context-sensitive security knowledge management"
   },
-  "J-65": {
+  "j-65": {
    "title": "DevOps Process Model Adoption in Saudi Arabia: An Empirical Study",
    "theme": "software-quality",
    "secondary": null,
@@ -604,7 +604,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "DevOps adoption in Saudi Arabia"
   },
-  "J-64": {
+  "j-64": {
    "title": "Exploring the Connection between Design Smells and Security Vulnerabilities",
    "theme": "software-security",
    "secondary": "software-quality",
@@ -613,7 +613,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Connects design smells with security vulnerabilities"
   },
-  "J-63": {
+  "j-63": {
    "title": "A New Approach to Locate Software Vulnerabilities Using Code Metrics",
    "theme": "software-security",
    "secondary": null,
@@ -622,7 +622,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Locates vulnerabilities"
   },
-  "J-62": {
+  "j-62": {
    "title": "Healthcare Data Breaches: Insights and Implications",
    "theme": "software-security",
    "secondary": null,
@@ -631,7 +631,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Healthcare data breaches and their cost"
   },
-  "J-61": {
+  "j-61": {
    "title": "The Use of Ensemble Models for Multiple Class and Binary Class Classification for Improving Intrusion Detection Systems",
    "theme": "software-security",
    "secondary": null,
@@ -640,7 +640,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Intrusion detection; network security rather than software security"
   },
-  "J-60": {
+  "j-60": {
    "title": "Deep Learning for Software Vulnerabilities Detection Using Code Metrics",
    "theme": "software-security",
    "secondary": null,
@@ -649,7 +649,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Vulnerability detection"
   },
-  "J-59": {
+  "j-59": {
    "title": "The Influence of Deep Learning Algorithms Factors in Software Fault Prediction",
    "theme": "software-quality",
    "secondary": null,
@@ -658,7 +658,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Software fault prediction"
   },
-  "J-58": {
+  "j-58": {
    "title": "Evaluating Performance of Software Durability through an Integrated Fuzzy-Based Symmetrical Method of ANP and TOPSIS",
    "theme": "software-quality",
    "secondary": null,
@@ -667,7 +667,7 @@
    "basis": "Abstract (Crossref)",
    "note": "Evaluates software durability"
   },
-  "J-57": {
+  "j-57": {
    "title": "Essential Activities for Secure Software Development",
    "theme": "software-security",
    "secondary": null,
@@ -676,7 +676,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Essential activities for secure software development"
   },
-  "J-56": {
+  "j-56": {
    "title": "Optimal Cooperative Offloading Scheme For Energy Efficient Multi-Access Edge Computation",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -685,7 +685,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Energy-efficient offloading in edge computing; networking research"
   },
-  "J-55": {
+  "j-55": {
    "title": "Test Suites Effectiveness Evolution in Open Source Systems: Empirical Study",
    "theme": "software-quality",
    "secondary": null,
@@ -694,7 +694,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "How test-suite effectiveness evolves in open-source systems"
   },
-  "J-54": {
+  "j-54": {
    "title": "A Unified Fuzzy-Based Symmetrical Multi-Criteria Decision-Making Method for Evaluating Sustainable-Security of Web Applications",
    "theme": "software-security",
    "secondary": null,
@@ -703,7 +703,7 @@
    "basis": "Abstract (Crossref)",
    "note": "Sustainable security of web applications"
   },
-  "J-53": {
+  "j-53": {
    "title": "A Framework for Producing Effective and Efficient Secure Code through Malware Analysis",
    "theme": "software-security",
    "secondary": null,
@@ -712,7 +712,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Secure coding informed by malware analysis"
   },
-  "J-52": {
+  "j-52": {
    "title": "An automated approach to fix buffer overflows",
    "theme": "software-security",
    "secondary": null,
@@ -721,7 +721,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Fixes buffer overflows automatically"
   },
-  "J-51": {
+  "j-51": {
    "title": "Evaluating Performance of Web Application Security through a Fuzzy based Hybrid Multi-Criteria Decision-Making Approach: Design Tactics Perspective",
    "theme": "software-security",
    "secondary": null,
@@ -730,7 +730,7 @@
    "basis": "Abstract (Semantic Scholar)",
    "note": "Web application security from a design-tactics view"
   },
-  "J-50": {
+  "j-50": {
    "title": "On the Relationship between Software Complexity and Security",
    "theme": "software-security",
    "secondary": "software-quality",
@@ -739,7 +739,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Relationship between software complexity and security"
   },
-  "J-49": {
+  "j-49": {
    "title": "Securing Web Applications through a Framework of Source Code Analysis",
    "theme": "software-security",
    "secondary": null,
@@ -748,7 +748,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Source code analysis for securing web applications"
   },
-  "J-48": {
+  "j-48": {
    "title": "Empirical Analysis of Object-Oriented Software Test Suite Evolution",
    "theme": "software-quality",
    "secondary": null,
@@ -757,7 +757,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Test-suite evolution in object-oriented software"
   },
-  "J-47": {
+  "j-47": {
    "title": "The Impact of Co-evolution of Code Production and Test Suites through Software Releases in Open Source Software Systems",
    "theme": "software-quality",
    "secondary": null,
@@ -766,7 +766,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Co-evolution of production code and test suites"
   },
-  "J-46": {
+  "j-46": {
    "title": "Measuring the Sustainable-Security of Web Applications Through a Fuzzy-Based Integrated Approach of AHP and TOPSIS",
    "theme": "software-security",
    "secondary": null,
@@ -775,7 +775,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Measures sustainable security of web applications"
   },
-  "J-45": {
+  "j-45": {
    "title": "A source code perspective framework to produce secure web applications",
    "theme": "software-security",
    "secondary": null,
@@ -784,7 +784,7 @@
    "basis": "Abstract (Crossref)",
    "note": "Source-code framework for secure web applications"
   },
-  "J-44": {
+  "j-44": {
    "title": "Security assessment of four open source software systems",
    "theme": "software-security",
    "secondary": null,
@@ -793,7 +793,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Assesses four open-source systems"
   },
-  "J-43": {
+  "j-43": {
    "title": "Open Source Web-Based Software: Security Challenges and Assessment Methodologies",
    "theme": "software-security",
    "secondary": null,
@@ -802,7 +802,7 @@
    "basis": "Abstract (Crossref)",
    "note": "Security challenges and assessment methods for open-source web software"
   },
-  "J-42": {
+  "j-42": {
    "title": "DevOps Development Process Awareness and Adoption -The Case of Saudi Arabia",
    "theme": "software-quality",
    "secondary": null,
@@ -811,7 +811,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "DevOps awareness and adoption in Saudi Arabia"
   },
-  "J-41": {
+  "j-41": {
    "title": "Security Risks in the Software Development Lifecycle",
    "theme": "software-security",
    "secondary": null,
@@ -820,7 +820,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Security risks across the development lifecycle"
   },
-  "J-40": {
+  "j-40": {
    "title": "A Research on DevOps Maturity Models",
    "theme": "software-quality",
    "secondary": null,
@@ -829,7 +829,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "DevOps maturity models"
   },
-  "J-39": {
+  "j-39": {
    "title": "Security assessment framework for educational ERP systems",
    "theme": "software-security",
    "secondary": null,
@@ -838,7 +838,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Security of educational ERP systems"
   },
-  "J-38": {
+  "j-38": {
    "title": "Security durability assessment through fuzzy analytic hierarchy process",
    "theme": "software-security",
    "secondary": null,
@@ -847,7 +847,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Assesses security durability"
   },
-  "J-37": {
+  "j-37": {
    "title": "Usable-Security Assessment Through A Decision Making Procedure",
    "theme": "software-security",
    "secondary": null,
@@ -856,7 +856,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Assesses usable security"
   },
-  "J-36": {
+  "j-36": {
    "title": "Measuring Security Durability of Software through Fuzzy-Based Decision-Making Process",
    "theme": "software-security",
    "secondary": null,
@@ -865,7 +865,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Measures security durability"
   },
-  "J-35": {
+  "j-35": {
    "title": "Using Public Vulnerabilities Data to Self-Heal Security Issues in Software Systems",
    "theme": "software-security",
    "secondary": null,
@@ -874,7 +874,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Uses public vulnerability data to repair insecure code"
   },
-  "J-34": {
+  "j-34": {
    "title": "Multi-level Fuzzy System for Usable-Security Assessment",
    "theme": "software-security",
    "secondary": null,
@@ -883,7 +883,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Assesses usable security"
   },
-  "J-33": {
+  "j-33": {
    "title": "Usable-Security Attribute Evaluation Using Fuzzy Analytic Hierarchy Process",
    "theme": "software-security",
    "secondary": null,
@@ -892,7 +892,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Evaluates usable-security attributes"
   },
-  "J-32": {
+  "j-32": {
    "title": "An Efficient, Secure, and Queryable Encryption for NoSQL-Based Databases Hosted on Untrusted Cloud Environments",
    "theme": "software-security",
    "secondary": "technology-and-innovation",
@@ -901,7 +901,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Queryable encryption for NoSQL databases on untrusted clouds"
   },
-  "J-31": {
+  "j-31": {
    "title": "Predicting the Popularity of Saudi Multinational Enterprises Using a Data Mining Technique",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -910,7 +910,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Popularity of Saudi multinational enterprises; outside the five themes"
   },
-  "J-30": {
+  "j-30": {
    "title": "STORE: Security Threat Oriented Requirements Engineering Methodology",
    "theme": "software-security",
    "secondary": null,
@@ -919,7 +919,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Threat-oriented security requirements engineering"
   },
-  "J-29": {
+  "j-29": {
    "title": "Are Open Source Web Applications Secure? Static Analysis Findings",
    "theme": "software-security",
    "secondary": null,
@@ -928,7 +928,7 @@
    "basis": "Title only; abstract not found",
    "note": "Security of open-source web applications"
   },
-  "J-28": {
+  "j-28": {
    "title": "An Empirical Study of Bad Smells during Software Evolution Using Designite Tool",
    "theme": "software-quality",
    "secondary": null,
@@ -937,7 +937,7 @@
    "basis": "Abstract (Crossref)",
    "note": "Bad smells during software evolution"
   },
-  "J-27": {
+  "j-27": {
    "title": "Discovering the Relationship Between Software Complexity and Software Vulnerabilities",
    "theme": "software-security",
    "secondary": "software-quality",
@@ -946,7 +946,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Relationship between complexity and vulnerabilities"
   },
-  "J-26": {
+  "j-26": {
    "title": "CLUBA: A Clustering-Based Approach for Bug Assignment",
    "theme": "software-quality",
    "secondary": null,
@@ -955,7 +955,7 @@
    "basis": "Title only; abstract not found",
    "note": "Bug assignment"
   },
-  "J-25": {
+  "j-25": {
    "title": "Application Centric Virtual Machine Placements to Minimize Bandwidth Utilization in Datacenters",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -964,7 +964,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Virtual machine placement in data centers; cloud infrastructure research"
   },
-  "J-24": {
+  "j-24": {
    "title": "Efficient Denial of Service Attacks Detection in Wireless Sensor Networks",
    "theme": "software-security",
    "secondary": null,
@@ -973,7 +973,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Denial-of-service detection in wireless sensor networks; network security"
   },
-  "J-23": {
+  "j-23": {
    "title": "Security Testing Framework for Web Applications",
    "theme": "software-security",
    "secondary": null,
@@ -982,7 +982,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Security testing of web applications"
   },
-  "J-22": {
+  "j-22": {
    "title": "Software Architecture Understandability in Object-Oriented Systems",
    "theme": "software-quality",
    "secondary": null,
@@ -991,7 +991,7 @@
    "basis": "Abstract (Crossref)",
    "note": "Architecture understandability in object-oriented systems"
   },
-  "J-21": {
+  "j-21": {
    "title": "ERP Implementation Failures in Saudi Arabia: Key Findings",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -1000,7 +1000,7 @@
    "basis": "Title only; abstract not found",
    "note": "ERP implementation failures in Saudi Arabia; an institutional technology case"
   },
-  "J-20": {
+  "j-20": {
    "title": "Cloud based SDN and NFV architectures for IoT infrastructure",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -1009,7 +1009,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Cloud-based SDN and NFV for the Internet of Things"
   },
-  "J-19": {
+  "j-19": {
    "title": "Using Categorical Features in Mining Bug Tracking Systems to Assign Bug Reports",
    "theme": "software-quality",
    "secondary": null,
@@ -1018,7 +1018,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Bug report assignment using categorical features"
   },
-  "J-18": {
+  "j-18": {
    "title": "A Cloud-Based Cross - Enterprise Imaging Framework",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -1027,7 +1027,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Cloud-based cross-enterprise medical imaging"
   },
-  "J-17": {
+  "j-17": {
    "title": "On Virtualization and Security-Awareness Performance Analysis in 5G Cellular Networks",
    "theme": "technology-and-innovation",
    "secondary": "software-security",
@@ -1036,7 +1036,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Virtualization and security-awareness in 5G networks; networking research"
   },
-  "J-16": {
+  "j-16": {
    "title": "Measuring Software Architecture Stability Evolution in Object-Oriented Open Source Systems",
    "theme": "software-quality",
    "secondary": null,
@@ -1045,7 +1045,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Architecture stability evolution"
   },
-  "J-15": {
+  "j-15": {
    "title": "Software Architecture Understandability of Open Source Applications",
    "theme": "software-quality",
    "secondary": null,
@@ -1054,7 +1054,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Architecture understandability of open-source applications"
   },
-  "J-14": {
+  "j-14": {
    "title": "A Test Suite Reduction Approach for Software Unit Testing",
    "theme": "software-quality",
    "secondary": null,
@@ -1063,7 +1063,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Test suite reduction for unit testing"
   },
-  "J-13": {
+  "j-13": {
    "title": "Business Continuity Management & Disaster Recovery Capabilities in Saudi Arabia ICT Businesses",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -1072,7 +1072,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Business continuity and disaster recovery in Saudi ICT businesses"
   },
-  "J-12": {
+  "j-12": {
    "title": "Developer Companion: A Framework to Produce Secure Web Applications",
    "theme": "software-security",
    "secondary": null,
@@ -1081,7 +1081,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Developer support for producing secure web applications"
   },
-  "J-11": {
+  "j-11": {
    "title": "Software Architecture Quality Measurement Stability and Understandability",
    "theme": "software-quality",
    "secondary": null,
@@ -1090,7 +1090,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Architecture stability and understandability measures"
   },
-  "J-10": {
+  "j-10": {
    "title": "An Empirical Investigation of Security Vulnerabilities within Web Applications",
    "theme": "software-security",
    "secondary": null,
@@ -1099,7 +1099,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Vulnerabilities within web applications, including cross-project prediction"
   },
-  "J-9": {
+  "j-9": {
    "title": "Does Software Structures Quality Improve over Software Evolution? Evidences from Open-Source Projects",
    "theme": "software-quality",
    "secondary": null,
@@ -1108,7 +1108,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Whether structural quality improves as software evolves"
   },
-  "J-8": {
+  "j-8": {
    "title": "Evaluating Software Metrics as Predictors of Software Vulnerabilities",
    "theme": "software-security",
    "secondary": "software-quality",
@@ -1117,7 +1117,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Software metrics as predictors of vulnerabilities"
   },
-  "J-7": {
+  "j-7": {
    "title": "Quality of Open Source Systems from Product Metrics Perspective",
    "theme": "software-quality",
    "secondary": null,
@@ -1126,7 +1126,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Open-source quality from product metrics"
   },
-  "J-6": {
+  "j-6": {
    "title": "Evolution Impact on Architecture Stability in Open-Source Projects",
    "theme": "software-quality",
    "secondary": null,
@@ -1135,7 +1135,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Impact of evolution on architecture stability"
   },
-  "J-5": {
+  "j-5": {
    "title": "Software Evolution via Topic Modeling: An Analytic Study",
    "theme": "software-quality",
    "secondary": null,
@@ -1144,7 +1144,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Software evolution through topic modeling"
   },
-  "J-4": {
+  "j-4": {
    "title": "Empirical Analysis of the Complexity Evolution in Open-Source Software Systems",
    "theme": "software-quality",
    "secondary": null,
@@ -1153,7 +1153,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Complexity evolution and Lehman's laws"
   },
-  "J-3": {
+  "j-3": {
    "title": "Extracting High-Level Concepts from Open-Source Systems",
    "theme": "software-quality",
    "secondary": null,
@@ -1162,7 +1162,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Extracts high-level concepts from source code"
   },
-  "J-2": {
+  "j-2": {
    "title": "Empirical Evaluation of A New Coupling Metric: Combining Structural and Semantic Coupling",
    "theme": "software-quality",
    "secondary": null,
@@ -1171,7 +1171,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Combines structural and semantic coupling"
   },
-  "J-1": {
+  "j-1": {
    "title": "Efficient Bug Triaging Using Text Mining",
    "theme": "software-quality",
    "secondary": null,
@@ -1180,7 +1180,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Bug triaging"
   },
-  "C-27": {
+  "c-27": {
    "title": "Sustainable Transportation and Intelligent Infrastructure Development in Saudi Arabia: A Study on the Impact of Saudi Vision 2030 and Renewable Energy Integration",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -1189,7 +1189,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Sustainable transportation and intelligent infrastructure under Saudi Vision 2030"
   },
-  "C-26": {
+  "c-26": {
    "title": "Enhancing Software Fault Detection with Deep Reinforcement Learning: A Q-Learning Approach",
    "theme": "software-quality",
    "secondary": null,
@@ -1198,7 +1198,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Software fault detection; AI as a technique, not AI-native engineering"
   },
-  "C-25": {
+  "c-25": {
    "title": "Automatic Feature Extraction Method for Software Vulnerability Prediction",
    "theme": "software-security",
    "secondary": null,
@@ -1207,7 +1207,7 @@
    "basis": "Title only; abstract not found",
    "note": "Vulnerability prediction"
   },
-  "C-24": {
+  "c-24": {
    "title": "Comparative Analysis for Predicting Non-Functional Requirements using Supervised Machine Learning",
    "theme": "software-quality",
    "secondary": null,
@@ -1216,7 +1216,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Classifies non-functional requirements"
   },
-  "C-23": {
+  "c-23": {
    "title": "SecurityGuard: An Automated Secure Coding Framework",
    "theme": "software-security",
    "secondary": null,
@@ -1225,7 +1225,7 @@
    "basis": "Title only; abstract not found",
    "note": "Automated secure coding"
   },
-  "C-22": {
+  "c-22": {
    "title": "LDA Categorization of Security Bug Reports in Chromium Projects",
    "theme": "software-security",
    "secondary": "software-quality",
@@ -1234,7 +1234,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Categorizes security bug reports"
   },
-  "C-21": {
+  "c-21": {
    "title": "Open Source Systems Bug Reports: Meta-Analysis",
    "theme": "software-quality",
    "secondary": null,
@@ -1243,7 +1243,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Open-source bug reports"
   },
-  "C-20": {
+  "c-20": {
    "title": "Toward Effective Cybersecurity Education in Saudi Arabia",
    "theme": "engineering-education",
    "secondary": "software-security",
@@ -1252,7 +1252,7 @@
    "basis": "Title only; abstract not found",
    "note": "Cybersecurity education in Saudi Arabia; placed by its subject, to be confirmed against the paper"
   },
-  "C-19": {
+  "c-19": {
    "title": "Software Security Specifications and Design: How Software Engineers and Practitioners Are Mixing Things up",
    "theme": "software-security",
    "secondary": null,
@@ -1261,7 +1261,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "How security specification and design are confused in practice"
   },
-  "C-18": {
+  "c-18": {
    "title": "A Comparison Study of Available Sofware Security Ontologies",
    "theme": "software-security",
    "secondary": null,
@@ -1270,7 +1270,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Software security ontologies"
   },
-  "C-17": {
+  "c-17": {
    "title": "Context-Sensitive Case-Based Software Security Management System",
    "theme": "software-security",
    "secondary": null,
@@ -1279,7 +1279,7 @@
    "basis": "Title only; abstract not found",
    "note": "Case-based software security management"
   },
-  "C-16": {
+  "c-16": {
    "title": "Empirical Analysis of Static Code Metrics for Predicting Risk Scores in Android Applications",
    "theme": "software-security",
    "secondary": null,
@@ -1288,7 +1288,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Code metrics for predicting risk in Android applications"
   },
-  "C-15": {
+  "c-15": {
    "title": "Abusing Android Permissions: A Security Perspective",
    "theme": "software-security",
    "secondary": null,
@@ -1297,7 +1297,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Abuse of Android permissions"
   },
-  "C-14": {
+  "c-14": {
    "title": "Cost Analysis of SDN/NFV Architecture over 4G Infrastructure",
    "theme": "technology-and-innovation",
    "secondary": null,
@@ -1306,7 +1306,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "SDN and NFV architecture against 4G infrastructure"
   },
-  "C-13": {
+  "c-13": {
    "title": "Test Suite Effectiveness: An Indicator for Open Source Software Quality",
    "theme": "software-quality",
    "secondary": null,
@@ -1315,7 +1315,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Test suite effectiveness as a quality indicator"
   },
-  "C-12": {
+  "c-12": {
    "title": "Open Source Web Application Security: A Static Analysis Approach",
    "theme": "software-security",
    "secondary": null,
@@ -1324,7 +1324,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Security of open-source web applications"
   },
-  "C-11": {
+  "c-11": {
    "title": "Defectiveness Evolution in Open Source Software Systems",
    "theme": "software-quality",
    "secondary": null,
@@ -1333,7 +1333,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Defect evolution in open-source systems"
   },
-  "C-10": {
+  "c-10": {
    "title": "Dynamic Evolution of Source Code Topics",
    "theme": "software-quality",
    "secondary": null,
@@ -1342,7 +1342,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Evolution of source code topics"
   },
-  "C-9": {
+  "c-9": {
    "title": "Towards Cross Project Vulnerability Prediction in Open Source Web Applications",
    "theme": "software-security",
    "secondary": null,
@@ -1351,7 +1351,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Cross-project vulnerability prediction"
   },
-  "C-8": {
+  "c-8": {
    "title": "Modularity Measurement and Evolution in Object-Oriented Open-Source Projects",
    "theme": "software-quality",
    "secondary": null,
@@ -1360,7 +1360,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Modularity measurement and evolution"
   },
-  "C-7": {
+  "c-7": {
    "title": "Architectural Stability Evolution in Open-Source Systems",
    "theme": "software-quality",
    "secondary": null,
@@ -1369,7 +1369,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Architectural stability evolution"
   },
-  "C-6": {
+  "c-6": {
    "title": "Fault-Proneness of Open Source Systems: An Empirical Analysis",
    "theme": "software-quality",
    "secondary": null,
@@ -1378,7 +1378,7 @@
    "basis": "Abstract (PDF on the site)",
    "note": "Fault-proneness of open-source systems"
   },
-  "C-5": {
+  "c-5": {
    "title": "A New Coupling Metric: Blending Structural and Semantic Relations",
    "theme": "software-quality",
    "secondary": null,
@@ -1387,7 +1387,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Coupling metric blending structural and semantic relations"
   },
-  "C-4": {
+  "c-4": {
    "title": "Bug Reports Prioritization: Which Features and Classifier to Use?",
    "theme": "software-quality",
    "secondary": null,
@@ -1396,7 +1396,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Bug report prioritization"
   },
-  "C-3": {
+  "c-3": {
    "title": "DECOBA: Utilizing Developers Communities in Bug Assignment",
    "theme": "software-quality",
    "secondary": null,
@@ -1405,7 +1405,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Bug assignment using developer communities"
   },
-  "C-2": {
+  "c-2": {
    "title": "TRAM: An approach for assigning bug reports using their Metadata",
    "theme": "software-quality",
    "secondary": null,
@@ -1414,7 +1414,7 @@
    "basis": "Abstract (OpenAlex)",
    "note": "Bug assignment from report metadata"
   },
-  "C-1": {
+  "c-1": {
    "title": "Towards Test Focus Selection in Integration Testing using Method Level Software Metrics",
    "theme": "software-quality",
    "secondary": null,
