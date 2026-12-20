@@ -114,7 +114,7 @@ for it in feed.split('<item>')[1:]:
 extra=json.load(open('raw/medium_extra.json')) if os.path.exists('raw/medium_extra.json') else {}
 rep=[]
 for i in M['items']:
-    if i['migration_status']!='Wave 1': continue
+    if not i['migration_status'].startswith('Wave 1'): continue
     if i['id'] in HOLD: rep.append((i['id'],'HELD',i['title'][:50])); continue
     body=None
     if i['original_host']=='LinkedIn':

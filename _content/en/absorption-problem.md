@@ -16,8 +16,6 @@ merged_from: []
 summary: We spent a decade worrying about the AI skills gap. The harder problem was hiding in plain sight.
 ---
 
-*We spent a decade worrying about the AI skills gap. The harder problem was hiding in plain sight.*
-
 For years, the dominant narrative in AI strategy has been elegantly simple: organizations cannot capture AI value because they cannot find, train, or retain enough AI talent. Close the skills gap, the story goes, and the value will follow.
 
 Having spent my career at the intersection of software engineering education and national capacity building — training engineers, designing curricula, and advising organizations on AI adoption — I believed that story longer than most. It is, after all, the story that justifies what people like me do.
