@@ -45,7 +45,7 @@ L = {
         peer="Peer-reviewed", working="Working paper", home_label="Home",
         h_collections="Collections", h_featured="Featured collection", h_start="Start with", h_selected="Selected writing",
         h_research="Research", h_research_lede="A research record in software engineering, now centered on AI-native and agentic software engineering.",
-        h_pubs="peer-reviewed publications", h_hindex="h-index, Google Scholar", h_working="working papers in the 2026 research program",
+        h_pubs="peer-reviewed publications", h_hindex="h-index, Google Scholar", h_working="working papers and preprints, not peer-reviewed",
         h_all_pubs="All publications", h_themes="Research themes", h_impact="Experience and impact", h_about="Executive profile and experience",
         h_reference="Executive reference", h_reference_name="AI Strategy", h_open="Open the reference",
         h_engage="Work with me", h_routes=[("advisory", "Executive and advisory"), ("speaking", "Speaking and media"),
@@ -82,7 +82,7 @@ L = {
         peer="بحث محكّم", working="ورقة عمل", home_label="الرئيسية",
         h_collections="المجموعات الفكرية", h_featured="المجموعة المختارة", h_start="ابدأ بمقال", h_selected="مختارات",
         h_research="الأبحاث", h_research_lede="سجلّ بحثي في هندسة البرمجيات، يتركّز اليوم على هندسة البرمجيات في عصر الذكاء الاصطناعي والوكلاء.",
-        h_pubs="بحثاً علمياً محكّماً", h_hindex="مؤشر هيرش في Google Scholar", h_working="ورقة عمل في البرنامج البحثي لعام 2026",
+        h_pubs="بحثاً علمياً محكّماً", h_hindex="مؤشر هيرش في Google Scholar", h_working="ورقة عمل ومسوّدة بحثية غير محكّمة",
         h_all_pubs="جميع المنشورات", h_themes="المحاور البحثية", h_impact="الخبرة والأثر", h_about="السيرة التنفيذية والخبرات",
         h_reference="مرجع تنفيذي", h_reference_name="استراتيجية الذكاء الاصطناعي", h_open="افتح المرجع",
         h_engage="للتواصل والعمل المشترك", h_routes=[("advisory", "المناصب التنفيذية والاستشارات"), ("speaking", "المحاضرات والإعلام"),
@@ -793,7 +793,8 @@ def research(site, lang, pubs, colls, cfg_themes):
         if p.get("doi"):
             links.append('<a href="%s">%s</a>' % (esc(doi_url(p)), r["doi"]))
         if p.get("url"):
-            links.append('<a href="%s">%s</a>' % (esc(p["url"]), r["arxiv"] if "arxiv.org" in p["url"] else r["publisher"]))
+            links.append('<a href="%s">%s</a>' % (esc(p["url"]), r["arxiv"] if "arxiv.org" in p["url"] else "SSRN record" if "ssrn.com" in p["url"]
+                         else "ResearchGate record" if "researchgate.net" in p["url"] else r["publisher"]))
         if p.get("pdf"):
             links.append('<a href="%s">%s</a>' % (esc(p["pdf"] if p["pdf"].startswith("http") else root + p["pdf"]), r["pdf"]))
         a = abstracts.get(i)

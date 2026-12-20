@@ -1422,6 +1422,105 @@
    "fit": "strong",
    "basis": "Abstract (OpenAlex)",
    "note": "Test focus selection in integration testing"
+  },
+  "j-120": {
+   "title": "Assessing DevOps Adoption in Saudi Software Teams",
+   "theme": "software-quality",
+   "secondary": null,
+   "method": "Survey of 308 team members",
+   "fit": "strong",
+   "basis": "Abstract (Crossref)",
+   "note": "Assesses how software teams in Saudi Arabia understand and apply DevOps, and what holds adoption back"
+  },
+  "j-119": {
+   "title": "Complexity and Nesting Evolution in Open Source Software Systems: Experimental Study",
+   "theme": "software-quality",
+   "secondary": null,
+   "method": "Experimental repository study",
+   "fit": "strong",
+   "basis": "Abstract (Crossref)",
+   "note": "Studies how complexity and nesting evolve across releases of open-source systems"
+  },
+  "j-118": {
+   "title": "A Security Perspective on Adoption and Migration to Mobile Cloud Technology",
+   "theme": "software-security",
+   "secondary": "technology-and-innovation",
+   "method": "Review",
+   "fit": "strong",
+   "basis": "Abstract (Crossref)",
+   "note": "Reviews the security concerns that slow adoption of and migration to mobile cloud computing"
+  },
+  "c-28": {
+   "title": "Agentic AI in DevOps: Boosting Software Automation and Collaboration",
+   "theme": "ai-native-software-engineering",
+   "secondary": "software-quality",
+   "method": "Not known (title only)",
+   "fit": "partial",
+   "basis": "Title only; abstract not found",
+   "note": "Agentic AI applied to DevOps automation and collaboration; placed by its subject, to be confirmed against the paper"
+  },
+  "p-12": {
+   "title": "Unlocking Lifelong Learning: A Framework for Integrating Microcredentials in Higher Education",
+   "theme": "engineering-education",
+   "secondary": null,
+   "method": "Not known (title only)",
+   "fit": "partial",
+   "basis": "Title only; abstract not found",
+   "note": "A framework for integrating microcredentials in higher education; placed by its subject, to be confirmed against the paper"
+  },
+  "p-13": {
+   "title": "Investigating the Software Engineering Roadmap for Smart City Infrastructure Development: Goals and Challenges",
+   "theme": "technology-and-innovation",
+   "secondary": null,
+   "method": "Discussion of goals and challenges",
+   "fit": "strong",
+   "basis": "Abstract (arXiv)",
+   "note": "Sets out what software engineering has to provide for smart-city infrastructure"
+  },
+  "p-14": {
+   "title": "Can Artificial Intelligence Transform DevOps?",
+   "theme": "ai-native-software-engineering",
+   "secondary": "software-quality",
+   "method": "Exploratory study",
+   "fit": "strong",
+   "basis": "Abstract (arXiv)",
+   "note": "Explores how AI can improve testing, release, monitoring and automation in DevOps"
+  },
+  "p-15": {
+   "title": "Factors Hindering the Adoption of DevOps in the Saudi Software Industry",
+   "theme": "software-quality",
+   "secondary": null,
+   "method": "Literature review and interviews",
+   "fit": "strong",
+   "basis": "Abstract (arXiv)",
+   "note": "Examines the factors that hinder DevOps adoption in the Saudi software industry"
+  },
+  "p-16": {
+   "title": "Investigating Software Testability and Test cases Effectiveness",
+   "theme": "software-quality",
+   "secondary": null,
+   "method": "Empirical metrics study",
+   "fit": "strong",
+   "basis": "Abstract (arXiv)",
+   "note": "Relates static code and test metrics to testability and test-case effectiveness"
+  },
+  "p-17": {
+   "title": "Understanding Digital Government Transformation",
+   "theme": "technology-and-innovation",
+   "secondary": null,
+   "method": "Review",
+   "fit": "strong",
+   "basis": "Abstract (arXiv)",
+   "note": "Examines the challenges and success factors of government digitalization"
+  },
+  "p-18": {
+   "title": "Software and Security Engineering in Digital Transformation",
+   "theme": "technology-and-innovation",
+   "secondary": "software-security",
+   "method": "Review",
+   "fit": "strong",
+   "basis": "Abstract (arXiv)",
+   "note": "Examines software engineering trends and the role of software and security engineers in digital transformation"
   }
  }
 }
