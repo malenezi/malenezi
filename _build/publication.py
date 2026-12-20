@@ -49,11 +49,20 @@ L = {
         h_engage="Work with me", h_routes=[("advisory", "Executive and advisory"), ("speaking", "Speaking and media"),
                                            ("research", "Research and academic collaboration"), ("partnerships", "Institutional partnerships"),
                                            ("general", "General contact")],
-        h_soon="The first pieces are being prepared."),
+        h_soon="The first pieces are being prepared.",
+        on_venue="on", direct="Direct evidence", background="Background", archive="Earlier writing on Medium and LinkedIn",
+        r_title="Research", r_lede="A record of peer-reviewed research in software engineering, organized by theme. Working papers are listed separately and are not peer-reviewed.",
+        r_program="Current program", r_selected="Recent peer-reviewed publications", r_wp="Working papers (not peer-reviewed)",
+        r_all="Full searchable list of publications", r_count="peer-reviewed", r_wcount="working papers", r_related="Related collections",
+        c_title="Cases", c_lede="Transformation cases from professional experience, written as leadership perspectives. Each separates my own contribution from the work of teams and institutions, and leaves out confidential detail.",
+        c_soon="The first cases are being prepared.",
+        s_title="Subscribe", s_lede="A monthly selection of new essays, research and updates to the AI Strategy reference.",
+        s_soon="Email subscription is being set up. Until it opens, the feed carries every new piece.", s_feed="Subscribe to the feed",
+        ref_contents="Contents", kinds={"evidence": "Evidence", "concept": "Concept", "recommendation": "Recommendation", "tool": "Tool"}),
     "ar": dict(
         dir="rtl", locale="ar_SA", home="ar/", brand="ممدوح العنزي", skip="انتقل إلى المحتوى", menu="القائمة",
-        nav=[("ar/ideas/", "أفكار"), ("ar/research/", "أبحاث"), ("ar/ai-strategy/", "استراتيجية الذكاء الاصطناعي"),
-             ("ar/cases/", "حالات"), ("ar/about/", "عن الكاتب")],
+        nav=[("ar/ideas/", "أفكار"), ("ar/research/", "أبحاث"), ("ai-strategy/", "استراتيجية الذكاء الاصطناعي"),
+             ("ar/cases/", "حالات"), ("leadership_arabic.html", "عن الكاتب")],
         switch="English", switch_lang="en", switch_label="English edition",
         types={"essay": "مقال", "cornerstone": "مقال مرجعي", "perspective": "رؤى وتأملات",
                "executive-seat": "من مقعد القيادة", "brief": "موجز بحثي", "case": "حالة"},
@@ -77,7 +86,16 @@ L = {
         h_engage="للتواصل والعمل المشترك", h_routes=[("advisory", "المناصب التنفيذية والاستشارات"), ("speaking", "المحاضرات والإعلام"),
                                                   ("research", "التعاون البحثي والأكاديمي"), ("partnerships", "الشراكات المؤسسية"),
                                                   ("general", "تواصل عام")],
-        h_soon="الموادّ الأولى قيد الإعداد."),
+        h_soon="الموادّ الأولى قيد الإعداد.",
+        on_venue="في", direct="أدلّة مباشرة", background="خلفية ذات صلة", archive="كتابات سابقة في Medium وLinkedIn",
+        r_title="الأبحاث", r_lede="سجلّ من الأبحاث المحكّمة في هندسة البرمجيات، مرتّبٌ بحسب المحاور. أوراق العمل مُدرجة على حدة، وهي غير محكّمة.",
+        r_program="البرنامج الحالي", r_selected="أحدث الأبحاث المحكّمة", r_wp="أوراق العمل (غير محكّمة)",
+        r_all="القائمة الكاملة للمنشورات مع البحث", r_count="بحثاً محكّماً", r_wcount="ورقة عمل", r_related="مجموعات ذات صلة",
+        c_title="حالات", c_lede="حالات تحوّل من التجربة المهنية، مكتوبة من منظور القيادة. تميّز كل حالة بين إسهامي الشخصي وعمل الفرق والمؤسسات، وتخلو من التفاصيل السرّية.",
+        c_soon="الحالات الأولى قيد الإعداد.",
+        s_title="اشترك", s_lede="مختارات شهرية من المقالات والأبحاث الجديدة، وما يستجدّ في مرجع استراتيجية الذكاء الاصطناعي.",
+        s_soon="الاشتراك بالبريد الإلكتروني قيد الإعداد. وإلى أن يُفتح، تجد كل جديد في الخلاصة.", s_feed="اشترك في الخلاصة",
+        ref_contents="المحتويات", kinds={"evidence": "دليل", "concept": "مفهوم", "recommendation": "توصية", "tool": "أداة"}),
 }
 AR_MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 esc = html.escape
@@ -131,6 +149,31 @@ def load_pieces(samples=False):
                     raise ValueError("%s: language header does not match its folder" % name)
                 pieces[(lang, p["slug"])] = p
     return pieces
+
+
+TYPE_KEYS = {"Cornerstone": "cornerstone", "Essay": "essay", "Perspective": "perspective"}
+
+
+def load_external(pieces):
+    """Manifest items that are approved for migration but not migrated yet.
+
+    They appear in collections and indexes as links to their original venue, so the
+    structure is complete before the texts move. A Markdown file with the same language
+    and slug replaces the external entry."""
+    out = {}
+    for it in load_json("manifest.json")["items"]:
+        key = (it["language"], it.get("slug"))
+        if not it.get("new_url") or not it.get("original_url") or key in pieces or key in out:
+            continue
+        try:
+            iso = datetime.strptime(it["first_published"], "%B %d, %Y").date().isoformat()
+        except (TypeError, ValueError):
+            continue
+        out[key] = dict(title=it["title"], slug=it["slug"], language=it["language"],
+                        type=TYPE_KEYS.get(it["type"], "essay"), first_published=iso, collection=it.get("collection"),
+                        summary="", research=[], external=it["original_url"], venue=it["original_host"],
+                        wave=it["migration_status"], path=None)
+    return out
 
 
 def load_json(name):
@@ -250,13 +293,16 @@ def pub_record(pubs, ref):
     raise ValueError("research ref %r is not in data/publications.json" % ref)
 
 
-def pub_item(p, t):
+def pub_item(p, t, root=""):
     status = t["working"] if p["kind"] == "preprint" else t["peer"]
     link = p.get("doi") or p.get("url") or ""
     if link and not link.startswith("http"):
         link = "https://doi.org/" + link
     title = '<a href="%s">%s</a>' % (esc(link), esc(p["title"])) if link else esc(p["title"])
-    pdf = ' · <a href="%s">PDF</a>' % esc(p["pdf"]) if p.get("pdf") else ""
+    pdf = p.get("pdf") or ""
+    if pdf and not pdf.startswith("http"):
+        pdf = root + pdf          # open-access copies are stored in the repository under pdfs/
+    pdf = ' · <a href="%s">PDF</a>' % esc(pdf) if pdf else ""
     return ('<li><span class="label" dir="auto">%s</span><span class="pub-ref" dir="ltr" lang="en">%s. %s. '
             '<i>%s</i>, %s%s</span></li>' % (status, esc(p["authors"]), title, esc(p["venue"]), p["year"], pdf))
 
@@ -275,11 +321,13 @@ def card(piece, t, pub, other=False):
     lang = piece["language"]
     kind = t["types"].get(piece["type"], piece["type"])
     tag = ' <span class="label">%s</span>' % (t["in_other"]) if other else ""
-    return ('<li class="entry"><a href="{pub}{path}" lang="{lang}" dir="auto"><b>{title}</b></a>'
-            '<p dir="auto" lang="{lang}">{summary}</p><p class="label">{kind} · {date}{tag}</p></li>').format(
-                pub=pub, path=piece["path"], lang=lang, title=esc(piece["title"]),
-                summary=esc(piece.get("summary") or ""), kind=kind,
-                date=fmt_date(piece["first_published"], t is L["ar"] and "ar" or "en"), tag=tag)
+    href = piece.get("external") or (pub + piece["path"])
+    venue = " · %s %s" % (t["on_venue"], esc(piece["venue"])) if piece.get("external") else ""
+    summary = '<p dir="auto" lang="%s">%s</p>' % (lang, esc(piece["summary"])) if piece.get("summary") else ""
+    return ('<li class="entry"><a href="{href}" lang="{lang}" dir="auto"><b>{title}</b></a>'
+            '{summary}<p class="label">{kind} · {date}{venue}{tag}</p></li>').format(
+                href=esc(href), lang=lang, title=esc(piece["title"]), summary=summary, kind=kind,
+                date=fmt_date(piece["first_published"], t is L["ar"] and "ar" or "en"), venue=venue, tag=tag)
 
 
 def article(site, piece, pieces, colls, pubs):
@@ -302,7 +350,7 @@ def article(site, piece, pieces, colls, pubs):
     blocks = []
     if piece["research"]:
         blocks.append('<section class="aside"><h2>%s</h2><ul class="pub-list">%s</ul></section>' % (
-            t["research"], "".join(pub_item(pub_record(pubs, r), t) for r in piece["research"])))
+            t["research"], "".join(pub_item(pub_record(pubs, r), t, site.rel(page, ROOT)) for r in piece["research"])))
     if coll:
         same = [p for p in sorted(pieces.values(), key=lambda p: str(p["first_published"]), reverse=True)
                 if p["language"] == lang and p.get("collection") == coll["slug"] and p is not piece]
@@ -363,12 +411,15 @@ def collection(site, coll, lang, pieces, pubs):
     if there:
         parts.append('<section><h2 class="label">%s</h2><ul class="entries">%s</ul></section>' % (
             t["in_other"], "".join(card(p, t, pub, other=True) for p in there)))
-    refs = []
+    res = coll.get("research") or {}
+    direct = list(res.get("direct") or [])
     for p in mine:
-        refs += [r for r in p["research"] if r not in refs]
-    if refs:
-        parts.append('<section><h2 class="label">%s</h2><ul class="pub-list">%s</ul></section>' % (
-            t["pubs"], "".join(pub_item(pub_record(pubs, r), t) for r in refs)))
+        direct += [r for r in p["research"] if r not in direct]
+    background = [r for r in (res.get("background") or []) if r not in direct]
+    for label, refs in ((t["direct"], direct), (t["background"], background)):
+        if refs:
+            parts.append('<section><h2 class="label">%s · %s</h2><ul class="pub-list">%s</ul></section>' % (
+                t["pubs"], label, "".join(pub_item(pub_record(pubs, r), t, site.rel(page, ROOT)) for r in refs)))
     if not parts:
         parts.append('<p class="notice">%s</p>' % t["empty"])
     other = L[t["switch_lang"]]
@@ -404,6 +455,7 @@ def ideas_index(site, lang, pieces, colls):
         if items:
             parts.append('<section><h2 class="label">%s</h2><ul class="entries">%s</ul></section>' % (
                 name, "".join(card(p, t, pub) for p in items)))
+    parts.append('<p class="notice"><a href="%smyblog/">%s</a></p>' % (site.rel(page, ROOT), t["archive"]))
     other = L[t["switch_lang"]]
     alternates = [(lang, t["home"] + "ideas/"), (t["switch_lang"], other["home"] + "ideas/"), ("x-default", "ideas/")]
     body = """<div class="coll">
@@ -416,7 +468,7 @@ def ideas_index(site, lang, pieces, colls):
     site.write(page, shell(site, lang, page, "%s — %s" % (t["ideas"], AUTHOR[lang]), t["ideas_lede"], body, "read", alternates))
 
 
-def home(site, lang, pieces, colls, pubs, cfg):
+def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
     """Home page in the executive register. Selections come from data/site.json, per language."""
     t, c = L[lang], cfg[lang]
     page = t["home"] + "index.html"
@@ -428,11 +480,14 @@ def home(site, lang, pieces, colls, pubs, cfg):
 
     feat = colls[c["featured_collection"]]
     lead = pieces.get((lang, feat["cornerstone"].get(lang) or ""))
-    start = ('<p class="home-start">%s: <a href="%s%s">%s</a></p>' % (t["h_start"], pub, lead["path"], esc(lead["title"]))) if lead else ""
+    start = ('<p class="home-start">%s: <a href="%s" lang="%s" dir="auto">%s</a></p>' % (
+        t["h_start"], esc(lead.get("external") or pub + lead["path"]), lang, esc(lead["title"]))) if lead else ""
     others = "".join('<a class="home-coll" href="%s%scollections/%s/"><b>%s</b><span>%s</span></a>' % (
         pub, t["home"], x["slug"], esc(x[lang]["name"]), esc(x[lang]["thesis"])) for x in colls.values() if x is not feat)
 
-    chosen = [pieces[(lang, s)] for s in c["selected"] if (lang, s) in pieces] or mine[:5]
+    first = [p for p in mine if p.get("wave", "Wave 1") == "Wave 1"]
+    first.sort(key=lambda p: (p["type"] != "cornerstone", ), )
+    chosen = [pieces[(lang, s)] for s in c["selected"] if (lang, s) in pieces] or first[:5]
     selected = ('<ul class="entries">%s</ul>' % "".join(card(p, t, pub) for p in chosen)) if chosen else '<p class="notice">%s</p>' % t["h_soon"]
     themes = "".join('<li><a href="%s%sresearch/%s/">%s</a></li>' % (pub, t["home"], slug, esc(name)) for slug, name in c["themes"])
     impact = "".join('<li><span class="label" dir="ltr">%s</span><p>%s</p></li>' % (esc(y), esc(x)) for y, x in c["impact"])
@@ -508,8 +563,154 @@ def home(site, lang, pieces, colls, pubs, cfg):
                  about=about, l_about=t["h_about"], impact=impact, l_ref=t["h_reference"], l_refname=t["h_reference_name"],
                  ai=esc(c["ai_strategy"]), l_open=t["h_open"], l_engage=t["h_engage"], routes=routes)
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "url": SITE + t["home"], "name": t["brand"], "inLanguage": lang}]
+    if person_ld:
+        ld = [person_ld, {"@context": "https://schema.org", "@type": "ProfilePage", "url": SITE + t["home"],
+                          "inLanguage": lang, "mainEntity": {"@id": person_ld.get("@id")}}] + ld
     site.write(page, shell(site, lang, page, "%s — %s" % (AUTHOR[lang], c["descriptor"]), c["statement"], body,
                            "home", alternates, ld, "profile"))
+
+
+def theme_of(p, themes, overrides):
+    if p["title"] in overrides:
+        return overrides[p["title"]]
+    for th in themes:
+        if p["kind"] == "preprint" and th.get("lead"):
+            return th["slug"]
+        if th.get("from_year") and p["year"] < th["from_year"]:
+            continue
+        if re.search(th["match"], p["title"], re.I):
+            return th["slug"]
+    return themes[-1]["slug"]
+
+
+def research(site, lang, pubs, colls, cfg_themes):
+    """Research hub and one page per theme. Peer-reviewed work and working papers are never mixed."""
+    t = L[lang]
+    themes = cfg_themes["themes"]
+    by = {th["slug"]: [] for th in themes}
+    for p in pubs:
+        by[theme_of(p, themes, cfg_themes.get("overrides") or {})].append(p)
+    other = L[t["switch_lang"]]
+
+    def counts(items):
+        peer = sum(1 for p in items if p["kind"] != "preprint")
+        work = len(items) - peer
+        return '<span dir="ltr">%d</span> %s' % (peer, t["r_count"]) + (' · <span dir="ltr">%d</span> %s' % (work, t["r_wcount"]) if work else "")
+
+    page = t["home"] + "research/index.html"
+    pub, root = site.rel(page, site.out), site.rel(page, ROOT)
+    rows = "".join('<li class="entry"><a href="%s%sresearch/%s/"><b>%s</b></a><p>%s</p><p class="label">%s%s</p></li>' % (
+        pub, t["home"], th["slug"], esc(th[lang]["name"]), esc(th[lang]["overview"]), counts(by[th["slug"]]),
+        " · " + t["r_program"] if th.get("lead") else "") for th in themes)
+    body = """<div class="coll">
+  <header class="coll__head"><h1>{title}</h1><p class="standfirst">{lede}</p></header>
+  <section><h2 class="label">{themes}</h2><ol class="entries entries--path">{rows}</ol></section>
+  <p class="notice"><a href="{root}publications.html">{all}</a></p>
+</div>""".format(title=t["r_title"], lede=t["r_lede"], themes=t["h_themes"], rows=rows, root=root, all=t["r_all"])
+    alternates = [(lang, t["home"] + "research/"), (t["switch_lang"], other["home"] + "research/"), ("x-default", "research/")]
+    site.write(page, shell(site, lang, page, "%s — %s" % (t["r_title"], AUTHOR[lang]), t["r_lede"], body, "read", alternates))
+
+    for th in themes:
+        page = t["home"] + "research/%s/index.html" % th["slug"]
+        pub, root = site.rel(page, site.out), site.rel(page, ROOT)
+        items = sorted(by[th["slug"]], key=lambda p: -p["year"])
+        work = [p for p in items if p["kind"] == "preprint"]
+        peer = [p for p in items if p["kind"] != "preprint"][:10]
+        parts = []
+        if peer:
+            parts.append('<section><h2 class="label">%s</h2><ul class="pub-list">%s</ul></section>' % (
+                t["r_selected"], "".join(pub_item(p, t, root) for p in peer)))
+        if work:
+            parts.append('<section><h2 class="label">%s</h2><ul class="pub-list">%s</ul></section>' % (
+                t["r_wp"], "".join(pub_item(p, t, root) for p in work)))
+        refs = set()
+        for p in items:
+            refs.update(x for x in (p.get("ref"), (p.get("doi") or "").replace("https://doi.org/", ""),
+                                    (p.get("url") or "").rsplit("/abs/", 1)[-1]) if x)
+        related = [c for c in colls.values()
+                   if refs & set((c.get("research") or {}).get("direct", []) + (c.get("research") or {}).get("background", []))]
+        if related:
+            parts.append('<section><h2 class="label">%s</h2><ul class="entries">%s</ul></section>' % (t["r_related"], "".join(
+                '<li class="entry"><a href="%s%scollections/%s/"><b>%s</b></a></li>' % (pub, t["home"], c["slug"], esc(c[lang]["name"]))
+                for c in related)))
+        body = """<div class="coll">
+  <header class="coll__head">
+    <p class="label-row"><span><a href="{pub}{home}research/">{research}</a></span><span>·</span><span>{counts}</span></p>
+    <h1>{name}</h1><p class="standfirst">{overview}</p>
+  </header>
+  {parts}
+  <p class="notice"><a href="{root}publications.html">{all}</a></p>
+</div>""".format(pub=pub, home=t["home"], research=t["r_title"], counts=counts(items), name=esc(th[lang]["name"]),
+                 overview=esc(th[lang]["overview"]), parts="\n  ".join(parts), root=root, all=t["r_all"])
+        path = "research/%s/" % th["slug"]
+        alternates = [(lang, t["home"] + path), (t["switch_lang"], other["home"] + path), ("x-default", path)]
+        site.write(page, shell(site, lang, page, "%s — %s" % (th[lang]["name"], AUTHOR[lang]), th[lang]["overview"],
+                               body, "read", alternates))
+
+
+def cases(site, lang):
+    t = L[lang]
+    page = t["home"] + "cases/index.html"
+    other = L[t["switch_lang"]]
+    body = """<div class="coll">
+  <header class="coll__head"><h1>{title}</h1><p class="standfirst">{lede}</p></header>
+  <p class="notice">{soon}</p>
+</div>""".format(title=t["c_title"], lede=t["c_lede"], soon=t["c_soon"])
+    alternates = [(lang, t["home"] + "cases/"), (t["switch_lang"], other["home"] + "cases/"), ("x-default", "cases/")]
+    site.write(page, shell(site, lang, page, "%s — %s" % (t["c_title"], AUTHOR[lang]), t["c_lede"], body, "read", alternates))
+
+
+def subscribe(site, lang):
+    t = L[lang]
+    page = t["home"] + "subscribe/index.html"
+    pub = site.rel(page, site.out)
+    other = L[t["switch_lang"]]
+    body = """<div class="coll">
+  <header class="coll__head"><h1>{title}</h1><p class="standfirst">{lede}</p></header>
+  <p class="notice">{soon} <a href="{pub}{home}feed.xml">{feed}</a></p>
+</div>""".format(title=t["s_title"], lede=t["s_lede"], soon=t["s_soon"], pub=pub, home=t["home"], feed=t["s_feed"])
+    alternates = [(lang, t["home"] + "subscribe/"), (t["switch_lang"], other["home"] + "subscribe/"), ("x-default", "subscribe/")]
+    site.write(page, shell(site, lang, page, "%s — %s" % (t["s_title"], AUTHOR[lang]), t["s_lede"], body, "read", alternates))
+
+
+# Reference layout for the AI Strategy page: (section id, kind, rail label).
+REFERENCE_SECTIONS = [
+    ("evidence", "evidence", "What the research says"), ("terms", "concept", "Four terms"),
+    ("frameworks", "concept", "Frameworks"), ("system", "concept", "Twelve decisions"),
+    ("tools", "tool", "Working tools"), ("roadmap", "recommendation", "Roadmap"),
+    ("cases", "evidence", "Six cases"), ("priorities", "recommendation", "Priorities"),
+    ("scope", "concept", "Enterprise and national"), ("sources", None, "Sources"),
+    ("about-this-reference", None, "About this reference"),
+]
+
+
+def reference_layout(page_html, lang="en", sections=REFERENCE_SECTIONS, depth="../"):
+    """Wrap a long reference page in a persistent contents rail and mark each section
+    as evidence, concept, recommendation or tool. The page's own content is not changed."""
+    t = L[lang]
+    first = '<section class="ax-band" id="%s">' % sections[0][0]
+    if first not in page_html:
+        raise ValueError("reference layout: first section %r not found" % sections[0][0])
+    items = "".join('<li><a href="#%s">%s%s</a></li>' % (
+        sid, esc(label), '<span class="ref-kind ref-kind--%s">%s</span>' % (kind, t["kinds"][kind]) if kind else "")
+        for sid, kind, label in sections)
+    rail = ('<div class="ref"><nav class="ref-rail" aria-label="%s"><details open><summary>%s</summary><ol>%s</ol></details></nav>'
+            '<div class="ref-body">') % (t["ref_contents"], t["ref_contents"], items)
+    out = page_html.replace(first, rail + first, 1)
+    for sid, kind, _ in sections:
+        if kind:
+            out = re.sub(r'(<section class="ax-band[^"]*" id="%s">\s*<div class="wrap">)' % re.escape(sid),
+                         r'\1<p class="ref-kind ref-kind--%s ref-kind--head">%s</p>' % (kind, t["kinds"][kind]), out, count=1)
+    # The reference content ends with the last section inside <main>; close the layout right after it.
+    end = out.rfind("</section>", 0, out.index("</main>"))
+    n = 0
+    if end != -1:
+        out, n = out[:end + len("</section>")] + "</div></div>" + out[end + len("</section>"):], 1
+    if n != 1:
+        raise ValueError("reference layout: could not close the layout before </main>")
+    head = '<link rel="stylesheet" href="%sassets/publication.css">\n</head>' % depth
+    tail = '<script src="%sassets/publication.js" defer></script>\n</body>' % depth
+    return out.replace("</head>", head, 1).replace("</body>", tail, 1)
 
 
 def feed(site, lang, pieces):
@@ -559,23 +760,32 @@ def check(pieces, colls):
                 raise ValueError("%s/%s: counterpart %r does not point back" % (lang, slug, cs))
 
 
-def build(out="_preview", samples=False):
+def build(out="_preview", samples=False, person_ld=None):
     site = Site(out)
     pieces = load_pieces(samples)
     colls = {c["slug"]: c for c in load_json("collections.json")["collections"]}
     pubs = load_json("publications.json")
     cfg = load_json("site.json")
+    themes = load_json("research-themes.json")
     check(pieces, colls)
     for lang in ("en", "ar"):
         if cfg[lang]["featured_collection"] not in colls:
             raise ValueError("site.json: unknown featured collection for %s" % lang)
+    for c in colls.values():
+        for r in (c.get("research") or {}).get("direct", []) + (c.get("research") or {}).get("background", []):
+            pub_record(pubs, r)
+    catalog = dict(load_external(pieces))
+    catalog.update(pieces)
     for p in pieces.values():
-        article(site, p, pieces, colls, pubs)
+        article(site, p, catalog, colls, pubs)
     for lang in ("en", "ar"):
         for c in colls.values():
-            collection(site, c, lang, pieces, pubs)
-        ideas_index(site, lang, pieces, colls)
-        home(site, lang, pieces, colls, pubs, cfg)
+            collection(site, c, lang, catalog, pubs)
+        ideas_index(site, lang, catalog, colls)
+        research(site, lang, pubs, colls, themes)
+        cases(site, lang)
+        subscribe(site, lang)
+        home(site, lang, catalog, colls, pubs, cfg, person_ld)
         feed(site, lang, pieces)
     return site.written
 

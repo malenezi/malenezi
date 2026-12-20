@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Mamdouh Alenezi</title>
+  <link href="https://mamdouhalenezi.com/"/>
+  <link rel="self" href="https://mamdouhalenezi.com/feed.xml"/>
+  <id>https://mamdouhalenezi.com/</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author><name>Mamdouh Alenezi</name></author>
+</feed>
