@@ -161,10 +161,15 @@ def load_external(pieces):
     structure is complete before the texts move. A Markdown file with the same language
     and slug replaces the external entry."""
     out = {}
-    for it in load_json("manifest.json")["items"]:
+    items = load_json("manifest.json")["items"]
+    # Several originals can feed one future site piece (same slug). Each stays visible on its own
+    # until the merged text exists; the cornerstone original takes the slug so collections can lead with it.
+    for it in sorted(items, key=lambda it: it["type"] != "Cornerstone"):
         key = (it["language"], it.get("slug"))
-        if not it.get("new_url") or not it.get("original_url") or key in pieces or key in out:
+        if not it.get("new_url") or not it.get("original_url") or key in pieces:
             continue
+        if key in out:
+            key = (it["language"], "%s#%s" % (it["slug"], it["id"]))
         try:
             iso = datetime.strptime(it["first_published"], "%B %d, %Y").date().isoformat()
         except (TypeError, ValueError):
