@@ -26,3 +26,14 @@
 # so no other page is affected.
 optional_front_matter:
   enabled: false
+
+# Working files that the build reads but visitors do not need. (publications.json stays public.)
+exclude:
+  - data/manifest.json
+  - data/collections.json
+  - data/site.json
+  - data/research-themes.json
+  - data/research-classification.json
+  - data/research-records.json
+  - data/research-abstracts.json
+  - requirements.txt
