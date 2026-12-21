@@ -33,12 +33,12 @@
   },
   {
    "theme": "value",
-   "figure": "5% → 48%",
-   "finding": "of companies generating meaningful value from AI, 2025 to 2026. The share BCG calls “future-built” rose from 5% to 7.5%.",
+   "figure": "~50%",
+   "finding": "of companies in BCG’s 2026 index generate value from AI: 7.5% “future-built” and 41% “scaling”. In 2025 the future-built share was 5%.",
    "source": "BCG, Build for the Future 2025 and Applied AI Index 2026",
    "url": "https://www.bcg.com/publications/2026/the-formula-for-agentic-ai-value",
    "method": "2026 index: survey of about 1,330 senior executives across 20-plus sectors. In 2025, 60% of companies reported minimal gains.",
-   "caveat": "The 2026 figure combines “future-built” (7.5%) and “scaling” (41%) companies, so it is not a like-for-like comparison with the 5%. Consulting-firm survey."
+   "caveat": "“Almost 50%” is BCG’s own description of the two 2026 categories combined. It is not comparable with the 5% for 2025, which covers one category. The like-for-like comparison is 5% to 7.5%. Consulting-firm survey."
   },
   {
    "theme": "failure",

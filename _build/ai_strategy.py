@@ -13,7 +13,7 @@ from datetime import datetime
 SLUG = "ai-strategy/index.html"
 PATH = "ai-strategy/"
 PUBLISHED = "2026-11-22"
-UPDATED = "2026-11-22"          # bump when the evidence or sources are re-checked
+UPDATED = "2026-12-21"          # bump when the evidence or sources are re-checked
 CHECKED = "November 2026"       # shown on the page: when the evidence was last checked
 OG_IMAGE = "images/ai-strategy-card.png"
 
