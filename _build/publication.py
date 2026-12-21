@@ -27,7 +27,15 @@ L = {
     "en": dict(
         dir="ltr", locale="en_US", home="", brand="Mamdouh Alenezi", skip="Skip to content", menu="Menu",
         nav=[("ideas/", "Ideas"), ("research/", "Research"), ("ai-strategy/", "AI Strategy"),
-             ("about.html", "About")], nav_cases=("cases/", "Cases"),
+             ("about.html", "About")], nav_cases=("cases/", "Cases"), nav_search=("search/", "Search"),
+        q_title="Search", q_lede="Search the essays, the research record and the reference pages on this site.",
+        q_label="Search this site", q_hint="Type two or more characters. Results update as you type.",
+        q_loading="Loading the index…", q_failed="The search index could not be loaded. Reload the page to try again.",
+        q_none="No results for", q_one="1 result", q_many="{n} results", q_capped="Showing the first {n} of {total} results",
+        q_noscript="Search needs JavaScript. You can browse the Ideas and Research pages instead.",
+        q_kinds={"page": "Page", "collection": "Collection", "journal": "Journal article",
+                 "conference": "Conference paper", "chapter": "Book chapter", "preprint": "Working paper"},
+        q_external="on", q_other="",
         switch="العربية", switch_lang="ar", switch_label="العربية: النسخة العربية",
         types={"essay": "Essay", "cornerstone": "Cornerstone", "perspective": "Perspective",
                "executive-seat": "Executive seat", "brief": "Research brief", "case": "Case"},
@@ -65,7 +73,15 @@ L = {
     "ar": dict(
         dir="rtl", locale="ar_SA", home="ar/", brand="ممدوح العنزي", skip="انتقل إلى المحتوى", menu="القائمة",
         nav=[("ar/ideas/", "أفكار"), ("ar/research/", "أبحاث"), ("ar/ai-strategy/", "استراتيجية الذكاء الاصطناعي"),
-             ("ar/about/", "عن الكاتب")], nav_cases=("ar/cases/", "حالات"),
+             ("ar/about/", "عن الكاتب")], nav_cases=("ar/cases/", "حالات"), nav_search=("ar/search/", "بحث"),
+        q_title="بحث", q_lede="ابحث في المقالات والسجل البحثي والصفحات المرجعية في هذا الموقع.",
+        q_label="ابحث في الموقع", q_hint="اكتب حرفين أو أكثر. تظهر النتائج أثناء الكتابة.",
+        q_loading="جارٍ تحميل الفهرس…", q_failed="تعذّر تحميل فهرس البحث. أعد تحميل الصفحة للمحاولة مجدداً.",
+        q_none="لا نتائج عن", q_one="نتيجة واحدة", q_many="عدد النتائج: {n}", q_capped="تُعرض أول {n} من {total} نتيجة",
+        q_noscript="يحتاج البحث إلى JavaScript. يمكنك تصفّح صفحتَي الأفكار والأبحاث.",
+        q_kinds={"page": "صفحة", "collection": "مجموعة فكرية", "journal": "مقال في مجلة محكّمة",
+                 "conference": "ورقة مؤتمر", "chapter": "فصل في كتاب", "preprint": "ورقة عمل"},
+        q_external="في", q_other="بالإنجليزية",
         switch="English", switch_lang="en", switch_label="English edition",
         types={"essay": "مقال", "cornerstone": "مقال مرجعي", "perspective": "رؤى وتأملات",
                "executive-seat": "من مقعد القيادة", "brief": "موجز بحثي", "case": "حالة"},
@@ -224,7 +240,7 @@ def shell(site, lang, page, title, description, body, register="read", alternate
     canonical = SITE + (page[:-len("index.html")] if page.endswith("index.html") else page)
     alt = "".join('\n<link rel="alternate" hreflang="%s" href="%s">' % (k, SITE + v) for k, v in (alternates or []))
     nav = "".join('<li><a href="%s%s"%s>%s</a></li>' % (
-        pub, h, ' aria-current="page"' if page.startswith(h) and h not in ("", "ar/") else "", esc(label)) for h, label in (t["nav"][:-1] + ([t["nav_cases"]] if LIVE["cases"] else []) + t["nav"][-1:]))
+        pub, h, ' aria-current="page"' if page.startswith(h) and h not in ("", "ar/") else "", esc(label)) for h, label in (t["nav"][:-1] + ([t["nav_cases"]] if LIVE["cases"] else []) + t["nav"][-1:] + [t["nav_search"]]))
     other = L[t["switch_lang"]]
     switch_href = pub + dict(alternates or []).get(t["switch_lang"], other["home"])
     ld_tags = "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False)
@@ -912,6 +928,99 @@ def subscribe(site, lang):
     site.write(page, shell(site, lang, page, "%s — %s" % (t["s_title"], AUTHOR[lang]), t["s_lede"], body, "read", alternates))
 
 
+# --------------------------------------------------------------------------- search
+# Existing pages added to the search index: read from the built HTML, so the index never restates them.
+SEARCH_PAGES = {
+    "en": ["about.html", "leadership.html", "projects.html", "speaking.html", "academy.html", "bio.html",
+           "ai-strategy/index.html", "contact.html"],
+    "ar": ["ar/about/index.html", "ar/ai-strategy/index.html", "leadership_arabic.html", "projects_arabic.html",
+           "academy_arabic.html"],
+}
+
+
+def plain(fragment):
+    """Readable text of an HTML fragment."""
+    fragment = re.sub(r"(?is)<(script|style|noscript|svg|nav|button|select|template)\b.*?</\1>", " ", fragment)
+    fragment = re.sub(r"(?s)<[^>]+>", " ", fragment)
+    return re.sub(r"\s+", " ", html.unescape(fragment)).strip()
+
+
+def page_entry(site, path, kind):
+    full = next((f for f in (os.path.join(site.out, path), os.path.join(ROOT, path)) if os.path.exists(f)), None)
+    if not full:
+        return None
+    text = open(full, encoding="utf-8").read()
+    main = re.search(r"(?is)<main\b[^>]*>(.*)</main>", text)
+    h1 = re.search(r"(?is)<h1\b[^>]*>(.*?)</h1>", text)
+    desc = re.search(r'(?is)<meta name="description" content="([^"]*)"', text)
+    name = re.search(r"(?is)<title>(.*?)</title>", text)
+    # The page's name comes from its <title>; its headline joins the summary.
+    title = re.split(r"\s+[—|]\s+", html.unescape(name.group(1)).strip())[0] if name else ""
+    head = plain(re.sub(r'(?is)<span class="ax-kicker">.*?</span>', "", h1.group(1))) if h1 else ""
+    if not title or not main:
+        return None
+    url = path[:-len("index.html")] if path.endswith("index.html") else path
+    return dict(t=title, u=url, k=kind, s=" ".join(x for x in (head, html.unescape(desc.group(1)) if desc else "") if x),
+                x=plain(main.group(1)))
+
+
+def search(site, lang, catalog, colls, pubs):
+    """The search page and its index for one language. The index is a plain JSON file read by assets/search.js."""
+    t = L[lang]
+    kinds = t["q_kinds"]
+    page = t["home"] + "search/index.html"
+    pub = site.rel(page, site.out)
+    root = site.rel(page, ROOT)
+    entries = []
+    for p in sorted((p for p in catalog.values() if p["language"] == lang),
+                    key=lambda p: str(p["first_published"]), reverse=True):
+        e = dict(t=p["title"], k=t["types"].get(p["type"], p["type"]), m=fmt_date(p["first_published"], lang),
+                 s=p.get("summary") or "")
+        if p.get("external"):
+            e.update(u=p["external"], e=1, m="%s · %s %s" % (e["m"], t["q_external"], p["venue"]))
+        else:
+            e.update(u=p["path"], x=plain(p["html"]))
+        entries.append(e)
+    for c in colls.values():
+        entries.append(dict(t=c[lang]["name"], u="%scollections/%s/" % (t["home"], c["slug"]), k=kinds["collection"],
+                            s=c[lang]["thesis"]))
+    for path in SEARCH_PAGES[lang]:
+        e = page_entry(site, path, kinds["page"])
+        if e:
+            entries.append(e)
+    # The research record is in English in both editions: one record page per work.
+    for p in sorted(pubs, key=lambda p: -int(p["year"])):
+        e = dict(t=p["title"], u="research/publications/%s/" % pid(p), k=kinds[p["kind"]], m=str(p["year"]),
+                 s="%s %s" % (p["authors"], p["venue"]))
+        if lang != "en":
+            e["l"] = "en"
+        entries.append(e)
+    site.write(t["home"] + "search/index.json", json.dumps(entries, ensure_ascii=False, separators=(",", ":")))
+    text = {k: t[k] for k in ("q_loading", "q_failed", "q_none", "q_one", "q_many", "q_capped", "q_other")}
+    body = """<div class="coll search" data-root="{pub}" data-text="{text}">
+  <header class="coll__head">
+    <h1>{title}</h1>
+    <p class="standfirst">{lede}</p>
+  </header>
+  <form class="search__form" role="search" action="" method="get">
+    <label for="q">{label}</label>
+    <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-describedby="q-hint">
+    <p class="search__hint" id="q-hint">{hint}</p>
+  </form>
+  <noscript><p class="notice">{noscript}</p></noscript>
+  <p class="label search__status" id="search-status" role="status" aria-live="polite"></p>
+  <ol class="entries" id="search-results"></ol>
+</div>
+<script src="{root}assets/search.js" defer></script>""".format(
+        pub=pub, text=esc(json.dumps(text, ensure_ascii=False)), title=t["q_title"], lede=t["q_lede"],
+        label=t["q_label"], hint=t["q_hint"], noscript=t["q_noscript"], root=root)
+    other = L[t["switch_lang"]]
+    alternates = [(lang, t["home"] + "search/"), (t["switch_lang"], other["home"] + "search/"), ("x-default", "search/")]
+    out = shell(site, lang, page, "%s — %s" % (t["q_title"], AUTHOR[lang]), t["q_lede"], body, "read", alternates)
+    # A page of search results is not something to index.
+    site.write(page, out.replace('content="index, follow, max-image-preview:large"', 'content="noindex, follow"'))
+
+
 # Reference layout for the AI Strategy page: (section id, kind, rail label).
 REFERENCE_SECTIONS = [
     ("evidence", "evidence", "What the research says"), ("terms", "concept", "Four terms"),
@@ -1031,6 +1140,7 @@ def build(out="_preview", samples=False, person_ld=None):
             subscribe(site, lang)
         home(site, lang, catalog, colls, pubs, cfg, person_ld)
         feed(site, lang, pieces)
+        search(site, lang, catalog, colls, pubs)
     return site.written
 
 
