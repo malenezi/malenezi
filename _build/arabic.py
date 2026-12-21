@@ -289,7 +289,8 @@ def shell(B, slug, en_slug, title, desc, og_title, body):
     # (href, label, leads to an English page?)
     # Same primary navigation as the new Arabic pages (21 Dec 2026).
     nav = [("ar/ideas/", "أفكار", False), ("ar/research/", "أبحاث", False),
-           ("ar/ai-strategy/", "استراتيجية الذكاء الاصطناعي", False), ("ar/about/", "عن الكاتب", False)]
+           ("ar/ai-strategy/", "استراتيجية الذكاء الاصطناعي", False), ("ar/about/", "عن الكاتب", False),
+           ("ar/search/", "بحث", False)]
     nav_html = "".join('<li><a href="{h}"{x}{c}>{t}{e}</a></li>'.format(
         h=h, t=t, x=' hreflang="en"' if e else "", e=en if e else "", c=cur(h)) for h, t, e in nav)
     more = [(LEAD, "القيادة والخبرات", "المناصب والنطاق والنتائج", False),

@@ -185,3 +185,15 @@ h2.label{margin:0 0 .2rem;padding-bottom:.7rem;border-bottom:1px solid var(--acc
   .publication .menu-btn{min-width:44px;min-height:44px}
 }
 [dir="rtl"] :is(.ref-rail summary,.ref-kind){font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:.8rem}
+
+/* ---------- search ---------- */
+.search__form{max-width:46rem;margin-bottom:1.6rem}
+.search__form label{display:block;font-weight:600;margin-bottom:.5rem}
+.search__form input{width:100%;min-height:52px;padding:.7rem 1rem;font:inherit;font-size:1.1rem;color:var(--ink);background:#fff;border:1px solid var(--ink-2);border-radius:4px}
+.search__form input:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.search__hint{margin:.5rem 0 0;font-size:.9rem;color:var(--muted)}
+.search__status{min-height:1.4rem;margin:0 0 .4rem}
+.search__snip{color:var(--ink-2);font-size:.98rem}
+.search mark{background:#f1e3cf;color:inherit;padding:0 .12em;border-radius:2px}
+.search .entries{max-width:46rem}
+[dir="rtl"] .search__status{font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:.85rem}

@@ -72,6 +72,7 @@ NAV = [
     ("research/", "Research"),
     ("ai-strategy/", "AI Strategy"),   # flagship reference page, built by _build/ai_strategy.py
     ("about.html", "About"),
+    ("search/", "Search"),             # search page and index, built by _build/publication.py
 ]
 # Secondary destinations, grouped under "More": (href, label, one-line description).
 NAV_MORE = [
@@ -2373,6 +2374,8 @@ def main():
         if not page.endswith("index.html") or page in ("index.html", "ar/index.html"):
             continue
         path = page[:-len("index.html")]
+        if path in ("search/", "ar/search/"):
+            continue                      # search pages are not indexed
         SITEMAP.append((path, "weekly", "0.7"))
         en = path[3:] if path.startswith("ar/") else path
         if os.path.exists(os.path.join(ROOT, en, "index.html")) and os.path.exists(os.path.join(ROOT, "ar", en, "index.html")):
