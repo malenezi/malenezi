@@ -287,12 +287,14 @@ def shell(B, slug, en_slug, title, desc, og_title, body):
         return ' aria-current="page"' if h == slug else ""
 
     # (href, label, leads to an English page?)
-    nav = [(LEAD, "القيادة والخبرات", False), (PROJ, "المشاريع والأثر", False),
-           ("publications.html", "الأبحاث", True), ("ai-strategy/", "استراتيجية الذكاء الاصطناعي", True),
-           ("myblog/", "المقالات", True)]
+    # Same primary navigation as the new Arabic pages (21 Dec 2026).
+    nav = [("ar/ideas/", "أفكار", False), ("ar/research/", "أبحاث", False),
+           ("ai-strategy/", "استراتيجية الذكاء الاصطناعي", True), ("ar/about/", "عن الكاتب", False)]
     nav_html = "".join('<li><a href="{h}"{x}{c}>{t}{e}</a></li>'.format(
         h=h, t=t, x=' hreflang="en"' if e else "", e=en if e else "", c=cur(h)) for h, t, e in nav)
-    more = [(ACADEMY, "الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي", "مبادرة مستقلة مفتوحة المصدر", False),
+    more = [(LEAD, "القيادة والخبرات", "المناصب والنطاق والنتائج", False),
+            (PROJ, "المشاريع والأثر", "ما بُني وما تحقق", False),
+            (ACADEMY, "الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي", "مبادرة مستقلة مفتوحة المصدر", False),
             ("speaking.html", "المشاركات والمحاضرات", "الصفحة بالإنجليزية", True),
             ("myCV-Arabic.pdf", "السيرة الذاتية", "ملف PDF بالعربية", False),
             ("contact.html", "تواصل", "الصفحة بالإنجليزية", True)]

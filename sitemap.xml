@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://malenezi.github.io/malenezi/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/"/>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/leadership_arabic.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/leadership.html"/>
@@ -76,7 +76,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/projects_arabic.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/projects.html"/>
@@ -94,7 +94,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/academy_arabic.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/academy.html"/>
@@ -192,6 +192,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://malenezi.github.io/malenezi/ideas/technology-leadership-in-the-age-of-ai/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://malenezi.github.io/malenezi/ideas/why-ai-pilots-stall/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -283,7 +289,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/collections/institutional-and-national-capabilities/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/institutional-and-national-capabilities/"/>
@@ -292,7 +298,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/"/>
@@ -1423,7 +1429,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/collections/institutional-and-national-capabilities/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/institutional-and-national-capabilities/"/>
