@@ -184,3 +184,4 @@ h2.label{margin:0 0 .2rem;padding-bottom:.7rem;border-bottom:1px solid var(--acc
   .lang-quick{display:inline-flex;align-items:center;min-height:44px;padding:0 .8rem;margin-inline-start:auto;margin-inline-end:.5rem;border:1px solid var(--line);border-radius:6px;background:var(--paper-2);color:var(--ink);font-size:.85rem;font-weight:600;text-decoration:none}
   .publication .menu-btn{min-width:44px;min-height:44px}
 }
+[dir="rtl"] :is(.ref-rail summary,.ref-kind){font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:.8rem}

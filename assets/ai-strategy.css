@@ -259,3 +259,23 @@ html:not(.ax-js) .ax-panel{margin-bottom:1.2rem}
   .ax-panel{break-inside:avoid;margin-bottom:14pt}
   .ax-result{position:static}
 }
+
+/* ---------- Arabic edition (right-to-left) ---------- */
+[dir="rtl"] .ax-ul,[dir="rtl"] .ax-plain ul,[dir="rtl"] .ax-fw__panel ol,[dir="rtl"] .ax-phase ul{padding-left:0;padding-right:20px}
+[dir="rtl"] .ax-progress{left:auto;right:0}
+[dir="rtl"] .aisx p.ax-pull{border-left:0;border-right:3px solid var(--accent);padding:6px 22px 6px 0;line-height:1.7}
+[dir="rtl"] .ax-fw__list button,[dir="rtl"] .ax-dims button,[dir="rtl"] .ax-phases button,[dir="rtl"] .aisx th,[dir="rtl"] .aisx td{text-align:right}
+[dir="rtl"] .ax-rate output{text-align:left}
+[dir="rtl"] .ax-tl{border-left:0;border-right:2px solid var(--line)}
+[dir="rtl"] .ax-tl li{padding:0 22px 18px 0}
+[dir="rtl"] .ax-tl li::before{left:auto;right:-7px}
+[dir="rtl"] .ax-phase h3 small{margin-left:0;margin-right:.4rem}
+[dir="rtl"] .ax-kicker,[dir="rtl"] .ax-term h3,[dir="rtl"] .aisx .ax-sub-h{letter-spacing:0;text-transform:none}
+[dir="rtl"] .ax-kicker{font-size:.9rem}
+[dir="rtl"] .ax-term h3{font-size:.95rem}
+[dir="rtl"] .aisx p.ax-q{line-height:1.6}
+[dir="rtl"] .ax-gap__lab b,[dir="rtl"] .card.ax-ev p.ax-num,[dir="rtl"] .ax-big,[dir="rtl"] .ax-kpi b,[dir="rtl"] .ax-prio li::before{font-family:"IBM Plex Sans","IBM Plex Sans Arabic",sans-serif}
+[dir="rtl"] .card.ax-ev p.ax-num{font-size:2.5rem;line-height:1.2}
+[dir="rtl"] .ax-refs a[lang="en"]{unicode-bidi:isolate}
+[dir="rtl"] .ax-refs div>b{display:block}
+[dir="rtl"] .ax-refs a[lang="en"]{display:inline-block}

@@ -289,7 +289,7 @@ def shell(B, slug, en_slug, title, desc, og_title, body):
     # (href, label, leads to an English page?)
     # Same primary navigation as the new Arabic pages (21 Dec 2026).
     nav = [("ar/ideas/", "أفكار", False), ("ar/research/", "أبحاث", False),
-           ("ai-strategy/", "استراتيجية الذكاء الاصطناعي", True), ("ar/about/", "عن الكاتب", False)]
+           ("ar/ai-strategy/", "استراتيجية الذكاء الاصطناعي", False), ("ar/about/", "عن الكاتب", False)]
     nav_html = "".join('<li><a href="{h}"{x}{c}>{t}{e}</a></li>'.format(
         h=h, t=t, x=' hreflang="en"' if e else "", e=en if e else "", c=cur(h)) for h, t, e in nav)
     more = [(LEAD, "القيادة والخبرات", "المناصب والنطاق والنتائج", False),
@@ -304,7 +304,7 @@ def shell(B, slug, en_slug, title, desc, og_title, body):
     foot = [(HOME, "الرئيسية", ""), (LEAD, "القيادة والخبرات", ""), (PROJ, "المشاريع والأثر", ""),
             (ACADEMY, "الأكاديمية", ""),
             ("publications.html", "الأبحاث", ' hreflang="en"'), ("speaking.html", "المشاركات", ' hreflang="en"'),
-            ("ai-strategy/", "استراتيجية الذكاء الاصطناعي", ' hreflang="en"'),
+            ("ar/ai-strategy/", "استراتيجية الذكاء الاصطناعي", ""),
             ("myblog/", "المقالات", ' hreflang="en"'), ("contact.html", "تواصل", ' hreflang="en"'),
             (en_slug, "English", ' hreflang="en" lang="en"')]
     foot_html = "".join('<li><a href="{h}"{x}>{t}</a></li>'.format(h=h, t=t, x=x) for h, t, x in foot)

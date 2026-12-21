@@ -64,7 +64,7 @@ L = {
         ref_contents="Contents", kinds={"evidence": "Evidence", "concept": "Concept", "recommendation": "Recommendation", "tool": "Tool"}),
     "ar": dict(
         dir="rtl", locale="ar_SA", home="ar/", brand="ممدوح العنزي", skip="انتقل إلى المحتوى", menu="القائمة",
-        nav=[("ar/ideas/", "أفكار"), ("ar/research/", "أبحاث"), ("ai-strategy/", "استراتيجية الذكاء الاصطناعي"),
+        nav=[("ar/ideas/", "أفكار"), ("ar/research/", "أبحاث"), ("ar/ai-strategy/", "استراتيجية الذكاء الاصطناعي"),
              ("ar/about/", "عن الكاتب")], nav_cases=("ar/cases/", "حالات"),
         switch="English", switch_lang="en", switch_label="English edition",
         types={"essay": "مقال", "cornerstone": "مقال مرجعي", "perspective": "رؤى وتأملات",
@@ -559,7 +559,7 @@ def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
   <p class="label label--bronze">{l_ref}</p>
   <h3>{l_refname}</h3>
   <p>{ai}</p>
-  <p><a class="home-link" href="{root}ai-strategy/">{l_open}</a></p>
+  <p><a class="home-link" href="{root}{ref_path}">{l_open}</a></p>
 </section>
 <section class="home-sec">
   <header class="home-sec__head"><h2 class="label"><span dir="ltr">05</span> / {l_engage}</h2></header>
@@ -572,7 +572,7 @@ def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
                  l_sel=t["h_selected"], selected=selected, l_res=t["h_research"], l_allpubs=t["h_all_pubs"],
                  l_res_lede=t["h_research_lede"], l_themes=t["h_themes"], themes=themes, l_impact=t["h_impact"],
                  about=about, l_about=t["h_about"], impact=impact, l_ref=t["h_reference"], l_refname=t["h_reference_name"],
-                 ai=esc(c["ai_strategy"]), l_open=t["h_open"], l_engage=t["h_engage"], routes=routes)
+                 ai=esc(c["ai_strategy"]), ref_path=t["home"] + "ai-strategy/", l_open=t["h_open"], l_engage=t["h_engage"], routes=routes)
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "url": SITE + t["home"], "name": t["brand"], "inLanguage": lang}]
     if person_ld:
         ld = [person_ld, {"@context": "https://schema.org", "@type": "ProfilePage", "url": SITE + t["home"],
