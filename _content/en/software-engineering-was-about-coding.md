@@ -103,7 +103,7 @@ Our future depends not on protecting yesterday’s job descriptions, but on answ
 ## Sources
 
 - [Stack Overflow 2026 Developer Survey coverage (IT Brief, Oct 2026)](https://itbrief.co.uk/story/stack-overflow-survey-shows-developers-trust-ai-with-caveats)
-- [METR, “We are Changing our Developer Productivity Experiment Design” (2026)](https://conffab.com/?p=10163)
+- [METR, “We are Changing our Developer Productivity Experiment Design” (2026)](https://metr.org/blog/2026-02-24-uplift-update/)
 - [Stanford Digital Economy Lab, “Canaries in the Coal Mine” August 2026 update](https://digitaleconomy.stanford.edu/news/canariesaug26/)
 - [Hosseini & Lichtinger, “Generative AI as Seniority-Biased Technological Change” (Harvard)](https://digitaleconomy.stanford.edu/event/seyed-m-hosseini-and-guy-lichtinger-generative-ai-as-seniority-biased-technological-change-evidence-from-u-s-resume-and-job-posting-data)
 - [Indeed Hiring Lab, “The labor market is tilting toward seniority” (Jul 2026)](https://www.hiringlab.org/2026/07/23/the-labor-market-is-tilting-toward-seniority/)
