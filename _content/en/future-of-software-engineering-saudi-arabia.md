@@ -10,7 +10,7 @@ first_published: 2026-12-22
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: future-of-software-engineering-saudi-arabia
 research: []
 merged_from: []
 summary: Code is becoming cheap. The Kingdom's opportunity lies in engineers and institutions that can specify, verify and own what intelligent systems produce.
