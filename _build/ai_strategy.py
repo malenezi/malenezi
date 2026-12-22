@@ -13,7 +13,7 @@ from datetime import datetime
 SLUG = "ai-strategy/index.html"
 PATH = "ai-strategy/"
 PUBLISHED = "2026-11-22"
-UPDATED = "2026-12-21"          # bump when the evidence or sources are re-checked
+UPDATED = "2026-12-22"          # bump when the evidence or sources are re-checked
 CHECKED = "November 2026"       # shown on the page: when the evidence was last checked
 OG_IMAGE = "images/ai-strategy-card.png"
 
@@ -28,7 +28,7 @@ KEYWORDS = ["AI strategy", "enterprise AI strategy", "AI strategy framework", "A
 
 TOC = [("evidence", "Evidence"), ("terms", "Four terms"), ("frameworks", "Frameworks"),
        ("system", "Strategy system"), ("tools", "Tools"), ("roadmap", "Roadmap"), ("cases", "Cases"),
-       ("priorities", "Priorities"), ("sources", "Sources")]
+       ("priorities", "Priorities"), ("saudi", "Saudi Arabia and the Gulf"), ("sources", "Sources")]
 
 EV_THEMES = [("all", "All"), ("value", "Value captured"), ("failure", "Failure and abandonment"),
              ("scaling", "Scaling"), ("agents", "Agents"), ("adoption", "Adoption and cost")]
@@ -45,6 +45,19 @@ def h(s):
 
 def ext(url, text):
     return '<a href="%s" target="_blank" rel="noopener">%s</a>' % (html.escape(url, quote=True), h(text))
+
+
+def supplement(B, lang):
+    """The Saudi and Gulf section. Its text is data/ai-strategy-saudi.<lang>.md, written and approved
+    in each language; this turns it into the section body: headings one level down, tables in a
+    scrolling frame, outside links opening in a new tab."""
+    import markdown
+    with open(os.path.join(B.ROOT, "data", "ai-strategy-saudi.%s.md" % lang), encoding="utf-8") as fh:
+        out = markdown.markdown(fh.read(), extensions=["extra", "sane_lists"], output_format="html5")
+    out = out.replace("<h2>", '<h3 class="ax-sub-h">').replace("</h2>", "</h3>")
+    out = out.replace("<table>", '<div class="ax-tbl"><table>').replace("</table>", "</table></div>")
+    out = re.sub(r'<a href="(https?://(?!malenezi\.github\.io/)[^"]+)"', r'<a href="\1" rel="noopener" target="_blank"', out)
+    return out
 
 
 def tablist(prefix, labels, aria, cls, vertical=False):
@@ -388,7 +401,15 @@ def build(B, insights):
   </div>
 </section>
 
-<section class="ax-band" id="sources">
+<section class="ax-band" id="saudi">
+  <div class="wrap"><div class="ax-sup">
+    <span class="eyebrow">Regional supplement · added 22 December 2026</span>
+    <h2>Saudi Arabia and the Gulf: rules, strategy and cases</h2>
+{saudi}
+  </div></div>
+</section>
+
+<section class="ax-band tint" id="sources">
   <div class="wrap">
     <h2>Sources</h2>
     <p class="ax-lede">Ordered roughly by evidentiary weight: independent research and standards first, practitioner surveys next. Consulting surveys are informed and useful, and they are also produced by firms that sell AI work.</p>
@@ -400,7 +421,7 @@ def build(B, insights):
   </div>
 </section>
 
-<section class="ax-band tint" id="about-this-reference">
+<section class="ax-band" id="about-this-reference">
   <div class="wrap">
     <div class="ax-about">
       <div>
@@ -438,7 +459,7 @@ def build(B, insights):
            eu=eu, kpi=kpi, ph_tabs=ph_tabs, phases=phases,
            case_chips=chips("#caseGrid", [("all", "All six"), ("scaled", "Scaled"), ("caution", "Cautionary")],
                             "Filter cases"),
-           cases=cases, priorities=priorities, scope=scope,
+           cases=cases, priorities=priorities, scope=scope, saudi=supplement(B, "en"),
            ref_chips=chips("#refList", [("all", "All")] + list(types.items()), "Filter sources by type"),
            sources=sources, related=related_cards, arrow=arrow, checked=CHECKED, year=year, url=url,
            updated=UPDATED, updated_h=updated_h)

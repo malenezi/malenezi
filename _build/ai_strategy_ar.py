@@ -33,7 +33,7 @@ KEYWORDS = ["استراتيجية الذكاء الاصطناعي", "حوكمة 
 
 TOC = [("evidence", "الأدلة"), ("terms", "أربعة مصطلحات"), ("frameworks", "الأطر"),
        ("system", "منظومة الاستراتيجية"), ("tools", "الأدوات"), ("roadmap", "خارطة الطريق"),
-       ("cases", "الحالات"), ("priorities", "الأولويات"), ("sources", "المصادر")]
+       ("cases", "الحالات"), ("priorities", "الأولويات"), ("saudi", "السعودية والخليج"), ("sources", "المصادر")]
 
 # Rail of the reference layout: (section id, kind, label). Kinds match the English page.
 SECTIONS = [
@@ -41,7 +41,8 @@ SECTIONS = [
     ("frameworks", "concept", "الأطر"), ("system", "concept", "اثنا عشر قراراً"),
     ("tools", "tool", "الأدوات العملية"), ("roadmap", "recommendation", "خارطة الطريق"),
     ("cases", "evidence", "ست حالات"), ("priorities", "recommendation", "الأولويات"),
-    ("scope", "concept", "المؤسسة والدولة"), ("sources", None, "المصادر"),
+    ("scope", "concept", "المؤسسة والدولة"), ("saudi", "evidence", "السعودية والخليج"),
+    ("sources", None, "المصادر"),
     ("about-this-reference", None, "عن هذا المرجع"),
 ]
 
@@ -472,7 +473,15 @@ def build(B):
   </div>
 </section>
 
-<section class="ax-band" id="sources">
+<section class="ax-band" id="saudi">
+  <div class="wrap"><div class="ax-sup">
+    <span class="eyebrow">ملحق إقليمي · أُضيف في 22 ديسمبر 2026</span>
+    <h2>السعودية والخليج: الأنظمة والاستراتيجية والتجارب</h2>
+{saudi}
+  </div></div>
+</section>
+
+<section class="ax-band tint" id="sources">
   <div class="wrap">
     <h2>المصادر</h2>
     <p class="ax-lede">مرتّبة تقريباً بحسب قوة الدليل: الأبحاث المستقلة والمعايير أولاً، ثم استطلاعات الممارسين. استطلاعات الشركات الاستشارية مطّلعة ومفيدة، وهي أيضاً صادرة عن شركات تبيع أعمال الذكاء الاصطناعي. العناوين مثبتة بلغتها الأصلية.</p>
@@ -484,7 +493,7 @@ def build(B):
   </div>
 </section>
 
-<section class="ax-band tint" id="about-this-reference">
+<section class="ax-band" id="about-this-reference">
   <div class="wrap">
     <div class="ax-about">
       <div>
@@ -522,7 +531,7 @@ def build(B):
            eu=eu, kpi=kpi, ph_tabs=ph_tabs, phases=phases,
            case_chips=chips("#caseGrid", [("all", "الست كلها"), ("scaled", "نجحت في التوسّع"), ("caution", "للاعتبار")],
                             "تصفية الحالات"),
-           cases=cases, priorities=priorities, scope=scope,
+           cases=cases, priorities=priorities, scope=scope, saudi=EN.supplement(B, "ar"),
            ref_chips=chips("#refList", [("all", "الكل")] + [(k, types[k]) for k in E["source_types"]],
                            "تصفية المصادر بحسب النوع"),
            sources=sources, related=related_cards(B), arrow=arrow, checked=CHECKED, edition=EDITION,
@@ -534,7 +543,7 @@ def build(B):
         "headline": HEADLINE,
         "alternativeHeadline": "معظم المؤسسات تستخدم الذكاء الاصطناعي، لكن القليل منها يستطيع إثبات القيمة التي حققتها منه.",
         "description": DESCRIPTION, "url": url, "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-        "inLanguage": "ar", "isAccessibleForFree": True, "datePublished": PUBLISHED, "dateModified": PUBLISHED,
+        "inLanguage": "ar", "isAccessibleForFree": True, "datePublished": PUBLISHED, "dateModified": EN.UPDATED,
         "image": B.SITE + OG_IMAGE,
         "author": {"@type": "Person", "@id": B.SITE + "#person", "name": "Mamdouh Alenezi",
                    "alternateName": "ممدوح العنزي", "url": B.SITE},
