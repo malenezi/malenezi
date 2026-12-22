@@ -10,7 +10,7 @@ first_published: 2026-12-21
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: technology-leadership-in-the-age-of-ai
 research: []
 merged_from: []
 summary: Output can now be bought from anyone. What an institution can do reliably, prove, and keep is the part its technology leader has to build.
