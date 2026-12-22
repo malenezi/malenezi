@@ -114,7 +114,7 @@ Governance has a reputation for slowing things down, and it earns that reputatio
 
 Three instruments do most of the work. Risk tiers say which uses of a technology need scrutiny and which do not, so that low-risk work moves without waiting. Decision rights say who decides, once. Maturity models, assessed by someone outside the team, say where the organization actually stands.
 
-I saw this at Tahakom, the national smart-mobility and public-safety technology company. The enterprise architecture program I directed there raised the company’s maturity from Level 2 to Level 4 on an external assessment, and the process program I initiated took its AI and advanced technologies sector to CMMI Level 3. The levels mattered less than what produced them: decisions, standards and evidence that had owners, and that teams could rely on without asking again.
+I saw this at the Saudi Technology and Security Comprehensive Control Company (Tahakom). The enterprise architecture program I directed there raised the company’s maturity from Level 2 to Level 4 on an external assessment, and the process program I initiated took its AI and advanced technologies sector to CMMI Level 3. The levels mattered less than what produced them: decisions, standards and evidence that had owners, and that teams could rely on without asking again.
 
 The same logic now has to reach AI agents. In [“Stop Reviewing Agent Output. Start Governing Agent Actions,”](../governing-agent-actions/) I argued that oversight has to move from checking what an agent wrote to governing what it is allowed to do. That is a governance design question, and it belongs to the technology leader.
 
