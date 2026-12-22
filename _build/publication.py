@@ -1027,7 +1027,8 @@ REFERENCE_SECTIONS = [
     ("frameworks", "concept", "Frameworks"), ("system", "concept", "Twelve decisions"),
     ("tools", "tool", "Working tools"), ("roadmap", "recommendation", "Roadmap"),
     ("cases", "evidence", "Six cases"), ("priorities", "recommendation", "Priorities"),
-    ("scope", "concept", "Enterprise and national"), ("sources", None, "Sources"),
+    ("scope", "concept", "Enterprise and national"), ("saudi", "evidence", "Saudi Arabia and the Gulf"),
+    ("sources", None, "Sources"),
     ("about-this-reference", None, "About this reference"),
 ]
 
