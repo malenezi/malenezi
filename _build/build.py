@@ -230,6 +230,7 @@ def shell(slug, title, description, body, base="", extra_head="", extra_ld=None,
 <header class="site-head">
   <div class="site-head__in">
     <a class="brand" href="{base}index.html">Mamdouh <span>Alenezi</span></a>
+    <a class="lang-quick" href="{base}{arabic}" hreflang="ar" lang="ar" aria-label="العربية: النسخة العربية من الموقع">العربية</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>

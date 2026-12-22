@@ -40,7 +40,7 @@ In the [2025 Stack Overflow Developer Survey](https://survey.stackoverflow.co/20
 
 Those figures describe the emerging job with unusual clarity. Generation is easy to access. Verification is not.
 
-The productivity evidence reinforces the point. In a controlled GitHub experiment, developers using Copilot completed a bounded JavaScript HTTP-server task [55.8% faster](https://github.blog/wp-content/uploads/2023/06/Sea-Change-in-Software-Dev.pdf). But a 2025 randomized controlled trial by METR studied 16 experienced open-source developers completing 246 real tasks in repositories they knew well. With then-current AI tools, they took [19% longer](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/). Before the trial, they expected a 24% speedup; afterward, they still believed they had been 20% faster.
+The productivity evidence reinforces the point. In a controlled GitHub experiment, developers using Copilot completed a bounded JavaScript HTTP-server task [55.8% faster](https://arxiv.org/abs/2302.06590). But a 2025 randomized controlled trial by METR studied 16 experienced open-source developers completing 246 real tasks in repositories they knew well. With then-current AI tools, they took [19% longer](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/). Before the trial, they expected a 24% speedup; afterward, they still believed they had been 20% faster.
 
 These findings are not contradictory. They show that “AI productivity” is not one variable. It depends on the task, codebase, developer expertise, quality bar, and cost of reviewing plausible mistakes. A tool can accelerate a short, greenfield implementation while slowing a high-context maintenance task.
 

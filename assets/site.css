@@ -655,3 +655,10 @@ a.article:hover h3{color:var(--accent);text-decoration:underline;text-decoration
 [dir="rtl"] .page-head h1{max-width:none}
 [dir="rtl"] .hero h1{max-width:24ch}
 @media (max-width:860px){[dir="rtl"] .hero .portrait::before{inset:8px 8px -8px -8px}}
+
+/* Language switch beside the menu button on small screens (same rule as the publication templates) */
+.lang-quick{display:none}
+@media (max-width:1080px){
+  .lang-quick{display:inline-flex;align-items:center;min-height:44px;padding:0 .8rem;margin-inline-start:auto;margin-inline-end:.5rem;border:1px solid var(--line);border-radius:6px;background:var(--paper-2);color:var(--ink);font-size:.85rem;font-weight:600;text-decoration:none}
+}
+[dir="rtl"] .lang-quick[lang="en"]{font-family:"IBM Plex Sans",sans-serif}
