@@ -20,7 +20,7 @@ EN_PATH = "ai-strategy/"
 PUBLISHED = "2026-12-21"          # the Arabic edition's own first publication date
 CHECKED = "نوفمبر 2026"           # when the evidence was last checked (same check as the English page)
 EDITION = "ديسمبر 2026"
-OG_IMAGE = EN.OG_IMAGE
+OG_IMAGE = "images/ai-strategy-card-ar.png"   # the Arabic share card, composed right to left
 
 TITLE = "استراتيجية الذكاء الاصطناعي: الأدلة والأطر والأدوات العملية — أ.د. ممدوح العنزي"
 HEADLINE = "استراتيجية الذكاء الاصطناعي بالأدلة: مرجع تنفيذي"
@@ -554,6 +554,12 @@ def build(B):
                       "publisher": {"@type": "Organization", "name": r["publisher"]}} for r in E["sources"]],
     }
     page = arabic.shell(B, PATH, EN_PATH, TITLE, DESCRIPTION, TITLE, body)
+    # Links shared from this page show the Arabic card, not the site's general image.
+    old_img, old_alt = 'content="%s%s"' % (B.SITE, B.OG_IMAGE), 'أ.د. ممدوح العنزي: تحويل الطموح الوطني في الذكاء الاصطناعي إلى قدرات مستدامة'
+    if page.count(old_img) != 2 or page.count(old_alt) != 1:
+        raise ValueError("Arabic AI Strategy: share image tags not found as expected")
+    page = page.replace(old_img, 'content="%s%s"' % (B.SITE, OG_IMAGE))
+    page = page.replace(old_alt, "استراتيجية الذكاء الاصطناعي بالأدلة: الفجوة بين استخدام الذكاء الاصطناعي والقيمة المتحققة منه")
     head = ('<link rel="stylesheet" href="assets/ai-strategy.css">\n'
             '<script>document.documentElement.classList.add("ax-js")</script>\n'
             '<meta property="article:published_time" content="%s">\n'
