@@ -623,6 +623,7 @@ RL = {
         themes="Research themes", selected="Selected publications", inventory="Full publication inventory",
         inv_lede="Every peer-reviewed work, newest first. Each entry opens its own record.",
         inv_link="Open the inventory", searchable="Searchable list with filters",
+        briefs="Research briefs", briefs_lede="Short readings of selected papers for decision-makers: what the paper found, what to do about it, and how far the evidence goes.",
         wp="Working papers and preprints", wp_lede="Working papers are not peer-reviewed. They are listed apart from the peer-reviewed record and never counted with it.",
         wp_link="All working papers", kinds={"journal": "Journal article", "conference": "Conference paper", "chapter": "Book chapter", "preprint": "Working paper"},
         peer_note="Peer-reviewed", wp_note="Working paper. Not peer-reviewed.", authors="Authors", venue="Published in", theme="Theme", also="Also relevant to",
@@ -641,6 +642,7 @@ RL = {
         themes="المحاور البحثية", selected="منشورات مختارة", inventory="السجلّ الكامل للمنشورات",
         inv_lede="جميع الأعمال المحكّمة، الأحدث أولاً. لكل عمل صفحة خاصة ببياناته.",
         inv_link="افتح السجلّ", searchable="القائمة القابلة للبحث والتصفية",
+        briefs="موجزات بحثية", briefs_lede="قراءات موجزة لأوراق مختارة، موجّهة إلى صاحب القرار: ما الذي توصّلت إليه الورقة، وما الذي ينبغي فعله، وما حدود الدليل. متاحة بالإنجليزية حاليًا.",
         wp="أوراق العمل والمسوّدات البحثية", wp_lede="أوراق العمل غير محكّمة، ولذلك تُدرج منفصلةً عن السجلّ المحكّم ولا تُحتسب ضمنه.",
         wp_link="جميع أوراق العمل", kinds={"journal": "مقالة في مجلة", "conference": "ورقة مؤتمر", "chapter": "فصل في كتاب", "preprint": "ورقة عمل"},
         by_type="بحسب النوع", recent="أحدث الأبحاث المحكّمة", all_in_theme="جميع أعمال هذا المحور مدرجة في السجلّ الكامل.", also_as="نُشر أيضاً بصيغة",
@@ -657,7 +659,7 @@ def doi_url(p):
     return d if (not d or d.startswith("http")) else "https://doi.org/" + d
 
 
-def research(site, lang, pubs, colls, cfg_themes):
+def research(site, lang, pubs, colls, cfg_themes, pieces=None):
     """Research hub, theme pages, inventory, working papers and one record page per publication.
     Peer-reviewed work and working papers are never mixed or counted together."""
     t, r = L[lang], RL[lang]
@@ -716,12 +718,22 @@ def research(site, lang, pubs, colls, cfg_themes):
     plural = {"journal": "journal articles", "conference": "conference papers", "chapter": "book chapters"}
     types = " · ".join('<span dir="ltr">%d</span> %s' % (sum(1 for p in peer if p["kind"] == k), plural[k] if lang == "en" else r["kinds"][k])
                        for k in ("journal", "conference", "chapter") if any(p["kind"] == k for p in peer))
+    all_briefs = sorted((p for p in (pieces or {}).values() if p["type"] == "brief"),
+                        key=lambda p: str(p["first_published"]), reverse=True)
+    own = [p for p in all_briefs if p["language"] == lang] or [p for p in all_briefs if p["language"] == "en"]
+    briefs = ""
+    if own:
+        briefs = '\n  <section><h2 class="label">%s</h2><p>%s</p><ul class="entries">%s</ul></section>' % (
+            r["briefs"], r["briefs_lede"], "".join(
+                '<li class="entry"><a href="%s%sideas/%s/" hreflang="%s" lang="%s" dir="auto"><b>%s</b></a><p lang="%s" dir="auto">%s</p></li>' % (
+                    pub, L[p["language"]]["home"], p["slug"], p["language"], p["language"], esc(p["title"]),
+                    p["language"], esc(p.get("summary") or "")) for p in own))
     body = """<div class="coll">
   <header class="coll__head"><h1>{title}</h1><p class="standfirst">{lede}</p></header>
   <section><h2 class="label">{ov}</h2>{ovb}
     <p class="rec-count"><b dir="ltr">{np}</b> {lp} · <b dir="ltr">{nw}</b> {lw}</p>
     <p class="notice">{method} {verified}: <span dir="ltr">{vdate}</span>.</p></section>
-  <section><h2 class="label">{themes}</h2><ol class="entries entries--path">{rows}</ol></section>
+  <section><h2 class="label">{themes}</h2><ol class="entries entries--path">{rows}</ol></section>{briefs}
   <section><h2 class="label">{selected}</h2><ul class="pub-list">{sel}</ul></section>
   <section><h2 class="label">{inventory}</h2><p>{inv_lede}</p><p class="label">{types}</p>
     <p><a href="{base}publications/"><b>{inv_link}</b></a> · <a href="{root}publications.html">{searchable}</a></p></section>
@@ -731,7 +743,7 @@ def research(site, lang, pubs, colls, cfg_themes):
                  verified=r["verified"], vdate=fmt_date(rec["verified"], lang), themes=r["themes"], rows=rows,
                  selected=r["selected"], sel="".join(item(page, p) for p in selected), inventory=r["inventory"],
                  inv_lede=r["inv_lede"], types=types, base=base, inv_link=r["inv_link"], root=root, searchable=r["searchable"],
-                 wp=r["wp"], wp_lede=r["wp_lede"], wps="".join(item(page, p, False) for p in work))
+                 wp=r["wp"], wp_lede=r["wp_lede"], wps="".join(item(page, p, False) for p in work), briefs=briefs)
     site.write(page, shell(site, lang, page, "%s — %s" % (t["r_title"], AUTHOR[lang]), r["lede"], body, "read", alts("research/")))
 
     # ---- inventory and working papers
@@ -1132,7 +1144,7 @@ def build(out="_preview", samples=False, person_ld=None):
         for c in colls.values():
             collection(site, c, lang, catalog, pubs)
         ideas_index(site, lang, catalog, colls)
-        research(site, lang, pubs, colls, themes)
+        research(site, lang, pubs, colls, themes, pieces)
         if lang == "ar":
             about_ar(site, pubs, cfg)
         if LIVE["cases"]:

@@ -2146,6 +2146,28 @@
    "medium_url": null,
    "linkedin_url": null,
    "has_counterpart": false
+  },
+  {
+   "id": "N5",
+   "title": "When AI Writes the Code, Govern the Specification",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 23, 2026",
+   "slug": "brief-specification-governance-ai-native-engineering",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/",
+   "type": "Research brief",
+   "theme": "Technology Leadership & AI-Native Engineering",
+   "collection": "evidence-and-verification",
+   "treatment": "New research brief on arXiv:2607.16680",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "has_counterpart": false
   }
  ]
 }

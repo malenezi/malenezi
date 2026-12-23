@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When AI Writes the Code, Govern the Specification — Mamdouh Alenezi</title>
+<meta name="description" content="Why reviewing AI-generated code after the fact does not scale, and how a specification that governs generation and verification gives enterprise systems the controls they need.">
+<meta name="author" content="Mamdouh Alenezi">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101820">
+<link rel="canonical" href="https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/">
+<link rel="alternate" type="application/atom+xml" href="https://malenezi.github.io/malenezi/feed.xml" title="Mamdouh Alenezi">
+<link rel="icon" href="../../images/favicon.ico" sizes="any">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mamdouh Alenezi">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="When AI Writes the Code, Govern the Specification — Mamdouh Alenezi">
+<meta property="og:description" content="Why reviewing AI-generated code after the fact does not scale, and how a specification that governs generation and verification gives enterprise systems the controls they need.">
+<meta property="og:url" content="https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/">
+<meta property="og:image" content="https://malenezi.github.io/malenezi/images/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/publication.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "When AI Writes the Code, Govern the Specification", "inLanguage": "en", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Mamdouh Alenezi", "url": "https://malenezi.github.io/malenezi/"}, "mainEntityOfPage": "https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/", "description": "Why reviewing AI-generated code after the fact does not scale, and how a specification that governs generation and verification gives enterprise systems the controls they need."}</script>
+</head>
+<body class="publication publication--read">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="site-head__in">
+    <a class="brand" href="../../">Mamdouh Alenezi</a>
+    <a class="lang-quick" href="../../ar/" hreflang="ar" lang="ar" aria-label="العربية: النسخة العربية">العربية</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-wrap" aria-label="Primary">
+    <ul class="nav" id="primary-nav">
+      <li><a href="../../ideas/" aria-current="page">Ideas</a></li><li><a href="../../research/">Research</a></li><li><a href="../../ai-strategy/">AI Strategy</a></li><li><a href="../../about.html">About</a></li><li><a href="../../search/">Search</a></li>
+      <li class="nav-util"><a class="nav-lang" href="../../ar/" hreflang="ar" lang="ar" aria-label="العربية: النسخة العربية">العربية</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="read">
+  <header class="read__head">
+    <p class="label-row"><span><a href="../../collections/evidence-and-verification/">Evidence and Verification in AI-Enabled Software Engineering</a></span><span>·</span><span>Research brief</span><span>·</span><span>Working paper</span></p>
+    <h1>When AI Writes the Code, Govern the Specification</h1>
+    <p class="standfirst">Why reviewing AI-generated code after the fact does not scale, and how a specification that governs generation and verification gives enterprise systems the controls they need.</p>
+    <p class="byline">First published December 23, 2026</p>
+  </header>
+  <div class="prose">
+<p><strong>Paper.</strong> Mamdouh Alenezi, “Specification-Driven Development as the Foundation of AI-Native Enterprise Software Engineering.” arXiv:2607.16680, July 18, 2026. <a href="https://arxiv.org/abs/2607.16680">Abstract</a> · <a href="https://arxiv.org/pdf/2607.16680v1">PDF</a></p>
+<p><strong>Status.</strong> Working paper on arXiv. It has not been peer reviewed.</p>
+<h2 id="the-question">The question</h2>
+<p>AI now writes a large share of new code. Teams use it in two ways. In one, often called vibe coding, a developer talks to the AI and accepts the result if it appears to work. In the other, specification-driven development, the team writes a structured specification first, and code is generated from it and checked against it. Which of the two should an organization rely on for systems that must be secure, maintainable and auditable?</p>
+<h2 id="the-finding">The finding</h2>
+<p>Conversational generation without controls fails in four recurring ways, and all four have the same cause: the AI is judged by whether its output seems to work, which is a weaker test than the qualities an enterprise system needs.</p>
+<ul>
+<li><strong>Speed without reliability.</strong> AI assistance makes developers faster. One experiment measured a task completed 55.8% faster, and another a 30.7% median reduction in completion time. Code that passes simple tests, though, often fails rigorous ones.</li>
+<li><strong>Architectural erosion.</strong> A model optimizes the piece in front of it. Properties that span the whole system, such as scaling and consistency, are invisible from inside a single prompt, and local errors compound.</li>
+<li><strong>Security exposure.</strong> In one benchmark study about 40% of generated programs were vulnerable. People using an AI assistant wrote less secure code while believing it was more secure.</li>
+<li><strong>Technical debt.</strong> The reasoning behind generated code is never written down, so intent and implementation drift apart.</li>
+</ul>
+<p>The paper’s answer is a reference model with four layers:</p>
+<ol>
+<li><strong>Specification.</strong> A versioned, machine-readable statement of what the system must do, the quality levels it must meet, the security and regulatory rules it may never break, and its architecture. This is the source of truth.</li>
+<li><strong>Generation.</strong> AI models and agents produce candidate code from the specification.</li>
+<li><strong>Verification.</strong> Automated checks accept or reject each candidate: static analysis, tests derived from the specification, interface contracts and architecture conformance. Failures go back to the generator as corrections.</li>
+<li><strong>Governance.</strong> People review specifications, hold the release gates, keep the audit trail and take over when the automated loop cannot produce an acceptable result.</li>
+</ol>
+<p>The practical consequence concerns where human judgment goes. Reviewing generated code at the speed it is generated does not scale. The model places people at the two points of highest leverage, writing the specification and handling escalations, and leaves the volume checking to automation.</p>
+<p>The claim is conditional. The paper treats vibe coding as legitimate and valuable for ideation, prototyping and learning, and sets out three levels of rigor so that effort matches risk.</p>
+<h2 id="what-a-decision-maker-should-do">What a decision-maker should do</h2>
+<ul>
+<li><strong>Decide where the discipline sits.</strong> The choice is between a specification that governs generation and after-the-fact review of a growing volume of code. Review alone will not keep up.</li>
+<li><strong>Match rigor to risk.</strong> Leave prototypes and exploration free. Use light specifications checked once for small internal tools. Require continuous validation for products that several developers maintain over time, and add fixed security and compliance rules for regulated or safety-critical systems.</li>
+<li><strong>Adopt in steps.</strong> Start with specification templates and tests derived from them. Then wire validation into the integration pipeline. Keep full regeneration from specifications for components where it pays.</li>
+<li><strong>Write security and compliance rules into the specification.</strong> Rules that a machine checks on every change are stronger than rules a reviewer is expected to remember.</li>
+<li><strong>Develop the people who can specify and verify.</strong> The paper’s reading of the enterprise evidence is that AI multiplies the output of engineers who can specify, steer and check, and offers less to those who cannot yet do so.</li>
+</ul>
+<h2 id="what-the-paper-contributes">What the paper contributes</h2>
+<ul>
+<li>A consolidated account of the four failure modes, each admitted only when at least two independent sources supported it, with counter-evidence recorded.</li>
+<li>The Specification Governance Reference Model: formal definitions, three rigor tiers, the four-layer architecture, a closed generate-and-verify loop, and six propositions stated so that they can be tested and refuted.</li>
+<li>An assessment of the model against the ISO/IEC 25010 software quality standard, with the maturity of each piece of evidence stated.</li>
+<li>A research agenda that names the weakest points in its own argument.</li>
+</ul>
+<h2 id="method-and-limits">Method and limits</h2>
+<ul>
+<li><strong>No new data.</strong> The paper builds a model from 44 verified sources and evaluates it by argument against a published standard. None of its causal claims was tested by an experiment run for the paper.</li>
+<li><strong>The central inference is a hypothesis.</strong> One controlled experiment found no maintainability penalty when developers later evolved code written with AI assistance. The paper reconciles this with the debt evidence by proposing that governance, not the presence of AI, makes the difference. It says plainly that this is consistent with the evidence and not isolated by it.</li>
+<li><strong>The strongest numbers come from single cases.</strong> A 73% reduction in security defects in a banking-microservices case, and delivery in half the planned time by one engineer with four AI agents at a Brazilian financial institution, both come from unreplicated case studies on preprint servers. The paper states that its argument does not rest on them.</li>
+<li><strong>Narrow settings.</strong> The evidence over-represents controlled tasks with professional developers, security benchmarks and two financial-sector cases.</li>
+<li><strong>Specifications have a cost.</strong> The model moves cost from implementation to specification, and the field has no established way to measure specification effort.</li>
+<li><strong>A fast-moving field.</strong> Several of the sources are preprints, and conclusions may change as replications arrive.</li>
+</ul>
+<h2 id="related-on-this-site">Related on this site</h2>
+<ul>
+<li><a href="../brief-ai-native-software-engineering-review/">AI Makes Code Cheap and Judgment Scarce</a></li>
+<li><a href="../brief-devops-adoption-saudi-software-teams/">What Holds Back DevOps in Saudi Software Teams</a></li>
+<li><a href="../future-of-software-engineering-saudi-arabia/">The Future of Software Engineering in the Age of AI</a></li>
+</ul>
+<h2 id="cite-the-paper">Cite the paper</h2>
+<p>Alenezi, M. (2026). Specification-Driven Development as the Foundation of AI-Native Enterprise Software Engineering. arXiv:2607.16680. https://arxiv.org/abs/2607.16680</p>
+  </div>
+  <footer class="read__foot">
+<section class="aside"><h2>Research behind this</h2><ul class="pub-list"><li><span class="label" dir="auto">Working paper</span><span class="pub-ref" dir="ltr" lang="en">Mamdouh Alenezi. <a href="https://arxiv.org/abs/2607.16680">Specification-Driven Development as the Foundation of AI-Native Enterprise Software Engineering</a>. <i>arXiv preprint arXiv:2607.16680 [cs.SE]</i>, 2026 · <a href="https://arxiv.org/pdf/2607.16680">PDF</a></span></li></ul></section>
+<section class="aside"><h2>Next in this collection</h2><ul class="entries"><li class="entry"><a href="../../ideas/brief-ai-native-software-engineering-review/" lang="en" dir="auto"><b>AI Makes Code Cheap and Judgment Scarce</b></a><p dir="auto" lang="en">What a review of 48 studies says about AI in software engineering, and what leaders of engineering teams and university programs should do about it.</p><p class="label">Research brief · December 23, 2026</p></li></ul><p><a href="../../collections/evidence-and-verification/">Collection: Evidence and Verification in AI-Enabled Software Engineering</a></p></section>
+<p class="notice">This piece is available in English only. <a href="../../ar/collections/evidence-and-verification/">Related reading in Arabic</a></p>
+<p class="cite"><span class="label">Cite this piece</span> <span dir="auto">Mamdouh Alenezi (2026). When AI Writes the Code, Govern the Specification. https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/</span></p>
+  </footer>
+</article>
+</main>
+<footer class="pub-foot">
+  <div class="pub-foot__in">
+    <p class="pub-foot__meta"><a href="../../feed.xml">Feed</a> · <a href="../../contact.html">Contact</a> · &copy; 2026 Mamdouh Alenezi</p>
+  </div>
+</footer>
+<script data-goatcounter="https://malenezi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
