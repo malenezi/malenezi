@@ -2168,6 +2168,28 @@
    "medium_url": null,
    "linkedin_url": null,
    "has_counterpart": false
+  },
+  {
+   "id": "N6",
+   "title": "What Saudi Software Engineering Programs Still Leave Out",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 23, 2026",
+   "slug": "brief-swebok-v4-software-engineering-programs",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/brief-swebok-v4-software-engineering-programs/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/brief-swebok-v4-software-engineering-programs/",
+   "type": "Research brief",
+   "theme": "Institutional & Human Capability",
+   "collection": "institutional-and-national-capabilities",
+   "treatment": "New research brief on doi:10.24138/jcomss-2024-0088",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "has_counterpart": false
   }
  ]
 }
