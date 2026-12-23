@@ -352,14 +352,14 @@ ROLES = [
          org="Prince Sultan University · Riyadh",
          points=[
              "Restructured the Preparatory Year Program into an independent department and tightened governance of placement testing, evaluation and advising.",
-             "Reduced first-year attrition from 42% to 36% through an analytics-led study and targeted interventions in English and mathematics.",
+             "Reduced first-year attrition through an analytics-led study and targeted interventions in English and mathematics.",
          ],
          tags=["Student experience", "Academic services"]),
     dict(date="Jan 2015 — Aug 2019", title="Chief Information &amp; Technology Officer",
          org="Prince Sultan University · Riyadh",
          points=[
              "Authored and executed a three-year digital transformation strategy.",
-             "Delivered an institution-wide ERP for 500 users in four months, re-engineering HR, finance, accounting and procurement processes.",
+             "Delivered an institution-wide ERP, with the initial deployment completed in four months, re-engineering HR, finance, accounting and procurement processes.",
              "Built an automated faculty evaluation system covering research, teaching, community service and professional development.",
              "Established a continuous IT planning process serving faculty, staff and students.",
          ],
@@ -393,7 +393,7 @@ RESULTS = [
      "Secured first-time ABET and HC&Eacute;RES accreditations and renewed AACSB as Dean of Quality Assurance; "
      "chaired the university&rsquo;s fourth strategic plan."),
     ("Enterprise systems delivered", "Prince Sultan University · 2015–2019",
-     "Delivered an institution-wide ERP for 500 users in four months as university CIO, under a three-year "
+     "Delivered an institution-wide ERP as university CIO, with the initial deployment completed in four months, under a three-year "
      "digital transformation strategy."),
     ("A regional AI capability mandate", "Arab Standing Committee on AI · 2026",
      "Chaired the Capacity Building &amp; Partnerships technical team from August to November 2026, leading "
@@ -736,7 +736,7 @@ CASES = [
      "Authored and executed a three-year digital transformation strategy; delivered an institution-wide "
      "ERP, re-engineering HR, finance, accounting and procurement processes; built an automated faculty "
      "evaluation system.",
-     "The ERP went live for 500 users in four months, core administrative functions run on a single "
+     "The initial ERP deployment went live within four months, core administrative functions run on a single "
      "system, and IT planning became a standing process serving faculty, staff and students."),
     ("A college founded from zero", "Prince Sultan University · 2024",
      "As founding dean, establish the College of Space &amp; Aviation Sciences.",
@@ -1243,7 +1243,7 @@ def build_about(pubs):
       <p>Most recently, from March to November 2026, I served as <strong>General Manager of the SDAIA Academy</strong> at the Saudi Data &amp; Artificial Intelligence Authority. In that period the Academy scaled its training delivery for data and AI specialists. In August 2026 I led the integration of the Information Technology Institute into the Academy under one operating model, and rebuilt how the Academy measures itself: a core set of KPIs and an executive scorecard that track skills, employment and professional impact rather than training completion alone.</p>
       <p>The same mandate extended regionally. From August to November 2026 I chaired the <strong>Capacity Building &amp; Partnerships team</strong> of the Arab Standing Committee on Artificial Intelligence and Emerging Technologies, under the Arab Ministerial Council for Communications and Information: work that turns national capability practice into a shared Arab agenda of skills frameworks, capacity mapping and partnerships for 2026&ndash;2029.</p>
       <p>Before that, at the <strong>Saudi Technology and Security Comprehensive Control Company (Tahakom)</strong>, the national smart-mobility and public-safety technology company, I was Director of the AI Academy and Acting Director of Technology Governance, with control of technology procurement, GRC, processes and KPIs for the company&rsquo;s technology portfolio. The enterprise-architecture program I directed improved maturity on a before-and-after external assessment; the CMMI program I initiated took the technology organization through an external appraisal; and the consulting engagement I supervised produced the company&rsquo;s AI strategy and AI governance policy, approved at executive level.</p>
-      <p>Across nearly a decade at <strong>Prince Sultan University</strong> I served as founding dean of the College of Space &amp; Aviation Sciences, Dean of Quality Assurance &amp; Development, Dean of Educational Services, Chief Information &amp; Technology Officer and department chair. The outcomes were institutional: first-time ABET and HC&Eacute;RES accreditations and a renewed AACSB, the university&rsquo;s fourth strategic plan, an ERP delivered for 500 users in four months, and a college, founded in cooperation with the Saudi Space Agency, that has since opened.</p>
+      <p>Across nearly a decade at <strong>Prince Sultan University</strong> I served as founding dean of the College of Space &amp; Aviation Sciences, Dean of Quality Assurance &amp; Development, Dean of Educational Services, Chief Information &amp; Technology Officer and department chair. The outcomes were institutional: first-time ABET and HC&Eacute;RES accreditations and a renewed AACSB, the university&rsquo;s fourth strategic plan, an ERP whose initial deployment took four months, and a college, founded in cooperation with the Saudi Space Agency, that has since opened.</p>
       <p>Research has never been a side activity. Alongside the peer-reviewed record, my current program is a 2026 series of working papers on <strong>AI-native and agentic software engineering</strong> — the architecture, lifecycle, governance and education implications of systems that increasingly write and maintain themselves.</p>
       <p>I hold a Ph.D. in Software Engineering from North Dakota State University, an M.S. from DePaul University, and a B.S. in Computer Science from Prince Sultan University, where I later held the rank of Full Professor of Software Engineering. I am a Prosci&reg; Certified Change Practitioner and completed the strategy specialization at Harvard Business School Online.</p>
       <p>What I care about, in one sentence: <strong>responsible, outcome-driven adoption of technology that leaves an institution more capable than it was.</strong></p>
@@ -1633,9 +1633,9 @@ def build_projects(insights):
         ("Fourth strategic plan", "Prince Sultan University · 2020–2024",
          "Chaired development of the university&rsquo;s fourth strategic plan: 2024&ndash;2030, five strategic themes."),
         ("Preparatory Year Program restructuring", "Prince Sultan University · 2018–2020",
-         "Established the PYP as an independent department; an analytics-led study and targeted interventions in English and mathematics reduced first-year attrition from 42% to 36%."),
+         "Established the PYP as an independent department; an analytics-led study and targeted interventions in English and mathematics reduced first-year attrition."),
         ("Enterprise resource planning", "Prince Sultan University · 2015–2019",
-         "Institution-wide ERP delivered for 500 users in four months, re-engineering HR, finance, accounting and procurement processes under a three-year digital transformation strategy."),
+         "Institution-wide ERP, with the initial deployment completed in four months, re-engineering HR, finance, accounting and procurement processes under a three-year digital transformation strategy."),
         ("Automated faculty evaluation system", "Prince Sultan University · 2015–2019",
          "A system covering research, teaching, community service and professional development."),
     ]
@@ -1755,9 +1755,8 @@ def build_projects(insights):
            posts=shelves(insights, 3))
 
     return shell("projects.html", "Impact & Cases — Prof. Mamdouh Alenezi",
-                 "Six executive cases and their results, plus the institutions, governance systems, "
-                 "programs and funded research built by Prof. Mamdouh Alenezi across SDAIA, Tahakom and "
-                 "Prince Sultan University.", body)
+                 "Executive leadership experience across higher education, enterprise technology governance, "
+                 "digital transformation and national AI capability development.", body)
 
 
 # -------------------------------------------------------------- speaking ---

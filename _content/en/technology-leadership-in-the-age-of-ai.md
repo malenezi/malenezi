@@ -9,7 +9,7 @@ evidence: practitioner-analysis
 first_published: 2026-12-21
 original_venue: 
 original_url: 
-updated: 
+updated: 2026-12-23
 counterpart_slug: technology-leadership-in-the-age-of-ai
 research: []
 merged_from: []
@@ -114,13 +114,13 @@ Governance has a reputation for slowing things down, and it earns that reputatio
 
 Three instruments do most of the work. Risk tiers say which uses of a technology need scrutiny and which do not, so that low-risk work moves without waiting. Decision rights say who decides, once. Maturity models, assessed by someone outside the team, say where the organization actually stands.
 
-I saw this at the Saudi Technology and Security Comprehensive Control Company (Tahakom). The enterprise architecture program I directed there raised the company’s maturity from Level 2 to Level 4 on an external assessment, and the process program I initiated took its AI and advanced technologies sector to CMMI Level 3. The levels mattered less than what produced them: decisions, standards and evidence that had owners, and that teams could rely on without asking again.
+I saw this at the Saudi Technology and Security Comprehensive Control Company (Tahakom). The enterprise architecture program I directed there was assessed by an outside consultancy before and after the work, and the process program I initiated took the technology organization through an external CMMI appraisal. The ratings mattered less than what produced them: decisions, standards and evidence that had owners, and that teams could rely on without asking again.
 
 The same logic now has to reach AI agents. In [“Stop Reviewing Agent Output. Start Governing Agent Actions,”](../governing-agent-actions/) I argued that oversight has to move from checking what an agent wrote to governing what it is allowed to do. That is a governance design question, and it belongs to the technology leader.
 
 ## Talent at institutional and national scale
 
-Training is the most visible thing an institution or a country does about capability, and the easiest to count. During my time at the SDAIA Academy, it trained more than 6,000 data and AI specialists in a single cycle, which took its cumulative total to 18,000 against a 2030 target of 20,000. Those numbers are the work of a large team and many partners.
+Training is the most visible thing an institution or a country does about capability, and the easiest to count. During my time at the SDAIA Academy, it scaled the training of data and AI specialists within a single cycle and moved measurably closer to its national target. That was the work of a large team and many partners, and counts of that kind are real achievements.
 
 They are also outputs. The capability question comes after graduation: can the organizations that receive these people use what they know? A skilled engineer placed in an institution with fragmented data, no owner for the use case and no room to change a process will produce a good demonstration and little else.
 
