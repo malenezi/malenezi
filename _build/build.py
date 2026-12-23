@@ -71,6 +71,7 @@ NAV = [
     ("ideas/", "Ideas"),
     ("research/", "Research"),
     ("ai-strategy/", "AI Strategy"),   # flagship reference page, built by _build/ai_strategy.py
+    ("cases/", "Cases"),               # leadership cases, built by _build/publication.py (English cases exist since 23 Dec 2026)
     ("about.html", "About"),
     ("search/", "Search"),             # search page and index, built by _build/publication.py
 ]

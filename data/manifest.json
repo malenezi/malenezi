@@ -2276,6 +2276,28 @@
    "medium_url": null,
    "linkedin_url": null,
    "has_counterpart": false
+  },
+  {
+   "id": "N9",
+   "title": "Transforming a University Through Enterprise Digital Architecture",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 23, 2026",
+   "slug": "case-university-enterprise-digital-architecture",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/case-university-enterprise-digital-architecture/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/case-university-enterprise-digital-architecture/",
+   "type": "Research brief",
+   "theme": "Technology Leadership & AI-Native Engineering",
+   "collection": "institutional-and-national-capabilities",
+   "treatment": "New leadership case 1 (PSU, CITO 2015-2019)",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "has_counterpart": false
   }
  ]
 }
