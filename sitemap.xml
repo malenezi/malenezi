@@ -180,6 +180,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://malenezi.github.io/malenezi/ideas/can-you-prove-your-agent-works/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -361,7 +367,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/research/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/research/"/>
@@ -1501,7 +1507,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/research/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/research/"/>

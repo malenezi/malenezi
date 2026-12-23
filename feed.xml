@@ -23,6 +23,14 @@
     <summary>Two studies of DevOps adoption in the Kingdom, a 2025 survey of 308 practitioners and a 2022 interview study, and what they mean for leaders of software organizations.</summary>
   </entry>
   <entry>
+    <title>When AI Writes the Code, Govern the Specification</title>
+    <link href="https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/"/>
+    <id>https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Why reviewing AI-generated code after the fact does not scale, and how a specification that governs generation and verification gives enterprise systems the controls they need.</summary>
+  </entry>
+  <entry>
     <title>The Future of Software Engineering in the Age of AI: Rethinking Talent, Engineering and Innovation in Saudi Arabia</title>
     <link href="https://malenezi.github.io/malenezi/ideas/future-of-software-engineering-saudi-arabia/"/>
     <id>https://malenezi.github.io/malenezi/ideas/future-of-software-engineering-saudi-arabia/</id>
