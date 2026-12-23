@@ -246,6 +246,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/technology-leadership-in-the-age-of-ai/"/>
   </url>
   <url>
+    <loc>https://malenezi.github.io/malenezi/ideas/training-economy-to-capability-economy/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/training-economy-to-capability-economy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/training-economy-to-capability-economy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/training-economy-to-capability-economy/"/>
+  </url>
+  <url>
     <loc>https://malenezi.github.io/malenezi/ideas/why-ai-pilots-stall/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -316,6 +325,9 @@
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/training-economy-to-capability-economy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/training-economy-to-capability-economy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/training-economy-to-capability-economy/"/>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/trusting-an-agent-with-authority/</loc>

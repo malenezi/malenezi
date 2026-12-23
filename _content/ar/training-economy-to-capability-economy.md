@@ -10,7 +10,7 @@ first_published: 2026-12-23
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: training-economy-to-capability-economy
 research: []
 merged_from: []
 summary: لا يُقاس الاستثمار في الإنسان بما تلقّاه من تدريب، بل بما أصبح قادرًا على إنجازه؛ وقد جعل الذكاء الاصطناعي الفجوة بين الأمرين أوسع وأقل وضوحًا.
