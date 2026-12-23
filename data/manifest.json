@@ -2364,6 +2364,28 @@
    "medium_url": null,
    "linkedin_url": null,
    "has_counterpart": false
+  },
+  {
+   "id": "N13",
+   "title": "From Technology Ambition to Institutional Capability",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 23, 2026",
+   "slug": "case-leadership-philosophy-institutional-capability",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/case-leadership-philosophy-institutional-capability/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/case-leadership-philosophy-institutional-capability/",
+   "type": "Research brief",
+   "theme": "Institutional & Human Capability",
+   "collection": "institutional-and-national-capabilities",
+   "treatment": "New leadership case 5 (leadership philosophy across Prince Sultan University, a national technology company and SDAIA Academy)",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "has_counterpart": false
   }
  ]
 }
