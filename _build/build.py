@@ -693,32 +693,37 @@ SPEAKING_TOPICS = [
 # Outcome-led cases: (title, organization · period, mandate, what I did, what changed).
 # Every statement and figure traces to the approved resume / master CV (Nov 2026).
 CASES = [
-    ("Scaling a national academy, and proving it", "SDAIA Academy · 2026",
-     "Lead Saudi Arabia&rsquo;s national data and AI capability-development arm, with 70 staff across five "
-     "units, toward a 2030 target of 20,000 trained specialists, and show that delivery meets a "
+    ("Scaling a national academy, and proving it", "National AI capability institution · 2026",
+     "Lead a national data and AI capability-development institution, and show that delivery meets a "
      "consistent, measurable standard.",
-     "Scaled delivery through a four-month cycle that trained 6,000+ specialists; redesigned "
-     "measurement into 12 core KPIs and an eight-measure executive scorecard; built an instructor "
-     "accreditation framework anchored to ISO&nbsp;21001 and an alumni database with a verification policy.",
-     "The 6,000+ trained took the Academy&rsquo;s cumulative total to 18,000, 90% of the 2030 target. The "
-     "portfolio was steered through one scorecard that tracked skills, employment and professional impact, "
-     "backed by 210+ verified graduate outcomes."),
-    ("Two national training bodies, one operating model", "SDAIA Academy · Aug 2026",
-     "Bring the Information Technology Institute and its training programs into the SDAIA Academy.",
-     "Led the integration in August 2026 and owned the transition communication plan, then redesigned "
-     "performance measurement for the reorganized five-unit structure.",
-     "68+ programs, 6,000+ enrolled trainees and about 50 staff came under one operating model."),
-    ("Technology governance with externally assessed results", "Tahakom · 2024&ndash;2026",
-     "As Acting Director of Technology Governance at a national smart-mobility and public-safety "
-     "technology company, govern technology procurement, GRC, processes and KPIs for the company&rsquo;s "
-     "technology asset portfolio, including GPU infrastructure.",
+     "Led the transformation of a national AI capability-development institution, strengthening its "
+     "operating model, performance management, program architecture and delivery capabilities. Redesigned "
+     "how performance is measured, around a core set of indicators and an executive scorecard, and worked "
+     "with the institution&rsquo;s teams on an instructor accreditation framework anchored to ISO&nbsp;21001 "
+     "and an alumni database with a verification policy.",
+     "Delivery scaled within a single training cycle, and the portfolio came to be steered through one "
+     "scorecard that tracks skills, employment and professional impact, supported by verified graduate "
+     "outcomes. The scale-up was delivered by the institution&rsquo;s teams and partners. The figures belong "
+     "to the institution and are not reported here."),
+    ("Two national training bodies, one operating model", "National AI capability institution · 2026",
+     "Bring a second national training body and its programs into the institution.",
+     "Led the integration and owned the transition communication plan, then redesigned performance "
+     "measurement for the reorganized structure.",
+     "The programs, trainees and staff of both bodies came under one operating model. The integration was "
+     "carried out by teams from both organizations."),
+    ("Technology governance with externally assessed results", "National technology company · 2024&ndash;2026",
+     "As Acting Director of Technology Governance at a national technology company, govern technology "
+     "procurement, risk and compliance, processes and performance indicators for the company&rsquo;s "
+     "technology portfolio.",
      "Directed the enterprise-architecture program; initiated and led the CMMI program, overhauling "
      "policies, processes and the delivery lifecycle with CI/CD-enabled DevOps; authored an enterprise PMO "
-     "playbook and led governance audits across three successive cycles; supervised the consulting "
-     "engagement on AI strategy.",
-     "Enterprise-architecture maturity rose from Level&nbsp;2 to Level&nbsp;4 on external assessment, the AI "
-     "and Advanced Technologies sector was certified at CMMI Level&nbsp;3, and the AI strategy, use-case "
-     "portfolio and AI governance policy were approved by the CEO."),
+     "playbook and led governance audits across successive cycles; supervised the consulting engagement "
+     "that developed the enterprise AI strategy, with its strategic priorities, governance foundations and "
+     "a structured portfolio of AI opportunities.",
+     "Enterprise-architecture maturity improved on a before-and-after assessment by an external "
+     "consultancy, the technology organization passed an external CMMI appraisal, and the enterprise AI "
+     "strategy was approved at executive level. The work was delivered by the governance, architecture and "
+     "engineering teams."),
     ("Quality that earned first-time accreditation", "Prince Sultan University · 2020&ndash;2024",
      "As Dean of Quality Assurance &amp; Development, own the institution-wide quality strategy.",
      "Implemented a university-wide quality management system with assessment and evaluation frameworks "
@@ -745,24 +750,23 @@ CASES = [
 # Institutional context, strategic challenge and why it mattered for each case above, in the same order.
 # The contribution and outcome come from CASES; these three fields frame them.
 CASE_EXTRA = [
-    ("The SDAIA Academy is Saudi Arabia&rsquo;s national data and AI capability-development arm, within the "
-     "Saudi Data &amp; Artificial Intelligence Authority: 70 staff across five operating units.",
-     "Move toward a 2030 target of 20,000 trained specialists, and show that delivery meets a consistent, "
+    ("A national institution responsible for developing data and AI capability, within a government "
+     "authority.",
+     "Scale delivery toward a national multi-year target, and show that delivery meets a consistent, "
      "measurable standard.",
-     "A national target is credible only when the count is backed by evidence. The scorecard and the verified "
-     "graduate outcomes let the Academy report skills and employment, not attendance."),
-    ("Two national training bodies ran separately: the SDAIA Academy and the Information Technology "
-     "Institute, each with its own programs, trainees and staff.",
-     "Bring the Information Technology Institute and its training programs into the SDAIA Academy.",
+     "A national target is credible only when the count is backed by evidence. A scorecard and verified "
+     "graduate outcomes let an institution report skills and employment, not attendance."),
+    ("Two national training bodies ran separately, each with its own programs, trainees and staff.",
+     "Bring a second national training body and its programs into the institution.",
      "One operating model gives the combined portfolio one standard of quality and one way of measuring "
      "results."),
-    ("The Saudi Technology and Security Comprehensive Control Company (Tahakom) is a national smart-mobility and public-safety technology company. As Acting Director of "
-     "Technology Governance I held control of technology procurement, GRC, processes and KPIs for its "
-     "technology asset portfolio, including GPU infrastructure.",
+    ("A national technology company. As Acting Director of Technology Governance I held control of "
+     "technology procurement, risk and compliance, processes and performance indicators for its technology "
+     "portfolio.",
      "Govern the company&rsquo;s technology portfolio and bring its architecture, delivery lifecycle and AI "
      "adoption under one set of standards.",
      "Each result was judged outside the team that produced it: a before-and-after maturity assessment by an "
-     "external consultancy against TOGAF and NORA, a CMMI appraisal, and approval by the CEO."),
+     "external consultancy against TOGAF and NORA, a CMMI appraisal, and approval at executive level."),
     ("Prince Sultan University, Riyadh. As Dean of Quality Assurance &amp; Development I owned the "
      "institution-wide quality strategy.",
      "Earn international accreditation across the university&rsquo;s colleges, and keep it.",
