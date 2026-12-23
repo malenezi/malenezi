@@ -38,7 +38,7 @@ In my recent essay, [Software Engineering Was About Coding](../software-engineer
 
 AI is changing this reality. Developers increasingly delegate implementation activities to intelligent tools while retaining responsibility for reviewing, integrating, and validating their outputs.
 
-My review of 48 peer-reviewed studies published between 2016 and 2026 reached a cautious conclusion: evidence concerning AI's impact on software engineering productivity remains contradictory, both in magnitude and direction. Benefits depend heavily on context ([Alenezi, 2026](https://arxiv.org/abs/2606.12986)).
+My review of 48 influential peer-reviewed studies published between 2016 and 2026 reached a cautious conclusion: evidence concerning AI's impact on software engineering productivity remains contradictory, both in magnitude and direction. Benefits depend heavily on the task, developer experience, organizational context, and engineering practices ([Alenezi, 2026](https://arxiv.org/abs/2606.12986)).
 
 Consequently, quoting a single productivity improvement as representative of the entire software engineering profession is misleading.
 
