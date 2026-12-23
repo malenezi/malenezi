@@ -310,11 +310,11 @@ ROLES = [
          org="Saudi Data &amp; Artificial Intelligence Authority (SDAIA) · Riyadh",
          scope="The principal delivery institution of SDAIA&rsquo;s Capacity Building Sector",
          points=[
-             "Scaled national delivery through an intensive training cycle for data and AI specialists, and strengthened the Academy&rsquo;s operating model and delivery capabilities.",
+             "Developed a new Academy strategy and operating model, approved and in operation by November 2026, and scaled the Academy&rsquo;s training delivery for data and AI specialists.",
              "Led the integration of the Information Technology Institute into the Academy under one operating model; owned the transition communication plan.",
-             "Redesigned performance measurement after the reorganization: a core set of KPIs and an executive scorecard that track skills, employment and professional impact, not training completion alone.",
+             "Set a broader direction for performance measurement after the reorganization, and defined indicators that reach beyond training completion to skills, employment and professional impact.",
              "Governed the Academy&rsquo;s portfolio of international technology and university partners, and added strategic partnerships.",
-             "Built the Academy&rsquo;s quality system: an instructor evaluation and accreditation framework anchored to ISO&nbsp;21001 and Kirkpatrick outcome levels; completed the ISO&nbsp;21001:2025 baseline assessment and launched the certification implementation plan.",
+             "Strengthened the Academy&rsquo;s quality mechanisms: trainer assessment and evaluation informed by ISO&nbsp;21001 and Kirkpatrick outcome levels; completed the ISO&nbsp;21001:2025 baseline assessment and launched the certification implementation plan.",
              "Designed a modular, stackable learning-path catalog across Data Scientist and AI Engineer tracks, from workforce AI literacy to expert-level agentic AI systems engineering.",
              "Established the alumni database and success-story verification policy as the evidence base for employment and impact KPIs.",
              "Designed an AI executive program delivered to senior leaders across four ministries.",
@@ -375,9 +375,10 @@ ROLES = [
 # Selected executive results — the seven on the approved resume, plus the regional mandate.
 # (title, short meta, description). Keep the meta short: .rows span does not wrap on desktop.
 RESULTS = [
-    ("National delivery scaled", "SDAIA Academy · 2026",
-     "Scaled national training delivery for data and AI specialists through an intensive cycle, steered by "
-     "one scorecard that tracks skills, employment and professional impact."),
+    ("A national academy transformed", "SDAIA Academy · 2026",
+     "A new Academy strategy and operating model, approved and operating by November 2026, with a learning "
+     "catalog aligned to the sector&rsquo;s AI competency framework and standardized examinations for two "
+     "professional badges."),
     ("A national institute integrated", "SDAIA Academy · Aug 2026",
      "Integrated the Information Technology Institute into the SDAIA Academy under one operating model."),
     ("Technology governance matured", "Tahakom · 2024–2026",
@@ -816,8 +817,8 @@ BIO_LONG = (
     "Prof. Mamdouh Alenezi is an executive who builds and governs national AI and technology capability "
     "institutions, with nearly twelve years of leadership across a national AI authority, a national "
     "technology company and a research university. As General Manager of the SDAIA Academy at the Saudi "
-    "Data &amp; Artificial Intelligence Authority (SDAIA) in 2026 he scaled the Academy&rsquo;s national training delivery, "
-    "rebuilt how it measures performance, and led the integration of the Information Technology Institute into the "
+    "Data &amp; Artificial Intelligence Authority (SDAIA) in 2026 he led the Academy&rsquo;s institutional transformation: a new strategy and operating model, "
+    "a learning catalog built on the sector&rsquo;s AI competency framework, and the integration of the Information Technology Institute into the "
     "Academy. He chaired the Capacity Building &amp; Partnerships team of the Arab Standing Committee on "
     "Artificial Intelligence and Emerging Technologies. At "
     "Tahakom, as Director of the AI Academy and Acting Director of Technology Governance, he directed "
@@ -988,11 +989,11 @@ def build_index(insights, pubs):
 
     dims = [
         ("Executive leadership &amp; institutional transformation",
-         "Nearly twelve years leading a national AI academy, technology governance at a national company, "
+         "Nearly twelve years leading SDAIA Academy, technology governance at a national company, "
          "three deanships and a university CIO office.",
          "leadership.html", "The experience record"),
         ("National AI capability &amp; workforce transformation",
-         "A national academy scaled and reorganized, a national institute integrated, and a regional mandate on "
+         "A national academy transformed, a national institute integrated, and a regional mandate on "
          "capacity building for the Arab Standing Committee on AI.",
          "projects.html#cases", "Six executive cases"),
         ("Enterprise AI strategy &amp; technology governance",
@@ -1062,7 +1063,7 @@ def build_index(insights, pubs):
     <div class="sec-head reveal">
       <span class="eyebrow">What I lead and build</span>
       <h2>One practice, five connected dimensions.</h2>
-      <p>As General Manager of the SDAIA Academy in 2026 I led Saudi Arabia&rsquo;s national data and AI capability development. Behind that sit technology governance at Tahakom, three deanships and the CIO role at Prince Sultan University, a research record, and an open initiative for Saudi founders. National strategy, institutional execution, research and entrepreneurship inform one another.</p>
+      <p>As General Manager of SDAIA Academy in 2026 I led the principal delivery institution of SDAIA&rsquo;s Capacity Building Sector, and through it contributed to the sector&rsquo;s wider work on AI capability development. Behind that sit technology governance at Tahakom, three deanships and the CIO role at Prince Sultan University, a research record, and an open initiative for Saudi founders. National strategy, institutional execution, research and entrepreneurship inform one another.</p>
     </div>
     <div class="dims">{dims}</div>
   </div>
@@ -1206,8 +1207,8 @@ PRINCIPLES = [
      "meant an enterprise-architecture program assessed by an external consultancy, an external CMMI appraisal, "
      "and an AI governance policy approved at executive level."),
     ("Measure outcomes, not activity.",
-     "Training completed is not capability built. The Academy&rsquo;s measurement system tracked skills, employment "
-     "and professional impact through a core set of KPIs and an executive scorecard, backed by a verification policy for "
+     "Training completed is not capability built. At the Academy I set measurement in that direction, defining indicators for skills, "
+     "employment and professional impact alongside completion, backed by a verification policy for "
      "graduate success stories."),
     ("Design the operating model before the program.",
      "Integrating the Information Technology Institute meant one operating model, one communication plan and one "
@@ -1240,7 +1241,7 @@ def build_about(pubs):
   <div class="wrap hero__grid hero__grid--top">
     <div class="reveal">
       <p class="lede">I build and govern national AI and technology capability institutions. Nearly twelve years of executive leadership sit behind that sentence, across a national AI authority, a national technology company and a research university, alongside a research record of {reviewed} peer-reviewed publications.</p>
-      <p>Most recently, from March to November 2026, I served as <strong>General Manager of the SDAIA Academy</strong> at the Saudi Data &amp; Artificial Intelligence Authority. In that period the Academy scaled its training delivery for data and AI specialists. In August 2026 I led the integration of the Information Technology Institute into the Academy under one operating model, and rebuilt how the Academy measures itself: a core set of KPIs and an executive scorecard that track skills, employment and professional impact rather than training completion alone.</p>
+      <p>Most recently, from March to November 2026, I served as <strong>General Manager of the SDAIA Academy</strong> at the Saudi Data &amp; Artificial Intelligence Authority. In that period I developed a new Academy strategy and operating model, approved and in operation by November 2026, and the Academy scaled its training delivery for data and AI specialists. In August 2026 I led the integration of the Information Technology Institute into the Academy. I also set a broader direction for how the Academy measures itself, defining indicators for skills, employment and professional impact alongside training completion.</p>
       <p>The same mandate extended regionally. From August to November 2026 I chaired the <strong>Capacity Building &amp; Partnerships team</strong> of the Arab Standing Committee on Artificial Intelligence and Emerging Technologies, under the Arab Ministerial Council for Communications and Information: work that turns national capability practice into a shared Arab agenda of skills frameworks, capacity mapping and partnerships for 2026&ndash;2029.</p>
       <p>Before that, at the <strong>Saudi Technology and Security Comprehensive Control Company (Tahakom)</strong>, the national smart-mobility and public-safety technology company, I was Director of the AI Academy and Acting Director of Technology Governance, with control of technology procurement, GRC, processes and KPIs for the company&rsquo;s technology portfolio. The enterprise-architecture program I directed improved maturity on a before-and-after external assessment; the CMMI program I initiated took the technology organization through an external appraisal; and the consulting engagement I supervised produced the company&rsquo;s AI strategy and AI governance policy, approved at executive level.</p>
       <p>Across nearly a decade at <strong>Prince Sultan University</strong> I served as founding dean of the College of Space &amp; Aviation Sciences, Dean of Quality Assurance &amp; Development, Dean of Educational Services, Chief Information &amp; Technology Officer and department chair. The outcomes were institutional: first-time ABET and HC&Eacute;RES accreditations and a renewed AACSB, the university&rsquo;s fourth strategic plan, an ERP whose initial deployment took four months, and a college, founded in cooperation with the Saudi Space Agency, that has since opened.</p>
@@ -1616,10 +1617,10 @@ def build_projects(insights):
     systems = [
         ("Integration of the Information Technology Institute", "SDAIA Academy · 2026",
          "Programs, trainees and staff brought under one operating model, with a transition communication plan."),
-        ("Performance measurement framework", "SDAIA Academy · 2026",
-         "A core set of KPIs and an executive scorecard for the reorganized structure, tracking skills, employment and professional impact, not training completion alone."),
-        ("Instructor accreditation framework", "SDAIA Academy · 2026",
-         "Evaluation and accreditation of instructors anchored to ISO&nbsp;21001 and Kirkpatrick outcome levels."),
+        ("Performance measurement", "SDAIA Academy · 2026",
+         "A broader measurement direction for the reorganized structure, with indicators defined for skills, employment and professional impact alongside training completion."),
+        ("Trainer assessment and evaluation", "SDAIA Academy · 2026",
+         "Assessment and evaluation of the trainers who deliver Academy programs, informed by ISO&nbsp;21001 and Kirkpatrick outcome levels."),
         ("ISO&nbsp;21001 educational management system", "SDAIA Academy · 2026",
          "ISO&nbsp;21001:2025 baseline assessment completed and the certification implementation plan launched."),
         ("Alumni database and verified outcomes", "SDAIA Academy · 2026",
