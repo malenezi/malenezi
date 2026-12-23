@@ -102,7 +102,7 @@ Before AI, the clearest test of engineering maturity in a software organization 
 
 In 2022, through a literature review and interviews, I found that the main obstacles were weak support from management and the absence of supporting regulation ([Alenezi, 2022](https://arxiv.org/abs/2204.09638)). In 2025, with two co-authors, I surveyed 308 members of software teams in Saudi Arabia. Most understood the concepts. About half said their organization had adopted the practices, and many did not know whether it had. The barriers they named were gaps in knowledge, reluctance to change, and too little training ([Alfawzan, Alenezi and Akour, 2025](https://doi.org/10.63332/joph.v5i4.1130)).
 
-None of those barriers is technical. The tools were available to everyone. What was missing was leadership attention, shared knowledge of the organization’s own practices, and time to learn.
+Most of those barriers are not technical. The tools were available to everyone. What was missing was leadership attention, shared knowledge of the organization’s own practices, and time to learn.
 
 This matters for what comes next. AI-assisted and agentic development places more weight on exactly the disciplines that DevOps demands: automated testing, traceable changes, clear ownership, and fast feedback. An organization that could not adopt them when humans wrote all the code will not acquire them by buying AI tools. It will produce more code, faster, with the same weak controls. I describe the engineering response, which starts from written specifications instead of prompts, in a separate paper ([Alenezi, 2026](https://arxiv.org/abs/2607.16680)).
 

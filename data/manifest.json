@@ -2124,6 +2124,28 @@
    "counterpart_slug": null,
    "medium_url": null,
    "linkedin_url": null
+  },
+  {
+   "id": "N4",
+   "title": "What Holds Back DevOps in Saudi Software Teams",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 23, 2026",
+   "slug": "brief-devops-adoption-saudi-software-teams",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/brief-devops-adoption-saudi-software-teams/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/brief-devops-adoption-saudi-software-teams/",
+   "type": "Research brief",
+   "theme": "Institutional & Human Capability",
+   "collection": "institutional-and-national-capabilities",
+   "treatment": "New research brief on doi:10.63332/joph.v5i4.1130 and arXiv:2204.09638",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "has_counterpart": false
   }
  ]
 }
