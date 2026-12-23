@@ -2342,6 +2342,28 @@
    "medium_url": null,
    "linkedin_url": null,
    "has_counterpart": false
+  },
+  {
+   "id": "N12",
+   "title": "Transforming a National AI Academy into a Strategic Engine for AI Capability Development",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 23, 2026",
+   "slug": "case-national-ai-academy-capability-development",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/case-national-ai-academy-capability-development/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/case-national-ai-academy-capability-development/",
+   "type": "Research brief",
+   "theme": "Institutional & Human Capability",
+   "collection": "institutional-and-national-capabilities",
+   "treatment": "New leadership case 4 (SDAIA Academy, General Manager, Mar-Nov 2026)",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "has_counterpart": false
   }
  ]
 }
