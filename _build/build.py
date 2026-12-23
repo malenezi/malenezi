@@ -308,7 +308,7 @@ def tags(items):
 ROLES = [
     dict(date="Mar 2026 — Nov 2026", title="General Manager, SDAIA Academy",
          org="Saudi Data &amp; Artificial Intelligence Authority (SDAIA) · Riyadh",
-         scope="Saudi Arabia&rsquo;s national data and AI capability-development arm",
+         scope="The principal delivery institution of SDAIA&rsquo;s Capacity Building Sector",
          points=[
              "Scaled national delivery through an intensive training cycle for data and AI specialists, and strengthened the Academy&rsquo;s operating model and delivery capabilities.",
              "Led the integration of the Information Technology Institute into the Academy under one operating model; owned the transition communication plan.",
@@ -691,24 +691,23 @@ SPEAKING_TOPICS = [
 # Outcome-led cases: (title, organization · period, mandate, what I did, what changed).
 # Every statement and figure traces to the approved resume / master CV (Nov 2026).
 CASES = [
-    ("Scaling a national academy, and proving it", "National AI capability institution · 2026",
-     "Lead a national data and AI capability-development institution, and show that delivery meets a "
-     "consistent, measurable standard.",
-     "Led the transformation of a national AI capability-development institution, strengthening its "
-     "operating model, performance management, program architecture and delivery capabilities. Redesigned "
-     "how performance is measured, around a core set of indicators and an executive scorecard, and worked "
-     "with the institution&rsquo;s teams on an instructor accreditation framework anchored to ISO&nbsp;21001 "
-     "and an alumni database with a verification policy.",
-     "Delivery scaled within a single training cycle, and the portfolio came to be steered through one "
-     "scorecard that tracks skills, employment and professional impact, supported by verified graduate "
-     "outcomes. The scale-up was delivered by the institution&rsquo;s teams and partners. The figures belong "
-     "to the institution and are not reported here."),
-    ("Two national training bodies, one operating model", "National AI capability institution · 2026",
-     "Bring a second national training body and its programs into the institution.",
-     "Led the integration and owned the transition communication plan, then redesigned performance "
-     "measurement for the reorganized structure.",
-     "The programs, trainees and staff of both bodies came under one operating model. The integration was "
-     "carried out by teams from both organizations."),
+    ("Transforming SDAIA Academy into an engine for AI capability", "SDAIA Academy · 2026",
+     "Lead the principal delivery institution of SDAIA&rsquo;s Capacity Building Sector, and organize it "
+     "around a competency framework instead of training activity alone.",
+     "Developed a new Academy strategy and operating model, approved and in operation by November 2026. "
+     "Led the Academy&rsquo;s contribution to the sector&rsquo;s AI competency framework, developed the "
+     "learning catalog with the Academy team, and connected professional badges and standardized "
+     "examinations to the framework.",
+     "An operating catalog of programs, professional pathways and courses across four proficiency levels, "
+     "and registration and standardized examinations for two national professional badges. The work was "
+     "delivered by the Academy&rsquo;s and the sector&rsquo;s teams with external specialists. The figures "
+     "belong to SDAIA and are not reported here."),
+    ("Two training institutions, one organization", "SDAIA Academy · 2026",
+     "Integrate the Information Technology Institute fully into the Academy.",
+     "Led the integration: the new organizational structure, the appointment of department directors, "
+     "departmental KPIs, the placement of employees and the management of change.",
+     "One integrated organization. Employees and managers of both institutions took part in defining "
+     "the new structure and responsibilities."),
     ("Technology governance with externally assessed results", "National technology company · 2024&ndash;2026",
      "As Acting Director of Technology Governance at a national technology company, govern technology "
      "procurement, risk and compliance, processes and performance indicators for the company&rsquo;s "
@@ -748,16 +747,17 @@ CASES = [
 # Institutional context, strategic challenge and why it mattered for each case above, in the same order.
 # The contribution and outcome come from CASES; these three fields frame them.
 CASE_EXTRA = [
-    ("A national institution responsible for developing data and AI capability, within a government "
-     "authority.",
-     "Scale delivery toward a national multi-year target, and show that delivery meets a consistent, "
-     "measurable standard.",
-     "A national target is credible only when the count is backed by evidence. A scorecard and verified "
-     "graduate outcomes let an institution report skills and employment, not attendance."),
-    ("Two national training bodies ran separately, each with its own programs, trainees and staff.",
-     "Bring a second national training body and its programs into the institution.",
-     "One operating model gives the combined portfolio one standard of quality and one way of measuring "
-     "results."),
+    ("SDAIA Academy, the principal delivery institution of the Capacity Building Sector of the Saudi "
+     "Data &amp; Artificial Intelligence Authority.",
+     "Organize the Academy around a competency framework, so that national capability priorities become "
+     "professional pathways, an operating portfolio and assessment, not training activity alone.",
+     "A competency framework matters when it decides something: which course belongs in the catalog, what "
+     "an examination tests, and what a professional badge certifies."),
+    ("The Academy and the Information Technology Institute ran separately, each with its own structure, "
+     "programs and working culture.",
+     "Integrate the Information Technology Institute fully into the Academy.",
+     "One organization gives the combined portfolio one structure, one set of processes and one set of "
+     "performance expectations."),
     ("A national technology company. As Acting Director of Technology Governance I held control of "
      "technology procurement, risk and compliance, processes and performance indicators for its technology "
      "portfolio.",
@@ -1603,28 +1603,28 @@ def build_projects(insights):
          "A new specialization track connecting software engineering education to institutional transformation practice."),
         ("Six new courses", "SE 411 · SE 311 · SE 415 · SE 489 · SE 495 · CYS 402",
          "Software construction, requirements engineering, group dynamics and professional practice, DevOps engineering, software entrepreneurship, and secure software engineering."),
-        ("Stackable learning-path catalog", "National AI capability institution · 2026",
+        ("Stackable learning-path catalog", "SDAIA Academy · 2026",
          "A modular catalog across Data Scientist and AI Engineer tracks, from workforce AI literacy to expert-level agentic AI systems engineering."),
-        ("Building Agentic AI Systems", "National AI capability institution · 2026",
+        ("Building Agentic AI Systems", "SDAIA Academy · 2026",
          "The 105-hour program redesigned to conform with the 13 National Standards for Data &amp; AI Training Programs."),
-        ("AI executive program for ministry leaders", "National AI capability institution · 2026",
+        ("AI executive program for ministry leaders", "SDAIA Academy · 2026",
          "Designed for senior ministry leaders and delivered across four ministries."),
         ("Enterprise AI capability programs", "National technology company · 2024–2026",
          "Employees trained and certified in AI through competency-based programs and recurring AI town halls delivered with academic and industry partners, plus a scholarship sponsoring engineers for master&rsquo;s degrees in AI abroad."),
     ]
 
     systems = [
-        ("Integration of a second national training body", "National AI capability institution · 2026",
+        ("Integration of the Information Technology Institute", "SDAIA Academy · 2026",
          "Programs, trainees and staff brought under one operating model, with a transition communication plan."),
-        ("Performance measurement framework", "National AI capability institution · 2026",
+        ("Performance measurement framework", "SDAIA Academy · 2026",
          "A core set of KPIs and an executive scorecard for the reorganized structure, tracking skills, employment and professional impact, not training completion alone."),
-        ("Instructor accreditation framework", "National AI capability institution · 2026",
+        ("Instructor accreditation framework", "SDAIA Academy · 2026",
          "Evaluation and accreditation of instructors anchored to ISO&nbsp;21001 and Kirkpatrick outcome levels."),
-        ("ISO&nbsp;21001 educational management system", "National AI capability institution · 2026",
+        ("ISO&nbsp;21001 educational management system", "SDAIA Academy · 2026",
          "ISO&nbsp;21001:2025 baseline assessment completed and the certification implementation plan launched."),
-        ("Alumni database and verified outcomes", "National AI capability institution · 2026",
+        ("Alumni database and verified outcomes", "SDAIA Academy · 2026",
          "An alumni database and success-story verification policy, the evidence base for employment and impact KPIs."),
-        ("Partner portfolio", "National AI capability institution · 2026",
+        ("Partner portfolio", "SDAIA Academy · 2026",
          "A governed portfolio of international technology companies, leading universities and Saudi universities."),
         ("College of Space &amp; Aviation Sciences", "Prince Sultan University · 2024",
          "Founded in cooperation with the Saudi Space Agency, with a founding portfolio of four bachelor&rsquo;s and three master&rsquo;s programs; the college has since opened."),
