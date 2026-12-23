@@ -46,6 +46,28 @@
    "linkedin_url": null
   },
   {
+   "id": "N3",
+   "title": "AI Makes Code Cheap and Judgment Scarce",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 23, 2026",
+   "slug": "brief-ai-native-software-engineering-review",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/brief-ai-native-software-engineering-review/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/brief-ai-native-software-engineering-review/",
+   "type": "Research brief",
+   "theme": "Technology Leadership & AI-Native Engineering",
+   "collection": "evidence-and-verification",
+   "treatment": "New research brief on arXiv:2606.12986",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "has_counterpart": false
+  },
+  {
    "id": "0",
    "title": "Agentic swarms don’t replace enterprise architecture. They raise the bar for it.",
    "language": "en",

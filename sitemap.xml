@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://malenezi.github.io/malenezi/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/"/>
@@ -168,8 +168,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://malenezi.github.io/malenezi/ideas/brief-ai-native-software-engineering-review/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://malenezi.github.io/malenezi/ideas/can-you-prove-your-agent-works/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -196,7 +202,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/rebuilding-the-bsse/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -208,7 +214,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/software-engineering-was-about-coding/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -304,7 +310,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/collections/evidence-and-verification/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/evidence-and-verification/"/>
@@ -340,7 +346,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/"/>
@@ -1444,7 +1450,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/collections/evidence-and-verification/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/evidence-and-verification/"/>
