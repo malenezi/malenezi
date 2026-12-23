@@ -308,29 +308,29 @@ def tags(items):
 ROLES = [
     dict(date="Mar 2026 — Nov 2026", title="General Manager, SDAIA Academy",
          org="Saudi Data &amp; Artificial Intelligence Authority (SDAIA) · Riyadh",
-         scope="Saudi Arabia&rsquo;s national data and AI capability-development arm · 70 staff across five operating units",
+         scope="Saudi Arabia&rsquo;s national data and AI capability-development arm",
          points=[
-             "Launched a four-month training cycle that trained 6,000+ data and AI specialists at 92% learner satisfaction, which took the Academy&rsquo;s cumulative total to 18,000 against a 2030 target of 20,000.",
-             "Led the integration of the Information Technology Institute (August 2026), bringing 68+ programs, 6,000+ enrolled trainees and about 50 staff into the Academy under one operating model; owned the transition communication plan.",
-             "Redesigned performance measurement after the reorganization into five units: 12 core KPIs and an eight-measure executive scorecard that track skills, employment and professional impact, not training completion alone.",
-             "Governed a 26-partner portfolio that includes NVIDIA, Microsoft, IBM, Google Cloud, ServiceNow, Stanford, Oxford and 15 Saudi universities; added three strategic partnerships.",
-             "Built the Academy&rsquo;s quality system: an instructor evaluation and accreditation framework anchored to ISO&nbsp;21001 and Kirkpatrick outcome levels, with 39 evaluated trainers; completed the ISO&nbsp;21001:2025 baseline assessment and launched the certification implementation plan.",
+             "Scaled national delivery through an intensive training cycle for data and AI specialists, and strengthened the Academy&rsquo;s operating model and delivery capabilities.",
+             "Led the integration of the Information Technology Institute into the Academy under one operating model; owned the transition communication plan.",
+             "Redesigned performance measurement after the reorganization: a core set of KPIs and an executive scorecard that track skills, employment and professional impact, not training completion alone.",
+             "Governed the Academy&rsquo;s portfolio of international technology and university partners, and added strategic partnerships.",
+             "Built the Academy&rsquo;s quality system: an instructor evaluation and accreditation framework anchored to ISO&nbsp;21001 and Kirkpatrick outcome levels; completed the ISO&nbsp;21001:2025 baseline assessment and launched the certification implementation plan.",
              "Designed a modular, stackable learning-path catalog across Data Scientist and AI Engineer tracks, from workforce AI literacy to expert-level agentic AI systems engineering.",
-             "Established the alumni database and success-story verification policy, documenting 210+ verified graduate outcomes as the evidence base for employment and impact KPIs.",
+             "Established the alumni database and success-story verification policy as the evidence base for employment and impact KPIs.",
              "Designed an AI executive program delivered to senior leaders across four ministries.",
          ],
          tags=["National capability", "Operating model", "Organizational integration", "KPI systems", "ISO 21001", "Partnerships"]),
     dict(date="Aug 2024 — Mar 2026", title="Director, AI Academy &amp; Acting Director, Technology Governance",
          org="Saudi Technology and Security Comprehensive Control Company (Tahakom) · Riyadh",
-         scope="National smart-mobility and public-safety technology company · 60 staff · control of technology procurement, GRC, processes and KPIs for the company&rsquo;s technology asset portfolio, including GPU infrastructure",
+         scope="National smart-mobility and public-safety technology company · control of technology procurement, GRC, processes and KPIs for the company&rsquo;s technology portfolio",
          points=[
-             "Directed the enterprise-architecture program that raised maturity from Level&nbsp;2 to Level&nbsp;4, confirmed by external assessment.",
-             "Initiated and led the CMMI program to Level&nbsp;3 certification for the AI and Advanced Technologies sector, overhauling policies, processes and the software delivery lifecycle with CI/CD-enabled DevOps.",
-             "Supervised the consulting engagement that delivered the company&rsquo;s AI strategy, use-case portfolio and AI governance policy; the strategy was approved by the CEO.",
+             "Directed the enterprise-architecture program, with maturity improved on a before-and-after assessment by an external consultancy.",
+             "Initiated and led the CMMI program through an external appraisal, overhauling policies, processes and the software delivery lifecycle with CI/CD-enabled DevOps.",
+             "Supervised the consulting engagement that delivered the company&rsquo;s AI strategy and AI governance policy; the strategy was approved at executive level.",
              "Authored and institutionalized an enterprise PMO playbook covering the full project lifecycle; led governance audits, maturity assessments and remediation roadmaps across three successive audit cycles.",
-             "Automated model training and inference workflows on the GPU estate, automated the configuration management database and revamped the ServiceNow platform.",
+             "Automated model training and inference workflows, automated the configuration management database and revamped the service-management platform.",
              "Deployed a cross-business-unit process for developing, approving and launching new business opportunities, with defined ownership and decision gates.",
-             "Trained and certified 500+ employees in AI through competency-based programs and recurring AI town halls delivered with KAUST, Google, Qwen, CNTXT and CAMEL-AI; founded a scholarship sponsoring five engineers for master&rsquo;s degrees in AI abroad.",
+             "Built enterprise AI capability through competency-based programs and recurring AI town halls delivered with academic and industry partners; founded a scholarship sponsoring engineers for master&rsquo;s degrees in AI abroad.",
          ],
          tags=["Technology governance", "Enterprise architecture", "CMMI", "PMO", "AI strategy", "GRC"]),
     dict(date="Apr 2024 — Aug 2024", title="Founding Dean, College of Space &amp; Aviation Sciences",
@@ -376,17 +376,16 @@ ROLES = [
 # (title, short meta, description). Keep the meta short: .rows span does not wrap on desktop.
 RESULTS = [
     ("National delivery scaled", "SDAIA Academy · 2026",
-     "Trained 6,000+ data and AI specialists in a four-month cycle, which took the Academy&rsquo;s "
-     "cumulative total to 18,000, 90% of the 2030 target of 20,000."),
+     "Scaled national training delivery for data and AI specialists through an intensive cycle, steered by "
+     "one scorecard that tracks skills, employment and professional impact."),
     ("A national institute integrated", "SDAIA Academy · Aug 2026",
-     "Integrated the Information Technology Institute into the SDAIA Academy, bringing 68+ programs, "
-     "6,000+ enrolled trainees and about 50 staff under one operating model."),
+     "Integrated the Information Technology Institute into the SDAIA Academy under one operating model."),
     ("Technology governance matured", "Tahakom · 2024–2026",
-     "Raised enterprise-architecture maturity from Level&nbsp;2 to Level&nbsp;4 on external assessment and "
-     "led the AI and Advanced Technologies sector to CMMI Level&nbsp;3."),
+     "Improved enterprise-architecture maturity on external assessment and led the technology "
+     "organization through an external CMMI appraisal."),
     ("Enterprise AI strategy approved", "Tahakom · 2024–2026",
-     "Supervised the consulting engagement that produced the company&rsquo;s AI strategy, use-case portfolio "
-     "and AI governance policy, approved by the CEO."),
+     "Supervised the consulting engagement that produced the company&rsquo;s AI strategy and AI governance "
+     "policy, approved at executive level."),
     ("A college founded", "Prince Sultan University · 2024",
      "Founded the College of Space &amp; Aviation Sciences with four bachelor&rsquo;s and three master&rsquo;s "
      "programs, in cooperation with the Saudi Space Agency; the college has since opened."),
@@ -550,9 +549,8 @@ def exec_metrics(pubs):
     """Home-page strip: executive outcomes first, the research record as the last tile."""
     c = peer_reviewed(pubs)
     return [
-        ("6,000+", "Specialists trained", "Took SDAIA Academy&rsquo;s total to 18,000"),
-        ("2 &rarr; 4", "EA maturity level", "Tahakom · external assessment"),
-        ("Level 3", "CMMI certification", "AI &amp; Advanced Technologies sector"),
+        ("11+", "Years of executive leadership", "National authority · national company · university"),
+        ("3", "Deanships", "Prince Sultan University, 2018&ndash;2024"),
         ("3", "Accreditations led", "ABET, HC&Eacute;RES first-time · AACSB renewed"),
         (str(c["reviewed"]), "Peer-reviewed publications", "%s citations · h-index %s" % (CITATIONS, H_INDEX)),
     ]
@@ -818,14 +816,13 @@ BIO_LONG = (
     "Prof. Mamdouh Alenezi is an executive who builds and governs national AI and technology capability "
     "institutions, with nearly twelve years of leadership across a national AI authority, a national "
     "technology company and a research university. As General Manager of the SDAIA Academy at the Saudi "
-    "Data &amp; Artificial Intelligence Authority (SDAIA) in 2026 he led 70 staff across five units; under his "
-    "leadership the Academy trained 6,000+ data and AI specialists, taking its cumulative total to 18,000 "
-    "against a 2030 target of 20,000, and the Information Technology Institute was integrated into the "
+    "Data &amp; Artificial Intelligence Authority (SDAIA) in 2026 he scaled the Academy&rsquo;s national training delivery, "
+    "rebuilt how it measures performance, and led the integration of the Information Technology Institute into the "
     "Academy. He chaired the Capacity Building &amp; Partnerships team of the Arab Standing Committee on "
     "Artificial Intelligence and Emerging Technologies. At "
-    "Tahakom, as Director of the AI Academy and Acting Director of Technology Governance, he raised "
-    "enterprise-architecture maturity from Level&nbsp;2 to Level&nbsp;4 on external assessment, led the AI "
-    "and Advanced Technologies sector to CMMI Level&nbsp;3 and supervised the company&rsquo;s CEO-approved "
+    "Tahakom, as Director of the AI Academy and Acting Director of Technology Governance, he directed "
+    "the enterprise-architecture program through external assessment, led the technology organization through "
+    "an external CMMI appraisal and supervised the company&rsquo;s executive-approved "
     "AI strategy. At Prince Sultan University he was founding dean of the College of Space &amp; Aviation "
     "Sciences, Dean of Quality Assurance &amp; Development, Dean of Educational Services and Chief "
     "Information &amp; Technology Officer, securing first-time ABET and HC&Eacute;RES accreditations and "
@@ -946,14 +943,10 @@ def exec_results(pubs):
     historical results are labeled as such and never merged."""
     c = peer_reviewed(pubs)
     return [
-        ("2026", "6,000+", "Data and AI specialists trained",
-         "One four-month national training cycle at the SDAIA Academy, at 92% learner satisfaction."),
-        ("Cumulative", "18,000", "Specialists trained by the SDAIA Academy since 2021",
-         "The Academy&rsquo;s running total after the 2026 cycle: 90% of its 2030 target of 20,000."),
-        ("2024&ndash;2026", "2 &rarr; 4", "Enterprise architecture maturity",
-         "Tahakom&rsquo;s maturity level, raised two steps and confirmed by external assessment."),
-        ("2024&ndash;2026", "Level 3", "CMMI certification",
-         "Tahakom&rsquo;s AI and Advanced Technologies sector, after an overhaul of policy, process and delivery."),
+        ("2015&ndash;2026", "11+", "Years of executive leadership",
+         "At a national AI authority, a national technology company and a research university."),
+        ("2018&ndash;2024", "3", "Deanships at Prince Sultan University",
+         "Educational Services, Quality Assurance &amp; Development, and the founding deanship of a new college."),
         ("Career", str(c["reviewed"]), "Peer-reviewed publications",
          "Journal articles, conference papers and book chapters. Working papers are counted separately."),
         ("Career", CITATIONS, "Citations",
@@ -999,12 +992,12 @@ def build_index(insights, pubs):
          "three deanships and a university CIO office.",
          "leadership.html", "The experience record"),
         ("National AI capability &amp; workforce transformation",
-         "6,000+ specialists trained in 2026, a national institute integrated, and a regional mandate on "
+         "A national academy scaled and reorganized, a national institute integrated, and a regional mandate on "
          "capacity building for the Arab Standing Committee on AI.",
          "projects.html#cases", "Six executive cases"),
         ("Enterprise AI strategy &amp; technology governance",
-         "A CEO-approved AI strategy and governance policy, enterprise architecture at Level&nbsp;4, CMMI "
-         "Level&nbsp;3, and a public executive reference on AI strategy.",
+         "An executive-approved AI strategy and governance policy, externally assessed enterprise architecture "
+         "and delivery processes, and a public executive reference on AI strategy.",
          "ai-strategy/", "The AI Strategy reference"),
         ("Research &amp; international thought leadership",
          "%d peer-reviewed publications, %s citations, and a 2026 series of %d working papers on AI-native "
@@ -1210,15 +1203,15 @@ def page_head(title, lede, eyebrow, base="", crumb=None, extra=""):
 PRINCIPLES = [
     ("Governance is how ambition becomes accountable.",
      "AI and technology programs fail quietly when nobody owns decisions, standards and evidence. At Tahakom that "
-     "meant enterprise-architecture maturity raised from Level&nbsp;2 to Level&nbsp;4, CMMI Level&nbsp;3 for the AI "
-     "and Advanced Technologies sector, and an AI governance policy approved by the CEO."),
+     "meant an enterprise-architecture program assessed by an external consultancy, an external CMMI appraisal, "
+     "and an AI governance policy approved at executive level."),
     ("Measure outcomes, not activity.",
      "Training completed is not capability built. The Academy&rsquo;s measurement system tracked skills, employment "
-     "and professional impact through 12 core KPIs and an executive scorecard, backed by a verification policy for "
+     "and professional impact through a core set of KPIs and an executive scorecard, backed by a verification policy for "
      "graduate success stories."),
     ("Design the operating model before the program.",
      "Integrating the Information Technology Institute meant one operating model, one communication plan and one "
-     "measurement system for 68+ programs before anything was renamed. At Tahakom, an enterprise PMO playbook did "
+     "measurement system for the combined portfolio before anything was renamed. At Tahakom, an enterprise PMO playbook did "
      "the same for project delivery."),
     ("Leave the institution more capable than you found it.",
      "Accreditation systems, a quality management system, a seven-year strategic plan, a founded college and a "
@@ -1247,9 +1240,9 @@ def build_about(pubs):
   <div class="wrap hero__grid hero__grid--top">
     <div class="reveal">
       <p class="lede">I build and govern national AI and technology capability institutions. Nearly twelve years of executive leadership sit behind that sentence, across a national AI authority, a national technology company and a research university, alongside a research record of {reviewed} peer-reviewed publications.</p>
-      <p>Most recently, from March to November 2026, I served as <strong>General Manager of the SDAIA Academy</strong> at the Saudi Data &amp; Artificial Intelligence Authority, leading 70 staff across five operating units. In that period the Academy trained 6,000+ data and AI specialists, which took its cumulative total to 18,000 against a 2030 target of 20,000. In August 2026 I led the integration of the Information Technology Institute into the Academy — 68+ programs, 6,000+ enrolled trainees and about 50 staff under one operating model — and rebuilt how the Academy measures itself: 12 core KPIs and an executive scorecard that track skills, employment and professional impact rather than training completion alone.</p>
+      <p>Most recently, from March to November 2026, I served as <strong>General Manager of the SDAIA Academy</strong> at the Saudi Data &amp; Artificial Intelligence Authority. In that period the Academy scaled its training delivery for data and AI specialists. In August 2026 I led the integration of the Information Technology Institute into the Academy under one operating model, and rebuilt how the Academy measures itself: a core set of KPIs and an executive scorecard that track skills, employment and professional impact rather than training completion alone.</p>
       <p>The same mandate extended regionally. From August to November 2026 I chaired the <strong>Capacity Building &amp; Partnerships team</strong> of the Arab Standing Committee on Artificial Intelligence and Emerging Technologies, under the Arab Ministerial Council for Communications and Information: work that turns national capability practice into a shared Arab agenda of skills frameworks, capacity mapping and partnerships for 2026&ndash;2029.</p>
-      <p>Before that, at the <strong>Saudi Technology and Security Comprehensive Control Company (Tahakom)</strong>, the national smart-mobility and public-safety technology company, I was Director of the AI Academy and Acting Director of Technology Governance, with control of technology procurement, GRC, processes and KPIs for the company&rsquo;s technology asset portfolio. The enterprise-architecture program I directed raised maturity from Level&nbsp;2 to Level&nbsp;4 on external assessment; the CMMI program I initiated took the AI and Advanced Technologies sector to Level&nbsp;3; and the consulting engagement I supervised produced the company&rsquo;s AI strategy, use-case portfolio and AI governance policy, approved by the CEO.</p>
+      <p>Before that, at the <strong>Saudi Technology and Security Comprehensive Control Company (Tahakom)</strong>, the national smart-mobility and public-safety technology company, I was Director of the AI Academy and Acting Director of Technology Governance, with control of technology procurement, GRC, processes and KPIs for the company&rsquo;s technology portfolio. The enterprise-architecture program I directed improved maturity on a before-and-after external assessment; the CMMI program I initiated took the technology organization through an external appraisal; and the consulting engagement I supervised produced the company&rsquo;s AI strategy and AI governance policy, approved at executive level.</p>
       <p>Across nearly a decade at <strong>Prince Sultan University</strong> I served as founding dean of the College of Space &amp; Aviation Sciences, Dean of Quality Assurance &amp; Development, Dean of Educational Services, Chief Information &amp; Technology Officer and department chair. The outcomes were institutional: first-time ABET and HC&Eacute;RES accreditations and a renewed AACSB, the university&rsquo;s fourth strategic plan, an ERP delivered for 500 users in four months, and a college, founded in cooperation with the Saudi Space Agency, that has since opened.</p>
       <p>Research has never been a side activity. Alongside the peer-reviewed record, my current program is a 2026 series of working papers on <strong>AI-native and agentic software engineering</strong> — the architecture, lifecycle, governance and education implications of systems that increasingly write and maintain themselves.</p>
       <p>I hold a Ph.D. in Software Engineering from North Dakota State University, an M.S. from DePaul University, and a B.S. in Computer Science from Prince Sultan University, where I later held the rank of Full Professor of Software Engineering. I am a Prosci&reg; Certified Change Practitioner and completed the strategy specialization at Harvard Business School Online.</p>
@@ -1610,29 +1603,29 @@ def build_projects(insights):
          "A new specialization track connecting software engineering education to institutional transformation practice."),
         ("Six new courses", "SE 411 · SE 311 · SE 415 · SE 489 · SE 495 · CYS 402",
          "Software construction, requirements engineering, group dynamics and professional practice, DevOps engineering, software entrepreneurship, and secure software engineering."),
-        ("Stackable learning-path catalog", "SDAIA Academy · 2026",
+        ("Stackable learning-path catalog", "National AI capability institution · 2026",
          "A modular catalog across Data Scientist and AI Engineer tracks, from workforce AI literacy to expert-level agentic AI systems engineering."),
-        ("Building Agentic AI Systems", "SDAIA Academy · 2026",
+        ("Building Agentic AI Systems", "National AI capability institution · 2026",
          "The 105-hour program redesigned to conform with the 13 National Standards for Data &amp; AI Training Programs."),
-        ("AI executive program for ministry leaders", "SDAIA Academy · 2026",
+        ("AI executive program for ministry leaders", "National AI capability institution · 2026",
          "Designed for senior ministry leaders and delivered across four ministries."),
-        ("Enterprise AI capability programs", "Tahakom · 2024–2026",
-         "500+ employees trained and certified in AI through competency-based programs and recurring AI town halls delivered with KAUST, Google, Qwen, CNTXT and CAMEL-AI, plus a scholarship sponsoring five engineers for master&rsquo;s degrees in AI abroad."),
+        ("Enterprise AI capability programs", "National technology company · 2024–2026",
+         "Employees trained and certified in AI through competency-based programs and recurring AI town halls delivered with academic and industry partners, plus a scholarship sponsoring engineers for master&rsquo;s degrees in AI abroad."),
     ]
 
     systems = [
-        ("Integration of the Information Technology Institute", "SDAIA Academy · Aug 2026",
-         "68+ programs, 6,000+ enrolled trainees and about 50 staff brought into the Academy under one operating model, with a transition communication plan."),
-        ("Performance measurement framework", "SDAIA Academy · 2026",
-         "12 core KPIs and an eight-measure executive scorecard for the five-unit structure, tracking skills, employment and professional impact, not training completion alone."),
-        ("Instructor accreditation framework", "SDAIA Academy · 2026",
-         "Evaluation and accreditation of instructors anchored to ISO&nbsp;21001 and Kirkpatrick outcome levels, with a network of 39 evaluated trainers."),
-        ("ISO&nbsp;21001 educational management system", "SDAIA Academy · 2026",
+        ("Integration of a second national training body", "National AI capability institution · 2026",
+         "Programs, trainees and staff brought under one operating model, with a transition communication plan."),
+        ("Performance measurement framework", "National AI capability institution · 2026",
+         "A core set of KPIs and an executive scorecard for the reorganized structure, tracking skills, employment and professional impact, not training completion alone."),
+        ("Instructor accreditation framework", "National AI capability institution · 2026",
+         "Evaluation and accreditation of instructors anchored to ISO&nbsp;21001 and Kirkpatrick outcome levels."),
+        ("ISO&nbsp;21001 educational management system", "National AI capability institution · 2026",
          "ISO&nbsp;21001:2025 baseline assessment completed and the certification implementation plan launched."),
-        ("Alumni database and verified outcomes", "SDAIA Academy · 2026",
-         "An alumni database and success-story verification policy documenting 210+ verified graduate outcomes, the evidence base for employment and impact KPIs."),
-        ("Partner portfolio", "SDAIA Academy · 2026",
-         "A governed portfolio of 26 partners, including NVIDIA, Microsoft, IBM, Google Cloud, ServiceNow, Stanford, Oxford and 15 Saudi universities; three strategic partnerships added."),
+        ("Alumni database and verified outcomes", "National AI capability institution · 2026",
+         "An alumni database and success-story verification policy, the evidence base for employment and impact KPIs."),
+        ("Partner portfolio", "National AI capability institution · 2026",
+         "A governed portfolio of international technology companies, leading universities and Saudi universities."),
         ("College of Space &amp; Aviation Sciences", "Prince Sultan University · 2024",
          "Founded in cooperation with the Saudi Space Agency, with a founding portfolio of four bachelor&rsquo;s and three master&rsquo;s programs; the college has since opened."),
         ("Quality management system &amp; accreditation", "Prince Sultan University · 2020–2024",
@@ -1648,17 +1641,17 @@ def build_projects(insights):
     ]
 
     governance = [
-        ("Enterprise-architecture program", "Tahakom · 2024–2026",
-         "Maturity raised from Level&nbsp;2 to Level&nbsp;4, confirmed by external assessment."),
-        ("CMMI Level&nbsp;3 certification", "Tahakom · 2024–2026",
-         "Initiated and led for the AI and Advanced Technologies sector, overhauling policies, processes and the software delivery lifecycle with CI/CD-enabled DevOps."),
-        ("Enterprise AI strategy and governance policy", "Tahakom · 2024–2026",
-         "Supervised the consulting engagement that delivered the AI strategy, use-case portfolio and AI governance policy; the strategy was approved by the CEO."),
-        ("Enterprise PMO playbook", "Tahakom · 2024–2026",
+        ("Enterprise-architecture program", "National technology company · 2024–2026",
+         "Maturity improved on a before-and-after assessment by an external consultancy."),
+        ("CMMI program and external appraisal", "National technology company · 2024–2026",
+         "Initiated and led for the technology organization, overhauling policies, processes and the software delivery lifecycle with CI/CD-enabled DevOps."),
+        ("Enterprise AI strategy and governance policy", "National technology company · 2024–2026",
+         "Supervised the consulting engagement that delivered the AI strategy and AI governance policy; the strategy was approved at executive level."),
+        ("Enterprise PMO playbook", "National technology company · 2024–2026",
          "A playbook covering the full project lifecycle, with governance audits, maturity assessments and remediation roadmaps across three successive audit cycles."),
-        ("Platform and infrastructure automation", "Tahakom · 2024–2026",
-         "Automated model training and inference workflows on the GPU estate, automated the configuration management database and revamped the ServiceNow platform."),
-        ("New-business opportunity process", "Tahakom · 2024–2026",
+        ("Platform and infrastructure automation", "National technology company · 2024–2026",
+         "Automated model training and inference workflows, automated the configuration management database and revamped the service-management platform."),
+        ("New-business opportunity process", "National technology company · 2024–2026",
          "A cross-business-unit process for developing, approving and launching new business opportunities, with defined ownership and decision gates."),
     ]
 
