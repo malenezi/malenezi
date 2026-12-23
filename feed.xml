@@ -4,8 +4,16 @@
   <link href="https://malenezi.github.io/malenezi/"/>
   <link rel="self" href="https://malenezi.github.io/malenezi/feed.xml"/>
   <id>https://malenezi.github.io/malenezi/</id>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>Mamdouh Alenezi</name></author>
+  <entry>
+    <title>AI Makes Code Cheap and Judgment Scarce</title>
+    <link href="https://malenezi.github.io/malenezi/ideas/brief-ai-native-software-engineering-review/"/>
+    <id>https://malenezi.github.io/malenezi/ideas/brief-ai-native-software-engineering-review/</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>What a review of 48 studies says about AI in software engineering, and what leaders of engineering teams and university programs should do about it.</summary>
+  </entry>
   <entry>
     <title>The Future of Software Engineering in the Age of AI: Rethinking Talent, Engineering and Innovation in Saudi Arabia</title>
     <link href="https://malenezi.github.io/malenezi/ideas/future-of-software-engineering-saudi-arabia/"/>
