@@ -22,6 +22,7 @@ AUTHOR = {"en": "Mamdouh Alenezi", "ar": "ممدوح العنزي"}
 CONTENT = os.path.join(ROOT, "_content")
 # Sections that exist in code but are not public yet. Set in data/site.json under "live".
 LIVE = {"cases": False, "subscribe": False}
+CASES = {}   # language -> published case pieces; the Cases page and its navigation entry exist only where there are cases
 
 L = {
     "en": dict(
@@ -240,7 +241,7 @@ def shell(site, lang, page, title, description, body, register="read", alternate
     canonical = SITE + (page[:-len("index.html")] if page.endswith("index.html") else page)
     alt = "".join('\n<link rel="alternate" hreflang="%s" href="%s">' % (k, SITE + v) for k, v in (alternates or []))
     nav = "".join('<li><a href="%s%s"%s>%s</a></li>' % (
-        pub, h, ' aria-current="page"' if page.startswith(h) and h not in ("", "ar/") else "", esc(label)) for h, label in (t["nav"][:-1] + ([t["nav_cases"]] if LIVE["cases"] else []) + t["nav"][-1:] + [t["nav_search"]]))
+        pub, h, ' aria-current="page"' if page.startswith(h) and h not in ("", "ar/") else "", esc(label)) for h, label in (t["nav"][:-1] + ([t["nav_cases"]] if CASES.get(lang) else []) + t["nav"][-1:] + [t["nav_search"]]))
     other = L[t["switch_lang"]]
     switch_href = pub + dict(alternates or []).get(t["switch_lang"], other["home"])
     ld_tags = "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False)
@@ -919,11 +920,16 @@ def cases(site, lang):
     t = L[lang]
     page = t["home"] + "cases/index.html"
     other = L[t["switch_lang"]]
+    pub = site.rel(page, site.out)
+    rows = "".join('<li class="entry"><a href="%s%sideas/%s/"><b>%s</b></a><p>%s</p></li>' % (
+        pub, t["home"], p["slug"], esc(p["title"]), esc(p.get("summary") or "")) for p in CASES[lang])
     body = """<div class="coll">
   <header class="coll__head"><h1>{title}</h1><p class="standfirst">{lede}</p></header>
-  <p class="notice">{soon}</p>
-</div>""".format(title=t["c_title"], lede=t["c_lede"], soon=t["c_soon"])
-    alternates = [(lang, t["home"] + "cases/"), (t["switch_lang"], other["home"] + "cases/"), ("x-default", "cases/")]
+  <section><ul class="entries">{rows}</ul></section>
+</div>""".format(title=t["c_title"], lede=t["c_lede"], rows=rows)
+    alternates = [(lang, t["home"] + "cases/")] + ([(t["switch_lang"], other["home"] + "cases/")] if CASES.get(t["switch_lang"]) else [])
+    if CASES.get("en"):
+        alternates.append(("x-default", "cases/"))
     site.write(page, shell(site, lang, page, "%s — %s" % (t["c_title"], AUTHOR[lang]), t["c_lede"], body, "read", alternates))
 
 
@@ -1131,6 +1137,9 @@ def build(out="_preview", samples=False, person_ld=None):
     themes = load_json("research-themes.json")
     check(pieces, colls)
     for lang in ("en", "ar"):
+        CASES[lang] = sorted((p for p in pieces.values() if p["type"] == "case" and p["language"] == lang),
+                             key=lambda p: str(p["first_published"]), reverse=True)
+    for lang in ("en", "ar"):
         if cfg[lang]["featured_collection"] not in colls:
             raise ValueError("site.json: unknown featured collection for %s" % lang)
     for c in colls.values():
@@ -1147,7 +1156,7 @@ def build(out="_preview", samples=False, person_ld=None):
         research(site, lang, pubs, colls, themes, pieces)
         if lang == "ar":
             about_ar(site, pubs, cfg)
-        if LIVE["cases"]:
+        if CASES.get(lang):
             cases(site, lang)
         if LIVE["subscribe"]:
             subscribe(site, lang)
