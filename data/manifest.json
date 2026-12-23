@@ -2320,6 +2320,28 @@
    "medium_url": null,
    "linkedin_url": null,
    "has_counterpart": false
+  },
+  {
+   "id": "N11",
+   "title": "Establishing Enterprise Technology Governance and Preparing for Responsible AI Adoption",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 23, 2026",
+   "slug": "case-enterprise-technology-governance-ai-readiness",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/case-enterprise-technology-governance-ai-readiness/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/case-enterprise-technology-governance-ai-readiness/",
+   "type": "Research brief",
+   "theme": "Technology Leadership & AI-Native Engineering",
+   "collection": "institutional-and-national-capabilities",
+   "treatment": "New leadership case 3 (national technology company, 2024-2026; employer unnamed)",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "has_counterpart": false
   }
  ]
 }
