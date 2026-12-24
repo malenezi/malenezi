@@ -2584,6 +2584,27 @@
    "medium_url": null,
    "linkedin_url": null,
    "has_counterpart": false
+  },
+  {
+   "id": "N23",
+   "title": "Who Decides, on What Evidence, and for How Long",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 24, 2026",
+   "slug": "who-decides-on-what-evidence-and-for-how-long",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/who-decides-on-what-evidence-and-for-how-long/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/who-decides-on-what-evidence-and-for-how-long/",
+   "type": "Cornerstone",
+   "theme": "AI Strategy & Transformation",
+   "collection": "ai-adoption-to-institutional-value",
+   "treatment": "New original article",
+   "migration_status": "Prepared in the development copy; not published",
+   "distribution_action": "Publish on the site first; import to Medium after indexing; adapted post on LinkedIn.",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null
   }
  ]
 }

@@ -4,8 +4,16 @@
   <link href="https://malenezi.github.io/malenezi/"/>
   <link rel="self" href="https://malenezi.github.io/malenezi/feed.xml"/>
   <id>https://malenezi.github.io/malenezi/</id>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <author><name>Mamdouh Alenezi</name></author>
+  <entry>
+    <title>Who Decides, on What Evidence, and for How Long</title>
+    <link href="https://malenezi.github.io/malenezi/ideas/who-decides-on-what-evidence-and-for-how-long/"/>
+    <id>https://malenezi.github.io/malenezi/ideas/who-decides-on-what-evidence-and-for-how-long/</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>An AI policy records what an institution intends. Governing AI means being able to say who holds each decision about a system, what they rely on, and whether the permission they gave still stands.</summary>
+  </entry>
   <entry>
     <title>AI Makes Code Cheap and Judgment Scarce</title>
     <link href="https://malenezi.github.io/malenezi/ideas/brief-ai-native-software-engineering-review/"/>
