@@ -10,7 +10,7 @@ first_published: 2026-12-23
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: case-leadership-philosophy-institutional-capability
 research: []
 merged_from: []
 summary: The leadership philosophy behind four cases. An institution has capability when it owns what it has adopted and can keep delivering after the people who started the work have left.
