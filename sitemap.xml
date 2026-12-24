@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://malenezi.github.io/malenezi/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/"/>
@@ -157,7 +157,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/absorption-problem/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -310,6 +310,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/training-economy-to-capability-economy/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/training-economy-to-capability-economy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/training-economy-to-capability-economy/"/>
+  </url>
+  <url>
+    <loc>https://malenezi.github.io/malenezi/ideas/who-decides-on-what-evidence-and-for-how-long/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/why-ai-pilots-stall/</loc>
@@ -493,7 +499,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/collections/ai-adoption-to-institutional-value/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/ai-adoption-to-institutional-value/"/>
@@ -520,7 +526,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/"/>
