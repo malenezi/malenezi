@@ -1317,8 +1317,8 @@ def build_about(pubs):
 """.format(comps=comps, edu=edu, principles=principles, reviewed=c["reviewed"])
 
     return shell("about.html", "About — Prof. Mamdouh Alenezi",
-                 "Prof. Mamdouh Alenezi: technology executive and professor of software engineering, former "
-                 "General Manager of the SDAIA Academy. Career, expertise and education.", body)
+                 "Prof. Mamdouh Alenezi is a technology executive and Professor of Software Engineering, formerly "
+                 "General Manager of SDAIA Academy. Career, expertise and education.", body)
 
 
 # ------------------------------------------------------------ leadership ---
@@ -1432,7 +1432,7 @@ def build_leadership():
 """.format(tl=tl, cons=cons, courses=courses, sup=sup, comm=comm, regional=regional)
 
     return shell("leadership.html", "Leadership & Experience — Prof. Mamdouh Alenezi",
-                 "Executive and academic roles of Prof. Mamdouh Alenezi at SDAIA Academy, the Arab Standing "
+                 "Executive and academic leadership roles of Prof. Mamdouh Alenezi at SDAIA Academy, the Arab Standing "
                  "Committee on AI, Tahakom and Prince Sultan University.", body)
 
 
@@ -1582,8 +1582,8 @@ def build_publications(pubs, insights=None):
                    "publisher": {"@type": "Organization", "name": "arXiv"}}}
                for n, (t, i, _) in enumerate(RESEARCH_PROGRAMME, 1)]}]
     return shell("publications.html", "Research & Publications — Prof. Mamdouh Alenezi",
-                 "A searchable list of %d peer-reviewed publications and %d working papers by Prof. Mamdouh "
-                 "Alenezi, with his research program on AI-native software engineering."
+                 "Explore %d peer-reviewed publications and %d working papers by Prof. Mamdouh Alenezi, "
+                 "including his research program on AI-native software engineering."
                  % (counts["reviewed"], pre), body, extra_ld=ld)
 
 
@@ -2026,8 +2026,8 @@ def build_contact():
     ld = [{"@context": "https://schema.org", "@type": "ContactPage", "url": SITE + "contact.html",
            "name": "Contact Prof. Mamdouh Alenezi", "mainEntity": {"@id": SITE + "#person"}}]
     return shell("contact.html", "Contact — Prof. Mamdouh Alenezi",
-                 "Contact Prof. Mamdouh Alenezi in Riyadh: executive and institutional advisory, AI strategy and "
-                 "governance, board roles, speaking and research collaboration.", body, extra_ld=ld)
+                 "Contact Prof. Mamdouh Alenezi in Riyadh for executive advisory, AI strategy and governance, "
+                 "board appointments, speaking engagements and research collaboration.", body, extra_ld=ld)
 
 
 # -------------------------------------------------------------- insights ---
