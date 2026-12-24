@@ -629,7 +629,7 @@ RL = {
         wp_link="All working papers", kinds={"journal": "Journal article", "conference": "Conference paper", "chapter": "Book chapter", "preprint": "Working paper"},
         peer_note="Peer-reviewed", wp_note="Working paper. Not peer-reviewed.", authors="Authors", venue="Published in", theme="Theme", also="Also relevant to",
         contribution="Research contribution", method="Method", abstract="Abstract",
-        abs_lic={"arxiv": "Author's abstract, from the arXiv record.", "cc": "Abstract reproduced under the article's Creative Commons license (%s)."},
+        abs_lic={"arxiv": "Author's abstract, from the arXiv record.", "cc": "Abstract reproduced under the article's Creative Commons license (%s).", "open-access": "Author's abstract. The article is open access at the publisher."},
         abs_none="The abstract is available with the publisher's record.", links="Links", doi="DOI", arxiv="arXiv record", pdf="Open-access PDF", publisher="Publisher's record",
         related="Related records", same="The same work, also published as", rel="Shares substantial content with", cite="Cite", also_as="Also published as",
         by_type="By type", recent="Recent peer-reviewed publications", all_in_theme="All records in this theme are in the inventory.", record_lang=""),
@@ -831,7 +831,7 @@ def research(site, lang, pubs, colls, cfg_themes, pieces=None):
             links.append('<a href="%s">%s</a>' % (esc(p["pdf"] if p["pdf"].startswith("http") else root + p["pdf"]), r["pdf"]))
         a = abstracts.get(i)
         if a:
-            lic = r["abs_lic"]["arxiv"] if a["license"] == "arxiv" else r["abs_lic"]["cc"] % a["license"].upper().replace("CC-", "CC ")
+            lic = r["abs_lic"][a["license"]] if a["license"] in ("arxiv", "open-access") else r["abs_lic"]["cc"] % a["license"].upper().replace("CC-", "CC ")
             abstract = '<section><h2 class="label">%s</h2><p class="rec-abstract">%s</p><p class="notice">%s</p></section>' % (
                 r["abstract"], esc(a["text"]), lic)
         else:
