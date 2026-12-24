@@ -19,6 +19,61 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://malenezi.github.io/malenezi/"   # the GitHub Pages address stays (owner, 21 Dec 2026); keep in step with build.py
 GOATCOUNTER = "malenezi"                        # same counter as build.py; empty string turns analytics off
 AUTHOR = {"en": "Mamdouh Alenezi", "ar": "ممدوح العنزي"}
+PERSON = {}                                      # the Person record from build.py, filled in build()
+PERSON_ID = SITE + "#person"                     # one identity for the author on every page
+WEBSITE_ID = SITE + "#website"
+CARD = SITE + "images/social-card.png"
+TITLE_MAX, DESC_MAX = 65, 160                    # what search results show before cutting
+
+
+def person_node():
+    """The author, the same on every page, so that search and answer engines read one person."""
+    n = {"@type": "Person", "@id": PERSON_ID, "name": AUTHOR["en"], "alternateName": AUTHOR["ar"], "url": SITE}
+    for k in ("honorificPrefix", "jobTitle", "image", "sameAs"):
+        if PERSON.get(k):
+            n[k] = PERSON[k]
+    n.setdefault("sameAs", ["https://orcid.org/0000-0001-6852-1206"])
+    return n
+
+
+def website_node(lang):
+    return {"@type": "WebSite", "@id": WEBSITE_ID, "name": AUTHOR["en"], "alternateName": AUTHOR["ar"], "url": SITE}
+
+
+def enrich(ld, lang, canonical, title, description):
+    """Complete each page's structured data: one author identity, publisher, image, page and site."""
+    out = []
+    for x in (ld or []):
+        x = dict(x)
+        kind = x.get("@type")
+        if kind in ("Article", "ScholarlyArticle", "Chapter"):
+            x.setdefault("mainEntityOfPage", canonical)
+            if description:
+                x.setdefault("description", description)
+            x.setdefault("dateModified", x.get("datePublished"))
+            x.setdefault("image", CARD)
+            if kind == "Article":
+                x["author"] = person_node()
+                x["publisher"] = {"@id": PERSON_ID}
+                x["isPartOf"] = {"@id": WEBSITE_ID}
+            elif isinstance(x.get("author"), list):
+                x["author"] = [person_node() if a.get("name", "").replace("-", " ").lower() in ("mamdouh alenezi", "m. alenezi")
+                               else a for a in x["author"]]
+        out.append(x)
+    if not out:
+        out = [{"@context": "https://schema.org", "@type": "CollectionPage" if canonical.endswith("/") else "WebPage",
+                "name": title, "description": description or "", "url": canonical, "inLanguage": lang,
+                "isPartOf": website_node(lang), "author": person_node()}]
+    return out
+
+
+def clip(text, limit):
+    """Cut at a word so that a search result does not end mid-word."""
+    text = (text or "").strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:،؛.-—")
+    return cut + "…"
 CONTENT = os.path.join(ROOT, "_content")
 # Sections that exist in code but are not public yet. Set in data/site.json under "live".
 LIVE = {"cases": False, "subscribe": False}
@@ -248,15 +303,19 @@ def shell(site, lang, page, title, description, body, register="read", alternate
         pub, h, ' aria-current="page"' if page.startswith(h) and h not in ("", "ar/") else "", esc(label)) for h, label in (t["nav"][:-1] + ([t["nav_cases"]] if CASES.get(lang) else []) + t["nav"][-1:] + [t["nav_search"]]))
     other = L[t["switch_lang"]]
     switch_href = pub + dict(alternates or []).get(t["switch_lang"], other["home"])
+    head_title = title
+    for name in AUTHOR.values():                  # a long title drops the author's name, which the page still carries
+        if len(head_title) > TITLE_MAX and head_title.endswith(" — " + name):
+            head_title = head_title[:-len(" — " + name)]
     ld_tags = "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False)
-                        for x in (ld or []))
+                        for x in enrich(ld, lang, canonical, title, description))
     return """<!DOCTYPE html>
 <html lang="{lang}" dir="{dir}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
-<meta name="description" content="{desc}">
+<title>{head_title}</title>
+<meta name="description" content="{meta_desc}">
 <meta name="author" content="Mamdouh Alenezi">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#101820">
@@ -303,7 +362,7 @@ def shell(site, lang, page, title, description, body, register="read", alternate
 {analytics}<script src="{root}assets/site.js" defer></script>
 </body>
 </html>
-""".format(lang=lang, dir=t["dir"], title=esc(title), desc=esc(description or ""), canonical=canonical, alt=alt,
+""".format(lang=lang, dir=t["dir"], title=esc(title), head_title=esc(head_title), meta_desc=esc(clip(description, DESC_MAX)), desc=esc(description or ""), canonical=canonical, alt=alt,
            analytics=('<script data-goatcounter="https://%s.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n' % GOATCOUNTER) if GOATCOUNTER else "",
            site=SITE, home=t["home"], brand=esc(t["brand"]), root=root, pub=pub, og_type=og_type,
            locale=t["locale"], ld=ld_tags, register=register, skip=t["skip"], menu=t["menu"],
@@ -418,6 +477,10 @@ def article(site, piece, pieces, colls, pubs):
            "dateModified": str(piece.get("updated") or piece["first_published"]),
            "author": {"@type": "Person", "name": "Mamdouh Alenezi", "url": SITE},
            "mainEntityOfPage": SITE + piece["path"], "description": piece.get("summary") or ""}]
+    if piece.get("theme"):
+        ld[0]["keywords"] = piece["theme"]
+    if coll:
+        ld[0]["articleSection"] = coll[lang]["name"]
     site.write(page, shell(site, lang, page, "%s — %s" % (piece["title"], AUTHOR[lang]), piece.get("summary"),
                            body, "read", alternates, ld, "article"))
 
@@ -1131,12 +1194,40 @@ def check(pieces, colls):
                 raise ValueError("%s/%s: counterpart %r does not point back" % (lang, slug, cs))
 
 
+def llms(site, pieces, colls):
+    """llms.txt: a plain index of the site for answer engines. Whether any engine reads it is unproven."""
+    def line(p):
+        return "- [%s](%s%s)%s" % (p["title"], SITE, p["path"], ": " + p["summary"] if p.get("summary") else "")
+    def group(lang, kinds):
+        return sorted((p for p in pieces.values() if p["language"] == lang and p["type"] in kinds),
+                      key=lambda p: str(p["first_published"]), reverse=True)
+    out = ["# %s (%s)" % (AUTHOR["en"], AUTHOR["ar"]), "",
+           "> Personal site of Prof. Mamdouh Alenezi. Essays, leadership cases and research on AI governance, "
+           "technology leadership and institutional capability, in English and Arabic.", "",
+           "Author identifier: https://orcid.org/0000-0001-6852-1206", "",
+           "## Main pages",
+           "- [Home](%s)" % SITE, "- [About](%sabout.html)" % SITE, "- [Leadership](%sleadership.html)" % SITE,
+           "- [Ideas: all essays](%sideas/)" % SITE, "- [Cases](%scases/)" % SITE,
+           "- [Research: publications and briefs](%sresearch/)" % SITE, "- [AI Strategy](%sai-strategy/)" % SITE,
+           "- [Arabic edition](%sar/)" % SITE, "", "## Collections"]
+    for c in colls.values():
+        out.append("- [%s](%scollections/%s/): %s" % (c["en"]["name"], SITE, c["slug"], c["en"].get("thesis") or ""))
+    for head, lang, kinds in (("Cornerstone essays", "en", ("cornerstone",)), ("Leadership cases", "en", ("case",)),
+                              ("Essays", "en", ("essay",)), ("Research briefs", "en", ("brief",)),
+                              ("Arabic essays, cases and briefs", "ar", ("cornerstone", "essay", "case", "brief"))):
+        rows = group(lang, kinds)
+        if rows:
+            out += ["", "## " + head] + [line(p) for p in rows]
+    site.write("llms.txt", "\n".join(out) + "\n")
+
+
 def build(out="_preview", samples=False, person_ld=None):
     site = Site(out)
     pieces = load_pieces(samples)
     colls = {c["slug"]: c for c in load_json("collections.json")["collections"]}
     pubs = load_json("publications.json")
     cfg = load_json("site.json")
+    PERSON.update(person_ld or {})
     LIVE.update(cfg.get("live") or {})
     themes = load_json("research-themes.json")
     check(pieces, colls)
@@ -1167,6 +1258,7 @@ def build(out="_preview", samples=False, person_ld=None):
         home(site, lang, catalog, colls, pubs, cfg, person_ld)
         feed(site, lang, pieces)
         search(site, lang, catalog, colls, pubs)
+    llms(site, pieces, colls)
     return site.written
 
 
