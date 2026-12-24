@@ -10,7 +10,7 @@ first_published: 2026-12-23
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: brief-swebok-v4-software-engineering-programs
 research: ["10.24138/jcomss-2024-0088"]
 merged_from: []
 summary: A review of nine Saudi software engineering programs against SWEBOK Version 4 finds strong foundations and thin coverage of operations, configuration management and software economics.

@@ -10,7 +10,7 @@ first_published: 2026-12-23
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: brief-devops-adoption-saudi-software-teams
 research: ["10.63332/joph.v5i4.1130", "P-15"]
 merged_from: []
 summary: Two studies of DevOps adoption in the Kingdom, a 2025 survey of 308 practitioners and a 2022 interview study, and what they mean for leaders of software organizations.

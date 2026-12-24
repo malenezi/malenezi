@@ -4,8 +4,40 @@
   <link href="https://malenezi.github.io/malenezi/ar/"/>
   <link rel="self" href="https://malenezi.github.io/malenezi/ar/feed.xml"/>
   <id>https://malenezi.github.io/malenezi/ar/</id>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <author><name>Mamdouh Alenezi</name></author>
+  <entry>
+    <title>الشيفرة تَرخُص والحُكم الهندسي يَعِزّ</title>
+    <link href="https://malenezi.github.io/malenezi/ar/ideas/brief-ai-native-software-engineering-review/"/>
+    <id>https://malenezi.github.io/malenezi/ar/ideas/brief-ai-native-software-engineering-review/</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>ماذا تكشف مراجعة منهجية لـ48 دراسة عن أثر الذكاء الاصطناعي في هندسة البرمجيات؟ وما الذي تفرضه نتائجها على قادة الفرق الهندسية والبرامج الأكاديمية لإعداد مهندسي المستقبل؟</summary>
+  </entry>
+  <entry>
+    <title>ما الذي يعيق DevOps في الفرق البرمجية السعودية؟</title>
+    <link href="https://malenezi.github.io/malenezi/ar/ideas/brief-devops-adoption-saudi-software-teams/"/>
+    <id>https://malenezi.github.io/malenezi/ar/ideas/brief-devops-adoption-saudi-software-teams/</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>ماذا تكشف دراستان عن واقع تبنّي ممارسات DevOps في المملكة العربية السعودية؟ الأولى استبانة أُجريت عام 2025 وشملت 308 ممارسين، والثانية دراسة نوعية اعتمدت على المقابلات عام 2022. وما الدروس التي تقدمها نتائجهما لقادة المؤسسات والفرق البرمجية لتجاوز معوقات التبنّي وتحقيق تحول أكثر فاعلية؟</summary>
+  </entry>
+  <entry>
+    <title>حين يكتب الذكاء الاصطناعي الشيفرة، تبدأ الحوكمة من المواصفات</title>
+    <link href="https://malenezi.github.io/malenezi/ar/ideas/brief-specification-governance-ai-native-engineering/"/>
+    <id>https://malenezi.github.io/malenezi/ar/ideas/brief-specification-governance-ai-native-engineering/</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>لماذا لم تعد مراجعة الشيفرة المولّدة بعد كتابتها كافية لمواكبة حجمها المتزايد؟ وكيف تتيح المواصفات التي تضبط عمليتي التوليد والتحقق بناء ضوابط حوكمة أكثر فاعلية، بما يضمن موثوقية أنظمة المؤسسات وانضباطها؟</summary>
+  </entry>
+  <entry>
+    <title>ما الذي لا تزال برامج هندسة البرمجيات في الجامعات السعودية تُغفله؟</title>
+    <link href="https://malenezi.github.io/malenezi/ar/ideas/brief-swebok-v4-software-engineering-programs/"/>
+    <id>https://malenezi.github.io/malenezi/ar/ideas/brief-swebok-v4-software-engineering-programs/</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>ماذا تكشف مراجعة تسعة برامج جامعية سعودية لهندسة البرمجيات في ضوء الإصدار الرابع من مرجع SWEBOK؟ تشير النتائج إلى رسوخ الأسس التعليمية، مقابل ضعف التغطية في مجالات التشغيل وإدارة التهيئة واقتصاديات البرمجيات. فما الذي تعنيه هذه الفجوات لمستقبل إعداد مهندسي البرمجيات في المملكة؟</summary>
+  </entry>
   <entry>
     <title>القيادة التقنية في عصر الذكاء الاصطناعي: من إدارة التقنية إلى بناء القدرة المؤسسية</title>
     <link href="https://malenezi.github.io/malenezi/ar/ideas/technology-leadership-in-the-age-of-ai/"/>
