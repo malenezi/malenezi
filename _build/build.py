@@ -809,7 +809,7 @@ BIO_SHORT = (
     "Prof. Mamdouh Alenezi is an executive who builds and governs national AI and technology capability "
     "institutions. He served as General Manager of the SDAIA Academy at the Saudi Data &amp; Artificial "
     "Intelligence Authority in 2026, and was previously Director of the AI Academy and Acting Director of "
-    "Technology Governance at Tahakom, and three times a dean and Chief Information &amp; Technology "
+    "Technology Governance at the Saudi Technology and Security Comprehensive Control Company (Tahakom), and three times a dean and Chief Information &amp; Technology "
     "Officer at Prince Sultan University. A Full Professor of Software Engineering with {reviewed} "
     "peer-reviewed publications, he chaired the Capacity Building &amp; Partnerships team of the Arab "
     "Standing Committee on AI.")
@@ -820,8 +820,8 @@ BIO_LONG = (
     "Data &amp; Artificial Intelligence Authority (SDAIA) in 2026 he led the Academy&rsquo;s institutional transformation: a new strategy and operating model, "
     "a learning catalog built on the sector&rsquo;s AI competency framework, and the integration of the Information Technology Institute into the "
     "Academy. He chaired the Capacity Building &amp; Partnerships team of the Arab Standing Committee on "
-    "Artificial Intelligence and Emerging Technologies. At "
-    "Tahakom, as Director of the AI Academy and Acting Director of Technology Governance, he directed "
+    "Artificial Intelligence and Emerging Technologies. At the Saudi Technology and Security "
+    "Comprehensive Control Company (Tahakom), as Director of the AI Academy and Acting Director of Technology Governance, he directed "
     "the enterprise-architecture program through external assessment, led the technology organization through "
     "an external CMMI appraisal and supervised the company&rsquo;s executive-approved "
     "AI strategy. At Prince Sultan University he was founding dean of the College of Space &amp; Aviation "
@@ -833,7 +833,7 @@ BIO_LONG = (
 BIO_SHORT_AR = (
     "الأستاذ الدكتور ممدوح العنزي قيادي تنفيذي يبني ويحوكم المؤسسات الوطنية لقدرات الذكاء الاصطناعي "
     "والتقنية. شغل منصب المدير العام لأكاديمية سدايا في الهيئة السعودية للبيانات والذكاء الاصطناعي عام 2026، "
-    "وعمل قبل ذلك مديراً لأكاديمية الذكاء الاصطناعي ومديراً مكلّفاً لحوكمة التقنية في شركة تحكم، وعميداً "
+    "وعمل قبل ذلك مديراً لأكاديمية الذكاء الاصطناعي ومديراً مكلّفاً لحوكمة التقنية في الشركة السعودية للتحكم التقني والأمني الشامل (تحكم)، وعميداً "
     "ثلاث مرات ورئيساً تنفيذياً لتقنية المعلومات في جامعة الأمير سلطان. وهو أستاذ هندسة البرمجيات وله "
     "{reviewed} منشوراً علمياً محكّماً، ورأس فريق بناء القدرات والشراكات في اللجنة العربية الدائمة "
     "للذكاء الاصطناعي والتقنيات الناشئة.")
