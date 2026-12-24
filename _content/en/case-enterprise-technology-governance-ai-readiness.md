@@ -10,7 +10,7 @@ first_published: 2026-12-23
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: case-enterprise-technology-governance-ai-readiness
 research: []
 merged_from: []
 summary: How a national technology company's governance, architecture, process and AI direction were brought under one roadmap, and where that work stopped.

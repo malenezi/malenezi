@@ -10,7 +10,7 @@ first_published: 2026-12-23
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: case-national-ai-academy-capability-development
 research: []
 merged_from: []
 summary: How SDAIA Academy was organized around a competency framework, a new strategy and operating model, an operating catalog and one integrated institution, in nine months.

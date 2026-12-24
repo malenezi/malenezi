@@ -10,7 +10,7 @@ first_published: 2026-12-23
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: case-university-enterprise-digital-architecture
 research: ["10.3390/su15108204", "10.3390/su15108136"]
 merged_from: []
 summary: How a university moved from separate systems to a connected digital ecosystem by treating integration, not individual applications, as the architecture.

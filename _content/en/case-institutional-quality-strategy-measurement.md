@@ -10,7 +10,7 @@ first_published: 2026-12-23
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: case-institutional-quality-strategy-measurement
 research: ["10.3390/su15108136"]
 merged_from: []
 summary: How quality assurance at a university moved from a compliance exercise to part of how the institution plans, measures its performance and improves academic delivery.
