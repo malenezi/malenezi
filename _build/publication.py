@@ -22,6 +22,10 @@ AUTHOR = {"en": "Mamdouh Alenezi", "ar": "ممدوح العنزي"}
 CONTENT = os.path.join(ROOT, "_content")
 # Sections that exist in code but are not public yet. Set in data/site.json under "live".
 LIVE = {"cases": False, "subscribe": False}
+# The Cases pages list the cases in this order (Case 1 to Case 5); a case not named here follows them.
+CASE_ORDER = ["case-university-enterprise-digital-architecture", "case-institutional-quality-strategy-measurement",
+              "case-enterprise-technology-governance-ai-readiness", "case-national-ai-academy-capability-development",
+              "case-leadership-philosophy-institutional-capability"]
 CASES = {}   # language -> published case pieces; the Cases page and its navigation entry exist only where there are cases
 
 L = {
@@ -1138,7 +1142,7 @@ def build(out="_preview", samples=False, person_ld=None):
     check(pieces, colls)
     for lang in ("en", "ar"):
         CASES[lang] = sorted((p for p in pieces.values() if p["type"] == "case" and p["language"] == lang),
-                             key=lambda p: str(p["first_published"]), reverse=True)
+                             key=lambda p: (CASE_ORDER.index(p["slug"]) if p["slug"] in CASE_ORDER else len(CASE_ORDER), p["slug"]))
     for lang in ("en", "ar"):
         if cfg[lang]["featured_collection"] not in colls:
             raise ValueError("site.json: unknown featured collection for %s" % lang)
