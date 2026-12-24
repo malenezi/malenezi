@@ -10,7 +10,7 @@ first_published: 2026-12-23
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: brief-specification-governance-ai-native-engineering
 research: ["P-05"]
 merged_from: []
 summary: Why reviewing AI-generated code after the fact does not scale, and how a specification that governs generation and verification gives enterprise systems the controls they need.

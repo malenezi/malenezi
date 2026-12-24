@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/"/>
@@ -169,27 +169,39 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/brief-ai-native-software-engineering-review/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/brief-ai-native-software-engineering-review/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/brief-ai-native-software-engineering-review/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/brief-ai-native-software-engineering-review/"/>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/brief-devops-adoption-saudi-software-teams/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/brief-devops-adoption-saudi-software-teams/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/brief-devops-adoption-saudi-software-teams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/brief-devops-adoption-saudi-software-teams/"/>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/brief-specification-governance-ai-native-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/"/>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/brief-swebok-v4-software-engineering-programs/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/brief-swebok-v4-software-engineering-programs/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/brief-swebok-v4-software-engineering-programs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/brief-swebok-v4-software-engineering-programs/"/>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/can-you-prove-your-agent-works/</loc>
@@ -298,31 +310,67 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/ai-and-how-we-think/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/ai-as-sole-teacher/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/ai-is-not-an-advantage/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/borrowed-capability/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://malenezi.github.io/malenezi/ar/ideas/brief-ai-native-software-engineering-review/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/brief-ai-native-software-engineering-review/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/brief-ai-native-software-engineering-review/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/brief-ai-native-software-engineering-review/"/>
+  </url>
+  <url>
+    <loc>https://malenezi.github.io/malenezi/ar/ideas/brief-devops-adoption-saudi-software-teams/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/brief-devops-adoption-saudi-software-teams/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/brief-devops-adoption-saudi-software-teams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/brief-devops-adoption-saudi-software-teams/"/>
+  </url>
+  <url>
+    <loc>https://malenezi.github.io/malenezi/ar/ideas/brief-specification-governance-ai-native-engineering/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/brief-specification-governance-ai-native-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/brief-specification-governance-ai-native-engineering/"/>
+  </url>
+  <url>
+    <loc>https://malenezi.github.io/malenezi/ar/ideas/brief-swebok-v4-software-engineering-programs/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/brief-swebok-v4-software-engineering-programs/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/brief-swebok-v4-software-engineering-programs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/brief-swebok-v4-software-engineering-programs/"/>
+  </url>
+  <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/future-of-software-engineering-saudi-arabia/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/future-of-software-engineering-saudi-arabia/"/>
@@ -331,19 +379,19 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/rethinking-university-assessment/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/saudi-university-2035/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/technology-leadership-in-the-age-of-ai/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/technology-leadership-in-the-age-of-ai/"/>
@@ -352,7 +400,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/training-economy-to-capability-economy/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/training-economy-to-capability-economy/"/>
@@ -376,7 +424,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/collections/evidence-and-verification/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/evidence-and-verification/"/>
@@ -403,7 +451,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/collections/institutional-and-national-capabilities/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/institutional-and-national-capabilities/"/>
@@ -1522,7 +1570,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/collections/evidence-and-verification/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/evidence-and-verification/"/>
@@ -1549,7 +1597,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/collections/institutional-and-national-capabilities/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/institutional-and-national-capabilities/"/>
@@ -1558,7 +1606,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/"/>
@@ -1567,7 +1615,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/research/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/research/"/>

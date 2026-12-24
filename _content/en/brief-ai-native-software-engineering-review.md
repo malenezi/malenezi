@@ -10,7 +10,7 @@ first_published: 2026-12-23
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: brief-ai-native-software-engineering-review
 research: ["P-07"]
 merged_from: []
 summary: What a review of 48 studies says about AI in software engineering, and what leaders of engineering teams and university programs should do about it.
