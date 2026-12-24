@@ -97,6 +97,7 @@ PERSON_LD = {
     "@type": "Person",
     "@id": SITE + "#person",
     "name": "Mamdouh Alenezi",
+    "alternateName": "ممدوح العنزي",
     "honorificPrefix": "Prof.",
     "honorificSuffix": "Ph.D.",
     "jobTitle": "Technology Executive & Professor of Software Engineering",
@@ -188,12 +189,14 @@ def shell(slug, title, description, body, base="", extra_head="", extra_ld=None,
                        for h, t in [("index.html", "Home")] + NAV + [(h, t) for h, t, _ in NAV_MORE])
     foot_nav += '<li><a href="{b}{h}" hreflang="ar" lang="ar">العربية</a></li>'.format(b=base, h=ar_page)
     og_type = "profile" if slug in ("index.html", "about.html", "bio.html") else "website"
+    brand = " — Prof. Mamdouh Alenezi"   # dropped from a long <title> only; the social title keeps it
+    head_title = title[:-len(brand)] if len(title) > 65 and title.endswith(brand) else title
     return """<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
+<title>{head_title}</title>
 <meta name="description" content="{desc}">
 <meta name="author" content="Mamdouh Alenezi">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -272,7 +275,7 @@ def shell(slug, title, description, body, base="", extra_head="", extra_ld=None,
 <script src="{base}assets/site.js" defer></script>
 {analytics}</body>
 </html>
-""".format(title=html.escape(title), desc=html.escape(description), canonical=canonical,
+""".format(title=html.escape(title), head_title=html.escape(head_title), desc=html.escape(description), canonical=canonical,
            site=SITE, ogimg=og_image, base=base, ld=ld_tags, extra_head=extra_head, body=alternate(body),
            analytics=analytics_tag(), og_type=og_type, tagline=TAGLINE, chevron=CHEVRON, globe=GLOBE,
            nav=nav, more=more, more_cur=more_cur, to_top=TO_TOP.format(label="Back to top"),
@@ -1314,9 +1317,8 @@ def build_about(pubs):
 """.format(comps=comps, edu=edu, principles=principles, reviewed=c["reviewed"])
 
     return shell("about.html", "About — Prof. Mamdouh Alenezi",
-                 "The career, executive expertise and academic foundations of Prof. Mamdouh Alenezi: "
-                 "technology executive and professor of software engineering, "
-                 "former General Manager of the SDAIA Academy and Full Professor of Software Engineering.", body)
+                 "Prof. Mamdouh Alenezi: technology executive and professor of software engineering, former "
+                 "General Manager of the SDAIA Academy. Career, expertise and education.", body)
 
 
 # ------------------------------------------------------------ leadership ---
@@ -1430,9 +1432,8 @@ def build_leadership():
 """.format(tl=tl, cons=cons, courses=courses, sup=sup, comm=comm, regional=regional)
 
     return shell("leadership.html", "Leadership & Experience — Prof. Mamdouh Alenezi",
-                 "Executive and academic roles of Prof. Mamdouh Alenezi: SDAIA Academy, the Arab Standing "
-                 "Committee on AI, Tahakom and Prince Sultan University — plus consulting, funded research, "
-                 "teaching and graduate supervision.", body)
+                 "Executive and academic roles of Prof. Mamdouh Alenezi at SDAIA Academy, the Arab Standing "
+                 "Committee on AI, Tahakom and Prince Sultan University.", body)
 
 
 # ---------------------------------------------------------- publications ---
@@ -1581,8 +1582,8 @@ def build_publications(pubs, insights=None):
                    "publisher": {"@type": "Organization", "name": "arXiv"}}}
                for n, (t, i, _) in enumerate(RESEARCH_PROGRAMME, 1)]}]
     return shell("publications.html", "Research & Publications — Prof. Mamdouh Alenezi",
-                 "The 2026 research program on AI-native and agentic software engineering, and a searchable "
-                 "list of %d peer-reviewed publications and %d working papers by Prof. Mamdouh Alenezi."
+                 "A searchable list of %d peer-reviewed publications and %d working papers by Prof. Mamdouh "
+                 "Alenezi, with his research program on AI-native software engineering."
                  % (counts["reviewed"], pre), body, extra_ld=ld)
 
 
@@ -1932,9 +1933,8 @@ def build_speaking(insights, pubs):
            regional=regional, panels=panels, count=len(insights), arrow=ICONS["arrow"])
 
     return shell("speaking.html", "Speaking & Media — Prof. Mamdouh Alenezi",
-                 "UNESCO GFEAI 2026 plenary panel, regional AI committee leadership, conference chairing, program committees, journal peer "
-                 "review, workshops and public writing by Prof. Mamdouh Alenezi on AI capability, governance "
-                 "and software engineering.",
+                 "UNESCO GFEAI 2026 panel, conference chairing, peer review and public writing by Prof. Mamdouh "
+                 "Alenezi on AI capability, governance and software engineering.",
                  body)
 
 
@@ -2026,9 +2026,8 @@ def build_contact():
     ld = [{"@context": "https://schema.org", "@type": "ContactPage", "url": SITE + "contact.html",
            "name": "Contact Prof. Mamdouh Alenezi", "mainEntity": {"@id": SITE + "#person"}}]
     return shell("contact.html", "Contact — Prof. Mamdouh Alenezi",
-                 "Contact Prof. Mamdouh Alenezi in Riyadh, Saudi Arabia: executive and institutional advisory, "
-                 "national AI capability, AI strategy and governance, board roles, speaking, research "
-                 "collaboration and strategic partnerships.", body, extra_ld=ld)
+                 "Contact Prof. Mamdouh Alenezi in Riyadh: executive and institutional advisory, AI strategy and "
+                 "governance, board roles, speaking and research collaboration.", body, extra_ld=ld)
 
 
 # -------------------------------------------------------------- insights ---

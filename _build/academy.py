@@ -320,8 +320,7 @@ def build(B):
           "about": ["Agentic AI", "Entrepreneurship", "Saudi Arabia"]}
     return B.shell(SLUG, "Saudi Agentic AI Entrepreneurship Academy — Prof. Mamdouh Alenezi",
                    "The Saudi Agentic AI Entrepreneurship Academy (SAAEA): an open, Arabic-first platform of "
-                   "courses, labs, tools and Saudi market knowledge for founders building agentic AI ventures. "
-                   "An independent initiative founded by Prof. Mamdouh Alenezi.",
+                   "courses, labs and tools for founders building agentic AI ventures.",
                    body, extra_ld=[ld], crumb="Saudi Agentic AI Entrepreneurship Academy")
 
 
@@ -468,8 +467,8 @@ def build_ar(B, A):
                             ("status", "الحالة الراهنة")], label="في هذه الصفحة"),
            live=_ext(LIVE, "استكشف الأكاديمية"),
            repo=_ext(REPO, "استكشف المشروع المفتوح المصدر", "btn btn--ghost"))
-    return A.shell(B, SLUG_AR, SLUG, NAME_AR + " — أ.د. ممدوح العنزي",
-                   "الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي: منصة مفتوحة، بالعربية أولاً، "
+    return A.shell(B, SLUG_AR, SLUG, NAME_AR,
+                   "منصة مفتوحة، بالعربية أولاً، "
                    "تضم مقررات ومختبرات وأدوات ومعرفة بالسوق السعودي لمؤسسي المشاريع القائمة على الوكلاء "
                    "الأذكياء. مبادرة مستقلة أسّسها أ.د. ممدوح العنزي.",
                    NAME_AR, body)
