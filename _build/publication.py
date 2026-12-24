@@ -657,11 +657,14 @@ def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
                  l_res_lede=t["h_research_lede"], l_themes=t["h_themes"], themes=themes, l_impact=t["h_impact"],
                  about=about, l_about=t["h_about"], impact=impact, l_ref=t["h_reference"], l_refname=t["h_reference_name"],
                  ai=esc(c["ai_strategy"]), ref_path=t["home"] + "ai-strategy/", l_open=t["h_open"], l_engage=t["h_engage"], routes=routes)
-    ld = [{"@context": "https://schema.org", "@type": "WebSite", "url": SITE + t["home"], "name": t["brand"], "inLanguage": lang}]
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "url": SITE + t["home"], "name": t["brand"],
+           "alternateName": AUTHOR["ar" if lang == "en" else "en"], "inLanguage": lang}]
+    if lang == "en":
+        ld[0]["@id"] = WEBSITE_ID
     if person_ld:
         ld = [person_ld, {"@context": "https://schema.org", "@type": "ProfilePage", "url": SITE + t["home"],
                           "inLanguage": lang, "mainEntity": {"@id": person_ld.get("@id")}}] + ld
-    site.write(page, shell(site, lang, page, "%s — %s" % (AUTHOR[lang], c["descriptor"]), c["statement"], body,
+    site.write(page, shell(site, lang, page, "%s — %s" % (AUTHOR[lang], c["descriptor"]), c.get("meta_description") or c["statement"], body,
                            "home", alternates, ld, "profile"))
 
 
