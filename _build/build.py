@@ -2148,23 +2148,106 @@ def build_insights(insights):
 
 # -------------------------------------------------------------------- bio ---
 
+# One-page executive bio (owner's text, 26 Dec 2026). {reviewed} is the derived peer-reviewed count.
+BIO_PAGE_ROLE = "AI, Technology &amp; Institutional Transformation Executive"
+BIO_PAGE_RANK = "Full Professor of Software Engineering"
+BIO_PAGE_PARAS = [
+    "Prof. Mamdouh Alenezi is an executive leader specializing in AI strategy, technology governance, and "
+    "institutional transformation, with nearly twelve years of leadership experience across a national AI "
+    "authority, a national technology company, and a research university. His work focuses on translating "
+    "strategic ambition into institutional capability through organizational transformation, operating-model "
+    "design, technology governance, and the development of national AI and digital capabilities.",
+    "In 2026, as General Manager of the SDAIA Academy at the Saudi Data &amp; Artificial Intelligence "
+    "Authority (SDAIA), he led the Academy&rsquo;s institutional transformation, establishing a new strategy "
+    "and operating model, aligning its learning catalog with the sector&rsquo;s AI competency framework, and "
+    "integrating the Information Technology Institute into the Academy. He also chaired the Capacity Building "
+    "&amp; Partnerships technical team of the Arab Standing Committee on Artificial Intelligence and Emerging "
+    "Technologies, leading its 2026–2029 regional workplan.",
+    "Previously, at the Saudi Technology and Security Comprehensive Control Company (Tahakom), he served as "
+    "Director of the AI Academy and Acting Director of Technology Governance. He led the enterprise "
+    "architecture program through external assessment, led the technology organization through an external "
+    "CMMI appraisal, and supervised the development of the company&rsquo;s executive-approved AI strategy and "
+    "AI governance policy.",
+    "At Prince Sultan University, he held several senior leadership positions, including founding Dean of the "
+    "College of Space &amp; Aviation Sciences, Dean of Quality Assurance &amp; Development, Dean of "
+    "Educational Services, and Chief Information &amp; Technology Officer. His contributions included "
+    "founding a new academic college with seven degree programs in cooperation with the Saudi Space Agency, "
+    "leading university-wide quality and accreditation initiatives that achieved first-time ABET and "
+    "HC&Eacute;RES accreditations, chairing the university&rsquo;s fourth strategic plan, and delivering the "
+    "initial deployment of an institution-wide ERP within four months.",
+    "A Full Professor of Software Engineering, he holds a Ph.D. from North Dakota State University and has "
+    "published {reviewed} peer-reviewed research works. He is a Prosci&reg; Certified Change Practitioner and "
+    "holds a specialization in Strategy from Harvard Business School Online.",
+]
+BIO_PAGE_RESULTS = [
+    ("National AI capability institution",
+     "Transformed SDAIA Academy through a new institutional strategy and operating model, an AI "
+     "competency-aligned learning catalog, and standardized examinations for two professional badges."),
+    ("Institutional integration",
+     "Integrated the Information Technology Institute into SDAIA Academy under a unified operating model."),
+    ("National and regional AI leadership",
+     "Chaired the Arab Standing Committee&rsquo;s Capacity Building &amp; Partnerships technical team and led "
+     "its regional AI capacity-building workplan."),
+    ("Technology governance",
+     "Led enterprise architecture development through external assessment and the technology organization "
+     "through an external CMMI appraisal at Tahakom."),
+    ("Enterprise AI strategy",
+     "Supervised the development of Tahakom&rsquo;s executive-approved AI strategy and AI governance policy."),
+    ("Academic institution building",
+     "Founded the College of Space &amp; Aviation Sciences, comprising four bachelor&rsquo;s and three "
+     "master&rsquo;s programs, in cooperation with the Saudi Space Agency."),
+    ("International quality and accreditation",
+     "Led university quality initiatives resulting in first-time ABET and HC&Eacute;RES accreditations and "
+     "AACSB renewal."),
+    ("Enterprise digital transformation",
+     "Led the delivery of the university&rsquo;s institution-wide ERP, completing its initial deployment "
+     "within four months."),
+]
+BIO_PAGE_EXPERTISE = [
+    ("AI &amp; Technology Strategy",
+     "Enterprise AI strategy, AI governance, digital transformation, technology strategy, enterprise "
+     "architecture, and technology operating models."),
+    ("Institutional Transformation &amp; Leadership",
+     "Institution building, organizational design, operating-model transformation, strategic planning, "
+     "performance management, portfolio governance, and change management."),
+    ("National AI &amp; Human Capability Development",
+     "National AI capability development, workforce transformation, competency frameworks, professional "
+     "certification, institutional partnerships, and strategic alignment with Vision&nbsp;2030 and the Human "
+     "Capability Development Program."),
+    ("Technology Governance &amp; Assurance",
+     "Technology governance, GRC, PMO, CMMI, ISO management systems, enterprise architecture governance, and "
+     "software quality."),
+]
+BIO_PAGE_CREDENTIALS = [
+    "Ph.D. in Software Engineering, North Dakota State University.",
+    "M.S. in Software Engineering, DePaul University.",
+    "B.S. in Computer Science, Prince Sultan University.",
+    "Prosci&reg; Certified Change Practitioner.",
+    "Specialization in Strategy, Harvard Business School Online.",
+]
+
+
 def build_bio(pubs):
     reviewed = peer_reviewed(pubs)["reviewed"]
-    outcomes = "".join("<li><strong>%s</strong> — %s</li>" % (t, d) for t, _, d in RESULTS)
-    expertise = "".join("<li><strong>%s:</strong> %s</li>" % (t, d) for t, d in COMPETENCIES)
+    paras = [t.format(reviewed=reviewed) for t in BIO_PAGE_PARAS]
+    long = '<p class="lede">%s</p>' % paras[0] + "".join(
+        '<p style="margin-top:1rem">%s</p>' % t for t in paras[1:])
+    outcomes = "".join("<li><strong>%s:</strong> %s</li>" % (t, d) for t, d in BIO_PAGE_RESULTS)
+    expertise = "".join("<li><strong>%s:</strong> %s</li>" % (t, d) for t, d in BIO_PAGE_EXPERTISE)
+    credentials = "".join("<li>%s</li>" % c for c in BIO_PAGE_CREDENTIALS)
     body = """
 <section class="sec bio">
   <div class="wrap" style="max-width:52rem">
     <span class="eyebrow">Executive bio</span>
     <h1>Prof. Mamdouh Alenezi, Ph.D.</h1>
-    <p class="hero__role" style="margin-top:.8rem">{positioning} <span>Former General Manager, SDAIA Academy&nbsp;· Riyadh, Saudi Arabia</span></p>
-    <p class="lede">{long}</p>
+    <p class="hero__role" style="margin-top:.8rem">{role} <span>{rank}</span></p>
+    {long}
     <h2 style="font-size:1.35rem;margin-top:2rem">Selected executive results</h2>
     <ul class="bullets" style="margin-top:.9rem">{outcomes}</ul>
     <h2 style="font-size:1.35rem;margin-top:2rem">Executive expertise</h2>
     <ul class="bullets" style="margin-top:.9rem">{expertise}</ul>
-    <h2 style="font-size:1.35rem;margin-top:2rem">Education &amp; credentials</h2>
-    <p style="margin-top:.7rem">Ph.D. in Software Engineering, North Dakota State University · M.S. in Software Engineering, DePaul University · B.S. in Computer Science, Prince Sultan University · Prosci&reg; Certified Change Practitioner · Specialization in Strategy, Harvard Business School Online.</p>
+    <h2 style="font-size:1.35rem;margin-top:2rem">Education &amp; professional credentials</h2>
+    <ul class="bullets" style="margin-top:.9rem">{credentials}</ul>
     <p style="margin-top:1.6rem"><a href="mailto:{email}">{email}</a> · <a href="{site}">malenezi.github.io/malenezi</a> · <a href="https://sa.linkedin.com/in/mamdouhalenezi">linkedin.com/in/mamdouhalenezi</a></p>
     <div class="btn-row" style="margin-top:1.6rem">
       <button class="btn btn--solid" type="button" data-print>Print or save as PDF</button>
@@ -2174,11 +2257,12 @@ def build_bio(pubs):
     </div>
   </div>
 </section>
-""".format(long=BIO_LONG.format(reviewed=reviewed), outcomes=outcomes, expertise=expertise,
-           positioning=POSITIONING, email=EMAIL, site=SITE)
+""".format(long=long, outcomes=outcomes, expertise=expertise, credentials=credentials,
+           role=BIO_PAGE_ROLE, rank=BIO_PAGE_RANK, email=EMAIL, site=SITE)
     return shell("bio.html", "Executive Bio — Prof. Mamdouh Alenezi",
-                 "One-page executive bio of Prof. Mamdouh Alenezi, technology executive and "
-                 "professor of software engineering: selected results, expertise and credentials.", body)
+                 "One-page executive bio of Prof. Mamdouh Alenezi, AI, technology and institutional "
+                 "transformation executive and full professor of software engineering: results, expertise "
+                 "and credentials.", body)
 
 
 # --------------------------------------------------------------- redirect ---
