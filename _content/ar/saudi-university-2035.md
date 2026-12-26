@@ -4,7 +4,7 @@ slug: saudi-university-2035
 language: ar
 type: essay
 theme: Institutional & Human Capability
-collection: institutional-and-national-capabilities
+collection: higher-education-and-the-future-of-work
 evidence: practitioner-analysis
 first_published: 2026-11-23
 original_venue: LinkedIn
