@@ -92,11 +92,11 @@
    "slug": "institutional-and-national-capabilities",
    "en": {
     "name": "Institutional and National Capabilities",
-    "thesis": "AI lets people and institutions produce more than they are able to do. Lasting capability has to be formed, tested and kept, in universities, organizations and states."
+    "thesis": "AI enables people and institutions to produce beyond their traditional capacity. Lasting capability must be developed, tested, and sustained within organizations and across national systems."
    },
    "ar": {
     "name": "القدرات المؤسسية والوطنية",
-    "thesis": "يتيح الذكاء الاصطناعي للفرد والمؤسسة أن ينتجا فوق ما يُحسنان. أمّا القدرة الباقية فتُبنى وتُختبر وتُصان، في الجامعة والمؤسسة والدولة."
+    "thesis": "يتيح الذكاء الاصطناعي للأفراد والمؤسسات تجاوز حدود قدراتهم التقليدية في الإنتاج والإنجاز. غير أن بناء القدرة المستدامة يتطلب تطويرها واختبارها وترسيخها داخل المؤسسات وعبر المنظومات الوطنية."
    },
    "cornerstone": {
     "en": "technology-leadership-in-the-age-of-ai",
@@ -113,11 +113,11 @@
    "slug": "higher-education-and-the-future-of-work",
    "en": {
     "name": "Rethinking Higher Education and the Future of Work",
-    "thesis": "A shorter credential is not a modern one. Higher education earns its place when it can prove what graduates are able to do, when employers stand behind that proof, and when there is still a first job to grow into."
+    "thesis": "Higher education cannot prepare people for a changing world of work by updating curricula alone. Degrees, assessment, credentials, and university operating models must be reconsidered around demonstrable capability, continuous learning, and the evolving nature of professional work."
    },
    "ar": {
     "name": "إعادة التفكير في التعليم العالي ومستقبل العمل",
-    "thesis": "تقصير الشهادة لا يجعلها حديثة. قيمة الجامعة في أن تُثبت ما يُحسنه خرّيجها، وأن يقف أصحاب العمل وراء ذلك الإثبات، وأن تبقى للخرّيج وظيفةٌ أولى ينمو فيها."
+    "thesis": "لا يكفي تحديث المناهج ليُعِدّ التعليم العالي الناس لعالم عملٍ متغيّر. الشهادات والتقييم والمؤهلات ونماذج عمل الجامعات نفسها تحتاج إلى إعادة نظر، يكون مدارها القدرة المُثبَتة والتعلّم المستمر وتحوّل طبيعة العمل المهني."
    },
    "cornerstone": {
     "en": "modularity-is-not-modernization",
@@ -125,8 +125,7 @@
    },
    "research": {
     "direct": [
-     "10.3390/educsci14121307",
-     "10.24138/jcomss-2024-0088"
+     "10.3390/educsci14121307"
     ],
     "background": []
    }
