@@ -2710,6 +2710,27 @@
    "counterpart_slug": null,
    "medium_url": null,
    "linkedin_url": null
+  },
+  {
+   "id": "N25",
+   "title": "من يحكم قرار الذكاء الاصطناعي؟ الفجوة بين الأطر والمسؤولية المؤسسية",
+   "language": "ar",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 26, 2026",
+   "slug": "who-governs-the-ai-decision",
+   "new_url": "https://malenezi.github.io/malenezi/ar/ideas/who-governs-the-ai-decision/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ar/ideas/who-governs-the-ai-decision/",
+   "type": "Cornerstone",
+   "theme": "AI Strategy & Transformation",
+   "collection": "ai-adoption-to-institutional-value",
+   "treatment": "New original Arabic article; independent of the English cornerstone N23, linked as related reading",
+   "migration_status": "Wave 1: built on the development copy",
+   "distribution_action": "Publish on the site first; adapted Arabic post on LinkedIn.",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null
   }
  ]
 }

@@ -331,7 +331,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/ai-adoption-to-value/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -486,6 +486,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://malenezi.github.io/malenezi/ar/ideas/who-governs-the-ai-decision/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://malenezi.github.io/malenezi/collections/governing-ai-agents/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -505,7 +511,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/collections/ai-adoption-to-institutional-value/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/ai-adoption-to-institutional-value/"/>
@@ -1663,7 +1669,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/collections/ai-adoption-to-institutional-value/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/ai-adoption-to-institutional-value/"/>
