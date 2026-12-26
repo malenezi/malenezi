@@ -4,8 +4,16 @@
   <link href="https://malenezi.github.io/malenezi/ar/"/>
   <link rel="self" href="https://malenezi.github.io/malenezi/ar/feed.xml"/>
   <id>https://malenezi.github.io/malenezi/ar/</id>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <author><name>Mamdouh Alenezi</name></author>
+  <entry>
+    <title>من يحكم قرار الذكاء الاصطناعي؟ الفجوة بين الأطر والمسؤولية المؤسسية</title>
+    <link href="https://malenezi.github.io/malenezi/ar/ideas/who-governs-the-ai-decision/"/>
+    <id>https://malenezi.github.io/malenezi/ar/ideas/who-governs-the-ai-decision/</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>اعتماد الأطر والسياسات وإنشاء اللجان بداية الحوكمة لا تمامها. تتحقق حوكمة الذكاء الاصطناعي حين يُعرف من يملك كل قرار، وعلى أي دليل يستند، ومتى يُعاد النظر فيه.</summary>
+  </entry>
   <entry>
     <title>الشيفرة تَرخُص والحُكم الهندسي يَعِزّ</title>
     <link href="https://malenezi.github.io/malenezi/ar/ideas/brief-ai-native-software-engineering-review/"/>
