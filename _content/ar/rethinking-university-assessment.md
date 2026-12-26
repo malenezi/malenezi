@@ -4,7 +4,7 @@ slug: rethinking-university-assessment
 language: ar
 type: essay
 theme: Institutional & Human Capability
-collection: institutional-and-national-capabilities
+collection: higher-education-and-the-future-of-work
 evidence: practitioner-analysis
 first_published: 2026-12-01
 original_venue: LinkedIn

@@ -108,6 +108,28 @@
     ],
     "background": []
    }
+  },
+  {
+   "slug": "higher-education-and-the-future-of-work",
+   "en": {
+    "name": "Rethinking Higher Education and the Future of Work",
+    "thesis": "A shorter credential is not a modern one. Higher education earns its place when it can prove what graduates are able to do, when employers stand behind that proof, and when there is still a first job to grow into."
+   },
+   "ar": {
+    "name": "إعادة التفكير في التعليم العالي ومستقبل العمل",
+    "thesis": "تقصير الشهادة لا يجعلها حديثة. قيمة الجامعة في أن تُثبت ما يُحسنه خرّيجها، وأن يقف أصحاب العمل وراء ذلك الإثبات، وأن تبقى للخرّيج وظيفةٌ أولى ينمو فيها."
+   },
+   "cornerstone": {
+    "en": "modularity-is-not-modernization",
+    "ar": "saudi-university-2035"
+   },
+   "research": {
+    "direct": [
+     "10.3390/educsci14121307",
+     "10.24138/jcomss-2024-0088"
+    ],
+    "background": []
+   }
   }
  ]
 }
