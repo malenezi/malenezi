@@ -4,7 +4,7 @@ slug: rebuilding-the-bsse
 language: en
 type: essay
 theme: Institutional & Human Capability
-collection: evidence-and-verification
+collection: higher-education-and-the-future-of-work
 evidence: practitioner-analysis
 first_published: 2026-08-30
 original_venue: Medium

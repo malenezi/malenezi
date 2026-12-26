@@ -4,7 +4,7 @@ slug: brief-swebok-v4-software-engineering-programs
 language: ar
 type: brief
 theme: Institutional & Human Capability
-collection: higher-education-and-the-future-of-work
+collection: evidence-and-verification
 evidence: peer-reviewed
 first_published: 2026-12-24
 original_venue: 
