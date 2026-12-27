@@ -202,7 +202,7 @@ def build(B, insights):
 <section class="ax-hero" id="top">
   <div class="wrap">
     <div>
-      <p class="crumbs"><a href="../index.html">Home</a> / AI Strategy</p>
+      <p class="crumbs"><a href="../">Home</a> / AI Strategy</p>
       <h1><span class="ax-kicker">AI Strategy · an evidence-based executive reference</span>Most organizations use AI. Few can show what it earned.</h1>
       <p class="ax-sub">An executive reference for building, judging and running an AI strategy. It sets out what the research says, which frameworks are worth your time, and gives you working tools for the decisions that follow.</p>
       <div class="btn-row">

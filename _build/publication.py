@@ -67,6 +67,26 @@ def enrich(ld, lang, canonical, title, description):
     return out
 
 
+def breadcrumb(lang, page, canonical, title):
+    """The page's place in the site as structured data: home, its section where there is one, the page."""
+    t = L[lang]
+    if page == t["home"] + "index.html":
+        return None
+    sections = dict(t["nav"] + [t["nav_cases"], t["nav_search"]])
+    rest = page[len(t["home"]):]
+    sec = t["home"] + ("ideas/" if rest.startswith("collections/") else rest.split("/")[0] + "/")
+    trail = [(t["home_label"], SITE + t["home"])]
+    if sec in sections and page != sec + "index.html":
+        trail.append((sections[sec], SITE + sec))
+    name = title
+    for author in AUTHOR.values():
+        if name.endswith(" — " + author):
+            name = name[:-len(" — " + author)]
+    trail.append((name, canonical))
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(trail, 1)]}
+
+
 def clip(text, limit):
     """Cut at a word so that a search result does not end mid-word."""
     text = (text or "").strip()
@@ -153,6 +173,7 @@ L = {
         other_alt="قراءات ذات صلة بالإنجليزية", cite="للاستشهاد بهذا المقال", merged="طُوّر هذا المقال عن",
         subscribe="اشترك لتصلك مختارات شهرية من المقالات والأبحاث الجديدة.", subscribe_link="اشترك",
         ideas="أفكار", ideas_lede="مقالات ورؤى وموجزات بحثية، تنتظمها أفكارٌ معدودة.",
+        ideas_meta="مقالات ورؤى وموجزات بحثية لممدوح العنزي في حوكمة الذكاء الاصطناعي والقيادة التقنية وبناء القدرات المؤسسية، مرتّبة في مجموعات فكرية.",   # search description only; the page shows ideas_lede
         collections="المجموعات الفكرية", cornerstone="ابدأ من هنا", path="مسار القراءة", in_other="بالإنجليزية",
         pubs="الأبحاث", empty="موادّ هذه المجموعة قيد الإعداد.", essays="مقالات",
         cornerstones="مقالات مرجعية", perspectives="رؤى وتأملات", contact="تواصل", feed="الخلاصة",
@@ -308,7 +329,7 @@ def shell(site, lang, page, title, description, body, register="read", alternate
         if len(head_title) > TITLE_MAX and head_title.endswith(" — " + name):
             head_title = head_title[:-len(" — " + name)]
     ld_tags = "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False)
-                        for x in enrich(ld, lang, canonical, title, description))
+                        for x in enrich(ld, lang, canonical, title, description) + [c for c in [breadcrumb(lang, page, canonical, title)] if c])
     return """<!DOCTYPE html>
 <html lang="{lang}" dir="{dir}">
 <head>
@@ -559,7 +580,7 @@ def ideas_index(site, lang, pieces, colls):
   </header>
   {parts}
 </div>""".format(ideas=t["ideas"], lede=t["ideas_lede"], parts="\n  ".join(parts))
-    site.write(page, shell(site, lang, page, "%s — %s" % (t["ideas"], AUTHOR[lang]), t["ideas_lede"], body, "read", alternates))
+    site.write(page, shell(site, lang, page, "%s — %s" % (t["ideas"], AUTHOR[lang]), t.get("ideas_meta") or t["ideas_lede"], body, "read", alternates))
 
 
 def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
@@ -1346,6 +1367,8 @@ def llms(site, pieces, colls):
            "- [Home](%s)" % SITE, "- [About](%sabout.html)" % SITE, "- [Leadership](%sleadership.html)" % SITE,
            "- [Ideas: all essays](%sideas/)" % SITE, "- [Cases](%scases/)" % SITE,
            "- [Research: publications and briefs](%sresearch/)" % SITE, "- [AI Strategy](%sai-strategy/)" % SITE,
+           "- [Publications: full searchable list](%spublications.html)" % SITE, "- [Impact](%sprojects.html)" % SITE,
+           "- [Speaking](%sspeaking.html)" % SITE, "- [Executive bio](%sbio.html)" % SITE, "- [Contact](%scontact.html)" % SITE,
            "- [Arabic edition](%sar/)" % SITE, "", "## Collections"]
     refs = released_references("en")
     if refs:
@@ -1355,11 +1378,25 @@ def llms(site, pieces, colls):
     for c in colls.values():
         out.append("- [%s](%scollections/%s/): %s" % (c["en"]["name"], SITE, c["slug"], c["en"].get("thesis") or ""))
     for head, lang, kinds in (("Cornerstone essays", "en", ("cornerstone",)), ("Leadership cases", "en", ("case",)),
-                              ("Essays", "en", ("essay",)), ("Research briefs", "en", ("brief",)),
-                              ("Arabic essays, cases and briefs", "ar", ("cornerstone", "essay", "case", "brief"))):
+                              ("Essays and perspectives", "en", ("essay", "perspective", "executive-seat")), ("Research briefs", "en", ("brief",)),
+                              ("Arabic essays, cases and briefs", "ar", ("cornerstone", "essay", "perspective", "executive-seat", "case", "brief"))):
         rows = group(lang, kinds)
         if rows:
             out += ["", "## " + head] + [line(p) for p in rows]
+    themes = load_json("research-themes.json")["themes"]
+    out += ["", "## Research themes"] + ["- [%s](%sresearch/%s/)" % (th["en"]["name"], SITE, th["slug"]) for th in themes]
+    out += ["- [Working papers (not peer-reviewed)](%sresearch/working-papers/)" % SITE,
+            "- [Publication records with abstracts](%sresearch/publications/)" % SITE]
+    out += ["", "## Arabic sections",
+            "- [أفكار](%sar/ideas/)" % SITE, "- [حالات](%sar/cases/)" % SITE, "- [أبحاث](%sar/research/)" % SITE,
+            "- [استراتيجية الذكاء الاصطناعي](%sar/ai-strategy/)" % SITE, "- [عن الكاتب](%sar/about/)" % SITE]
+    out += ["- [%s](%sar/collections/%s/)" % (c["ar"]["name"], SITE, c["slug"]) for c in colls.values()]
+    out += ["", "## Optional",
+            "- [Curriculum vitae (PDF)](%smyCV.pdf)" % SITE, "- [Résumé (PDF)](%sMy_Resume.pdf)" % SITE,
+            "- [السيرة الذاتية (PDF)](%smyCV-Arabic.pdf)" % SITE,
+            "- [Earlier writing on Medium and LinkedIn](%smyblog/)" % SITE,
+            "- [Feed, English](%sfeed.xml)" % SITE, "- [Feed, Arabic](%sar/feed.xml)" % SITE,
+            "- [Sitemap](%ssitemap.xml)" % SITE]
     site.write("llms.txt", "\n".join(out) + "\n")
 
 

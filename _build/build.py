@@ -138,9 +138,9 @@ def portrait_img(alt, base="", eager=False):
             '</picture>').format(b=base, a=alt, l='fetchpriority="high"' if eager else 'loading="lazy"')
 
 
-def crumbs(label, base="", home="Home", home_href="index.html", aria="Breadcrumb"):
-    return ('<nav aria-label="%s"><ol class="crumbs"><li><a href="%s%s">%s</a></li><li>%s</li></ol></nav>'
-            % (aria, base, home_href, home, label))
+def crumbs(label, base="", home="Home", home_href="", aria="Breadcrumb"):
+    return ('<nav aria-label="%s"><ol class="crumbs"><li><a href="%s">%s</a></li><li>%s</li></ol></nav>'
+            % (aria, (base + home_href) or "./", home, label))
 
 
 def subnav(items, label="On this page"):
@@ -185,8 +185,10 @@ def shell(slug, title, description, body, base="", extra_head="", extra_ld=None,
                       '\n<link rel="alternate" hreflang="ar" href="{s}{ar}">'
                       '\n<link rel="alternate" hreflang="x-default" href="{e}">').format(
                           e=canonical, s=SITE, ar=ar_page)
-    foot_nav = "".join('<li><a href="{b}{h}">{t}</a></li>'.format(b=base, h=h, t=t)
-                       for h, t in [("index.html", "Home")] + NAV + [(h, t) for h, t, _ in NAV_MORE])
+    home = base or "./"   # the home page is linked at its folder address, the one its canonical link names
+    foot_nav = '<li><a href="%s">Home</a></li>' % home
+    foot_nav += "".join('<li><a href="{b}{h}">{t}</a></li>'.format(b=base, h=h, t=t)
+                        for h, t in NAV + [(h, t) for h, t, _ in NAV_MORE])
     foot_nav += '<li><a href="{b}{h}" hreflang="ar" lang="ar">العربية</a></li>'.format(b=base, h=ar_page)
     og_type = "profile" if slug in ("index.html", "about.html", "bio.html") else "website"
     brand = " — Prof. Mamdouh Alenezi"   # dropped from a long <title> only; the social title keeps it
@@ -202,6 +204,7 @@ def shell(slug, title, description, body, base="", extra_head="", extra_ld=None,
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#101820">
 <link rel="canonical" href="{canonical}">{alternates}
+<link rel="alternate" type="application/atom+xml" href="{site}feed.xml" title="Mamdouh Alenezi">
 <link rel="icon" href="{base}images/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="{base}images/apple-touch-icon.png">
 
@@ -233,7 +236,7 @@ def shell(slug, title, description, body, base="", extra_head="", extra_ld=None,
 
 <header class="site-head">
   <div class="site-head__in">
-    <a class="brand" href="{base}index.html">Mamdouh <span>Alenezi</span></a>
+    <a class="brand" href="{home}">Mamdouh <span>Alenezi</span></a>
     <a class="lang-quick" href="{base}{arabic}" hreflang="ar" lang="ar" aria-label="العربية: النسخة العربية من الموقع">العربية</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -279,7 +282,7 @@ def shell(slug, title, description, body, base="", extra_head="", extra_ld=None,
            site=SITE, ogimg=og_image, base=base, ld=ld_tags, extra_head=extra_head, body=alternate(body),
            analytics=analytics_tag(), og_type=og_type, tagline=TAGLINE, chevron=CHEVRON, globe=GLOBE,
            nav=nav, more=more, more_cur=more_cur, to_top=TO_TOP.format(label="Back to top"),
-           foot_nav=foot_nav, profiles=profile_links(), alternates=alternates, arabic=ar_page,
+           foot_nav=foot_nav, profiles=profile_links(), alternates=alternates, arabic=ar_page, home=home,
            year=datetime.now().year, email=EMAIL)
 
 
@@ -2139,8 +2142,8 @@ def build_insights(insights):
                         "datePublished": iso_date(p), "inLanguage": "ar" if is_arabic(p["title"]) else "en",
                         "author": {"@id": SITE + "#person"}} for p in rows[:12]]}]
     page = shell("myblog/index.html", "Insights — Prof. Mamdouh Alenezi",
-                 "Essays by Prof. Mamdouh Alenezi on AI strategy, agentic AI, software engineering, technology "
-                 "governance and leadership, in English and Arabic, browsable by topic and language.",
+                 "Essays by Prof. Mamdouh Alenezi on AI strategy, agentic AI, software engineering and technology "
+                 "governance, in English and Arabic, by topic and language.",
                  body, base="../", extra_ld=ld)
     return page.replace('<link rel="canonical" href="%smyblog/index.html">' % SITE,
                         '<link rel="canonical" href="%smyblog/">' % SITE)
@@ -2260,22 +2263,24 @@ def build_bio(pubs):
 """.format(long=long, outcomes=outcomes, expertise=expertise, credentials=credentials,
            role=BIO_PAGE_ROLE, rank=BIO_PAGE_RANK, email=EMAIL, site=SITE)
     return shell("bio.html", "Executive Bio — Prof. Mamdouh Alenezi",
-                 "One-page executive bio of Prof. Mamdouh Alenezi, AI, technology and institutional "
-                 "transformation executive and full professor of software engineering: results, expertise "
-                 "and credentials.", body)
+                 "Executive bio of Prof. Mamdouh Alenezi, technology executive and Professor of Software "
+                 "Engineering: results, expertise and credentials on one page.", body)
 
 
 # --------------------------------------------------------------- redirect ---
 
 def redirect(target, label):
+    # The canonical link names the destination as its own page does: no fragment, and the home page at its folder address.
+    canonical = SITE + ("" if target in ("index.html", "./") else target.split("#")[0])
+    shown = "the home page" if target == "./" else target
     return """<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moved — Prof. Mamdouh Alenezi</title>
-<meta name="description" content="This page has moved to {t} on the website of Prof. Mamdouh Alenezi.">
-<link rel="canonical" href="{site}{t}">
+<meta name="description" content="This page has moved to {shown} on the website of Prof. Mamdouh Alenezi.">
+<link rel="canonical" href="{canonical}">
 <meta name="robots" content="noindex, follow">
 <meta http-equiv="refresh" content="0; url={t}">
 <link rel="stylesheet" href="assets/site.css">
@@ -2284,14 +2289,14 @@ def redirect(target, label):
 <main id="main" class="wrap sec">
   <p class="eyebrow">Page moved</p>
   <h1>{l} now lives here.</h1>
-  <p class="lede" style="margin-top:1rem">You are being redirected to <a href="{t}">{t}</a>.</p>
+  <p class="lede" style="margin-top:1rem">You are being redirected to <a href="{t}">{shown}</a>.</p>
   <p class="btn-row" style="margin-top:1.5rem"><a class="btn btn--solid" href="{t}">Continue</a>
-  <a class="btn btn--ghost" href="index.html">Home</a></p>
+  <a class="btn btn--ghost" href="./">Home</a></p>
 </main>
 <script>location.replace("{t}");</script>
 </body>
 </html>
-""".format(site=SITE, t=target, l=label)
+""".format(canonical=canonical, t=target, l=label, shown=shown)
 
 
 def build_404():
@@ -2401,12 +2406,42 @@ def build_sitemap():
 
 def build_robots():
     # Crawlers only read robots.txt at the host root (https://malenezi.github.io/robots.txt).
-    # This copy documents the intended rules and is the file to place at the root if a
-    # malenezi.github.io user-site repository is ever created; paths are written from the root.
+    # This copy is generated with the site and is the file to place, unchanged, at the root in the
+    # malenezi.github.io user-site repository; paths are written from the root.
+    # Search crawlers and model-training crawlers are separate groups (owner, 27 Dec 2026), so that the
+    # training permission can change without touching search. Training crawlers are disallowed
+    # (owner's ruling, 27 Dec 2026); search and answer engines stay allowed.
     return """# robots.txt — Prof. Mamdouh Alenezi
 # Site: {s}
+# Crawlers read this file only at the root of the host.
+
+# All crawlers: the whole site is public.
 User-agent: *
 Allow: /
+
+# Search and answer engines: allowed, and named so that the permission is explicit.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# Model-training crawlers: not allowed (decision of 27 Dec 2026).
+# This group is separate from search, so the search and answer engines above are not affected.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: anthropic-ai
+User-agent: cohere-ai
+User-agent: meta-externalagent
+User-agent: Bytespider
+Disallow: /
 
 Sitemap: {s}sitemap.xml
 """.format(s=SITE)
@@ -2427,7 +2462,7 @@ def main():
     write("Research.html", redirect("publications.html", "Research"))
     write("Teaching.html", redirect("leadership.html#teaching", "Teaching"))
     write("Services.html", redirect("speaking.html", "Service and speaking"))
-    write("Links.html", redirect("index.html", "Links"))
+    write("Links.html", redirect("./", "Links"))
 
     write("bio.html", build_bio(pubs))
 

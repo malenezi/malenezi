@@ -1,6 +1,33 @@
 # robots.txt — Prof. Mamdouh Alenezi
 # Site: https://malenezi.github.io/malenezi/
+# Crawlers read this file only at the root of the host.
+
+# All crawlers: the whole site is public.
 User-agent: *
 Allow: /
+
+# Search and answer engines: allowed, and named so that the permission is explicit.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# Model-training crawlers: not allowed (decision of 27 Dec 2026).
+# This group is separate from search, so the search and answer engines above are not affected.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: anthropic-ai
+User-agent: cohere-ai
+User-agent: meta-externalagent
+User-agent: Bytespider
+Disallow: /
 
 Sitemap: https://malenezi.github.io/malenezi/sitemap.xml

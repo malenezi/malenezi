@@ -460,7 +460,7 @@ def build_ar(B, A):
     </div>
   </div>
 </section>
-""".format(home=A.HOME, name=NAME_AR, checked=CHECKED_AR, email=B.EMAIL,
+""".format(home=A.HOME_URL, name=NAME_AR, checked=CHECKED_AR, email=B.EMAIL,
            components=_cards(COMPONENTS_AR, "افتح القسم في موقع الأكاديمية"),
            subnav=B.subnav([("vision", "الرؤية"), ("problem", "المشكلة"), ("audience", "المستفيدون"),
                             ("components", "المنصة"), ("approach", "المنهج"), ("value", "القيمة"),

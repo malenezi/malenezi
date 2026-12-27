@@ -8,6 +8,7 @@ import json, html
 from datetime import datetime
 
 HOME, LEAD, PROJ = "index_arabic.html", "leadership_arabic.html", "projects_arabic.html"
+HOME_URL = "ar/"   # the Arabic home that readers and search engines are sent to; HOME is the retired page, now a redirect
 ACADEMY = "academy_arabic.html"
 TAGLINE = "تحويل الطموح الوطني في الذكاء الاصطناعي إلى قدرات مستدامة."
 
@@ -271,13 +272,13 @@ def shell(B, slug, en_slug, title, desc, og_title, body):
            "alternateName": "ممدوح العنزي", "honorificPrefix": "Prof.", "honorificSuffix": "Ph.D.",
            "jobTitle": "قيادي تقني وأستاذ هندسة البرمجيات",
            "description": "قيادي تقني وأستاذ هندسة البرمجيات. بحوثٌ ورؤى وتجارب تنفيذية في تحويل التقنيات الناشئة إلى قدراتٍ مؤسسية راسخة وأثرٍ ملموس.",
-           "url": site + HOME, "image": site + "images/newprofile.png",
+           "url": site + HOME_URL, "image": site + "images/newprofile.png",
            "address": {"@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA"},
            "knowsLanguage": ["ar", "en"],
            "sameAs": [site] + [u for n, u, _ in B.PROFILES if n in ("Google Scholar", "LinkedIn", "ORCID", "X")]}]
     if slug != HOME:
         ld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": site + HOME},
+            {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": site + HOME_URL},
             {"@type": "ListItem", "position": 2, "name": og_title.split(" — ")[0], "item": site + slug}]})
     ld_tags = "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False)
                         for x in ld)
@@ -302,7 +303,7 @@ def shell(B, slug, en_slug, title, desc, og_title, body):
     more_html = "".join('<li><a href="{h}"{x}{c}>{t}<small>{d}</small></a></li>'.format(
         h=h, t=t, d=d, x=' hreflang="en"' if e else "", c=cur(h)) for h, t, d, e in more)
     more_cur = " is-current" if any(cur(h) for h, _, _, _ in more) else ""
-    foot = [(HOME, "الرئيسية", ""), (LEAD, "القيادة والخبرات", ""), (PROJ, "المشاريع والأثر", ""),
+    foot = [(HOME_URL, "الرئيسية", ""), (LEAD, "القيادة والخبرات", ""), (PROJ, "المشاريع والأثر", ""),
             (ACADEMY, "الأكاديمية", ""),
             ("publications.html", "الأبحاث", ' hreflang="en"'), ("speaking.html", "المشاركات", ' hreflang="en"'),
             ("ar/ai-strategy/", "استراتيجية الذكاء الاصطناعي", ""),
@@ -323,6 +324,7 @@ def shell(B, slug, en_slug, title, desc, og_title, body):
 <link rel="alternate" hreflang="ar" href="{site}{slug}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
+<link rel="alternate" type="application/atom+xml" href="{site}ar/feed.xml" title="ممدوح العنزي">
 <link rel="icon" href="images/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
@@ -398,7 +400,7 @@ def shell(B, slug, en_slug, title, desc, og_title, body):
 """.format(title=html.escape(title), desc=html.escape(desc), og=html.escape(og_title), site=site, slug=slug,
            en_url=en_url, en_slug=en_slug, css=RTL_CSS, ld=ld_tags, ogimg=B.OG_IMAGE,
            og_type="profile" if slug == HOME else "website", tagline=TAGLINE,
-           home=HOME, nav=nav_html, more=more_html, more_cur=more_cur, foot=foot_html,
+           home=HOME_URL, nav=nav_html, more=more_html, more_cur=more_cur, foot=foot_html,
            chevron=B.CHEVRON, globe=B.GLOBE, to_top=B.TO_TOP.format(label="العودة إلى أعلى الصفحة"),
            profiles=B.profile_links(["Google Scholar", "LinkedIn", "ORCID", "ResearchGate", "GitHub", "X"]),
            body=B.alternate(body), year=datetime.now().year,
@@ -420,7 +422,7 @@ def page_head(eyebrow, title, lede):
 
 def B_crumbs(label):
     return ('<nav aria-label="مسار الصفحة"><ol class="crumbs"><li><a href="%s">الرئيسية</a></li><li>%s</li></ol></nav>'
-            % (HOME, label))
+            % (HOME_URL, label))
 
 
 MONTHS = {"January": "يناير", "February": "فبراير", "March": "مارس", "April": "أبريل", "May": "مايو",
