@@ -2812,7 +2812,7 @@
    "migration_status": "Wave 1: published on the site",
    "distribution_action": "None decided",
    "updated": null,
-   "counterpart_slug": null,
+   "counterpart_slug": "six-decisions-one-page",
    "medium_url": null,
    "linkedin_url": null
   },
@@ -2834,6 +2834,27 @@
    "distribution_action": "None decided",
    "updated": null,
    "counterpart_slug": "oversight-needs-judgment",
+   "medium_url": null,
+   "linkedin_url": null
+  },
+  {
+   "id": "N31",
+   "title": "ستة قرارات في صفحة واحدة",
+   "language": "ar",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 27, 2026",
+   "slug": "six-decisions-one-page",
+   "new_url": "https://malenezi.github.io/malenezi/ar/ideas/six-decisions-one-page/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ar/ideas/six-decisions-one-page/",
+   "type": "Perspective",
+   "theme": "AI Strategy & Transformation",
+   "collection": "ai-adoption-to-institutional-value",
+   "treatment": "New original Arabic perspective; Arabic edition of N29, written natively, linked as its counterpart",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": "six-decisions-one-page",
    "medium_url": null,
    "linkedin_url": null
   }

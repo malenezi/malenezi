@@ -10,7 +10,7 @@ first_published: 2026-12-27
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: six-decisions-one-page
 research: []
 merged_from: []
 summary: A governance policy can run to many pages. For any one AI system, the decisions it exists to settle fit on one. This is that page.

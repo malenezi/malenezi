@@ -316,6 +316,9 @@
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/six-decisions-one-page/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/six-decisions-one-page/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/six-decisions-one-page/"/>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/software-engineering-was-about-coding/</loc>
@@ -502,6 +505,15 @@
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://malenezi.github.io/malenezi/ar/ideas/six-decisions-one-page/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/six-decisions-one-page/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/six-decisions-one-page/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/six-decisions-one-page/"/>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/technology-leadership-in-the-age-of-ai/</loc>
