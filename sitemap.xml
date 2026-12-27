@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://malenezi.github.io/malenezi/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/"/>
@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/"/>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/about.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/about.html"/>
@@ -61,7 +61,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ai-strategy/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ai-strategy/"/>
@@ -148,7 +148,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ai-strategy/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ai-strategy/"/>

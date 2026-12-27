@@ -1034,7 +1034,6 @@ def build_index(insights, pubs):
       <p class="lede">I build the institutions, governance systems and talent pipelines that turn AI strategy into results that governments, boards, enterprises and universities can measure.</p>
       <ul class="hero__ids">
         <li>{positioning}</li>
-        <li>Former General Manager, SDAIA Academy</li>
         <li>Full Professor of Software Engineering</li>
       </ul>
       <div class="cta">
@@ -1175,7 +1174,7 @@ def build_index(insights, pubs):
     return shell(
         "index.html",
         "Prof. Mamdouh Alenezi — AI Strategy, Governance & Institutional Transformation Executive",
-        "Prof. Mamdouh Alenezi, former General Manager of the SDAIA Academy and Full Professor of Software "
+        "Prof. Mamdouh Alenezi, technology executive and Full Professor of Software "
         "Engineering, builds the institutions, governance and talent that turn national AI strategy into "
         "measurable results. %d peer-reviewed publications." % c["reviewed"],
         body, extra_ld=ld)
@@ -1318,8 +1317,8 @@ def build_about(pubs):
 """.format(comps=comps, edu=edu, principles=principles, reviewed=c["reviewed"])
 
     return shell("about.html", "About — Prof. Mamdouh Alenezi",
-                 "Prof. Mamdouh Alenezi is a technology executive and Professor of Software Engineering, formerly "
-                 "General Manager of SDAIA Academy. Career, expertise and education.", body)
+                 "Prof. Mamdouh Alenezi is a technology executive and Professor of Software Engineering. "
+                 "Career, expertise and education.", body)
 
 
 # ------------------------------------------------------------ leadership ---

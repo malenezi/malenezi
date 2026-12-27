@@ -2,9 +2,8 @@
 
 Personal website — [malenezi.github.io/malenezi](https://malenezi.github.io/malenezi/)
 
-**AI Strategy, Governance & Institutional Transformation Executive.**
-Former General Manager of the SDAIA Academy at the Saudi Data & Artificial Intelligence Authority (2026), and
-Full Professor of Software Engineering. Based in Riyadh. I build and govern national AI and technology capability
+**Technology Executive & Professor of Software Engineering.**
+Based in Riyadh. I build and govern national AI and technology capability
 institutions, and publish on AI-native and agentic software engineering, software security and
 engineering education.
 
