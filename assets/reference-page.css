@@ -45,4 +45,10 @@
 .refp-fig .f-l{fill:var(--brass-ink);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em}
 .refp-fig :is(.f-in,.f-arr){fill:none;stroke:var(--accent);stroke-width:1.4}
 .refp-fig .f-back{fill:none;stroke:var(--brass-ink);stroke-width:1.4}
+/* Arabic edition: Arabic type for labels that are set in mono and tracked in English */
+[dir="rtl"] :is(.refp-res h2,.refp-toc summary){font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:.92rem}
+[dir="rtl"] .refp-res .label{text-align:right}
+[dir="rtl"] .refp-fig .f-l{font-family:var(--sans);letter-spacing:0;font-size:12.5px}
+[dir="rtl"] .refp-fig .f-q{font-size:12.5px}
+[dir="rtl"] .refp-fig .f-s{font-size:12.5px}
 @media print{.ref-rail,.refp-toc{display:none}.refp .ref{display:block}}

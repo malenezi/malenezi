@@ -1021,7 +1021,8 @@ def subscribe(site, lang):
 SEARCH_PAGES = {
     "en": ["about.html", "leadership.html", "projects.html", "speaking.html", "academy.html", "bio.html",
            "ai-strategy/index.html", "ai-strategy/institutional-capability/index.html", "contact.html"],
-    "ar": ["ar/about/index.html", "ar/ai-strategy/index.html", "leadership_arabic.html", "projects_arabic.html",
+    "ar": ["ar/about/index.html", "ar/ai-strategy/index.html", "ar/ai-strategy/institutional-capability/index.html",
+           "leadership_arabic.html", "projects_arabic.html",
            "academy_arabic.html"],
 }
 
@@ -1218,9 +1219,9 @@ def reference_page(site, piece):
         full = os.path.join(ROOT, piece["path"], name)
         if not os.path.exists(full):
             raise ValueError("%s: resource file %r is missing" % (piece["slug"], name))
-        items.append('<li><a href="%s%s%s" download>%s</a><p>%s</p><span class="label">%s · %s</span></li>' % (
+        items.append('<li><a href="%s%s%s" download>%s</a><p>%s</p><span class="label"%s>%s · %s</span></li>' % (
             root, piece["path"], quote(name), esc(piece.get("resource_%s_name" % key) or name),
-            esc(piece.get("resource_%s_note" % key) or ""), esc(name), file_size(os.path.getsize(full))))
+            esc(piece.get("resource_%s_note" % key) or ""), ' dir="ltr"' if lang == "ar" else "", esc(name), file_size(os.path.getsize(full))))
     resources = ""
     if items:
         resources = '<section class="refp-res" id="instruments" aria-labelledby="instruments-h"><h2 id="instruments-h">%s</h2><ul>%s</ul>%s</section>' % (
@@ -1235,7 +1236,16 @@ def reference_page(site, piece):
     label_row = '<p class="label-row"><span><a href="%s%s">%s</a></span><span>·</span><span>%s</span><span>·</span><span>%s</span></p>' % (
         root, REF_HOME[lang], esc(rt["section"]), esc(rt["kind"]), esc(rt["method"]))
     year = str(piece["first_published"])[:4]
-    foot = ['<p class="notice">%s <a href="%s%s">%s</a></p>' % (t["other_none"], root, REF_HOME[t["switch_lang"]], t["other_alt"])]
+    # The same reference in the other language, when it is released there (same slug in both folders).
+    counterpart = dict((r["slug"], r) for r in released_references(t["switch_lang"])).get(piece["slug"])
+    alternates = None
+    if counterpart:
+        alternates = [(lang, piece["path"]), (t["switch_lang"], counterpart["path"]),
+                      ("x-default", (piece if lang == "en" else counterpart)["path"])]
+        foot = ['<p class="notice">%s: <a href="%s%s" lang="%s" dir="auto">%s</a></p>' % (
+            t["other_have"], root, counterpart["path"], t["switch_lang"], esc(counterpart["title"]))]
+    else:
+        foot = ['<p class="notice">%s <a href="%s%s">%s</a></p>' % (t["other_none"], root, REF_HOME[t["switch_lang"]], t["other_alt"])]
     if not held:
         foot.append('<p class="cite"><span class="label">%s</span> <span dir="auto">%s (%s). %s. %s</span></p>' % (
             t["cite"], AUTHOR[lang], year, esc(piece["title"]), SITE + piece["path"]))
@@ -1268,7 +1278,7 @@ def reference_page(site, piece):
            "mainEntityOfPage": SITE + piece["path"], "description": piece.get("summary") or ""}]
     if held:
         del ld[0]["datePublished"], ld[0]["dateModified"]
-    out = shell(site, lang, page, "%s — %s" % (piece["title"], AUTHOR[lang]), piece.get("summary"), body, "read", None, ld, "article")
+    out = shell(site, lang, page, "%s — %s" % (piece["title"], AUTHOR[lang]), piece.get("summary"), body, "read", alternates, ld, "article")
     out = out.replace("</head>", '<link rel="stylesheet" href="%sassets/reference-page.css">\n</head>' % root, 1)
     out = out.replace("</body>", '<script src="%sassets/publication.js" defer></script>\n</body>' % root, 1)
     site.write(page, out)
@@ -1340,7 +1350,8 @@ def llms(site, pieces, colls):
     refs = released_references("en")
     if refs:
         i = out.index("## Collections")
-        out[i:i] = ["## Executive references"] + ["- [%s](%s%s): %s" % (r["title"], SITE, r["path"], r.get("summary") or "") for r in refs] + [""]
+        out[i:i] = (["## Executive references"] + ["- [%s](%s%s): %s" % (r["title"], SITE, r["path"], r.get("summary") or "") for r in refs]
+                    + ["- [%s](%s%s): Arabic edition." % (r["title"], SITE, r["path"]) for r in released_references("ar")] + [""])
     for c in colls.values():
         out.append("- [%s](%scollections/%s/): %s" % (c["en"]["name"], SITE, c["slug"], c["en"].get("thesis") or ""))
     for head, lang, kinds in (("Cornerstone essays", "en", ("cornerstone",)), ("Leadership cases", "en", ("case",)),

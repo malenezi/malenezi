@@ -16,6 +16,7 @@ Author identifier: https://orcid.org/0000-0001-6852-1206
 
 ## Executive references
 - [From Digital Transformation to Institutional Capability](https://malenezi.github.io/malenezi/ai-strategy/institutional-capability/): A practitioner’s method in four stages: Intent, Ownership, Capability, Proof.
+- [من التحوّل الرقمي إلى القدرة المؤسسية](https://malenezi.github.io/malenezi/ar/ai-strategy/institutional-capability/): Arabic edition.
 
 ## Collections
 - [Governing AI Agents](https://malenezi.github.io/malenezi/collections/governing-ai-agents/): Capability is not authority. An agent's permission to act should be granted on evidence, scaled to risk, and answerable to a named owner.

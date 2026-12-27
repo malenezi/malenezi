@@ -175,6 +175,15 @@ def build(B):
     E, A = load("ai-strategy.json"), load("ai-strategy-ar.json")
     url = B.SITE + PATH
     arrow = B.ICONS["arrow"]
+    # ---- executive references that sit beside this page (_content/_references/ar, built by publication.py) ----
+    import publication
+    exec_refs = ""
+    refs = publication.released_references("ar")
+    if refs:
+        exec_refs = '<h3 class="ax-related-h">مراجع تنفيذية</h3>\n    <div class="grid grid--3">%s</div>\n    ' % "".join(
+            '<a class="card" href="{u}"><span class="card__num">مرجع تنفيذي</span>'
+            '<h3>{t}</h3><span class="card__link">اقرأ المرجع {a}</span></a>'.format(
+                u=html.escape(r["path"]), t=html.escape(r["title"]), a=arrow) for r in refs)
 
     gap = "".join(
         '<div class="ax-gap__row"><div class="ax-gap__lab"><span>{l}</span><b dir="ltr">{a}{p}%</b></div>'
@@ -513,7 +522,7 @@ def build(B):
         <button class="btn btn--ghost btn--sm copy-btn" type="button" data-copy="#ax-cite-text">نسخ الاستشهاد</button>
       </div>
     </div>
-    <h3 class="ax-related-h">مقالات ذات صلة</h3>
+    {exec_refs}<h3 class="ax-related-h">مقالات ذات صلة</h3>
     <div class="grid grid--3">{related}</div>
     <div class="btn-row" style="margin-top:1.6rem">
       <a class="btn btn--ghost" href="ar/ideas/">جميع الأفكار {arrow}</a>
@@ -525,7 +534,7 @@ def build(B):
 </div>
 <script>window.AISX_T={js_text};</script>
 <script src="assets/ai-strategy.js" defer></script>
-""".format(gap=gap, toc=toc, evidence=evidence, ev_chips=chips("#evGrid", EV_THEMES, "تصفية الأدلة بحسب الموضوع"),
+""".format(exec_refs=exec_refs, gap=gap, toc=toc, evidence=evidence, ev_chips=chips("#evGrid", EV_THEMES, "تصفية الأدلة بحسب الموضوع"),
            term_tabs=tablist("term", [h(a["short"]) for a in A["terms"]], "المصطلحات", "ax-seg"), terms=terms,
            fw_tabs=fw_tabs, frameworks=frameworks, dim_tabs=dim_tabs, dims=dims, tool_tabs=tool_tabs,
            eu=eu, kpi=kpi, ph_tabs=ph_tabs, phases=phases,
