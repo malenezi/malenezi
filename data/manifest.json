@@ -2773,6 +2773,27 @@
    "counterpart_slug": "approved-is-not-operating",
    "medium_url": null,
    "linkedin_url": null
+  },
+  {
+   "id": "N28",
+   "title": "Oversight Needs Judgment",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 27, 2026",
+   "slug": "oversight-needs-judgment",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/oversight-needs-judgment/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/oversight-needs-judgment/",
+   "type": "Essay",
+   "theme": "AI Strategy & Transformation",
+   "collection": "ai-adoption-to-institutional-value",
+   "treatment": "New original article; fifth piece of the institutional AI governance area, linked to N23 and N26",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null
   }
  ]
 }
