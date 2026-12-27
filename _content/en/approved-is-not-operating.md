@@ -10,7 +10,7 @@ first_published: 2026-12-27
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: approved-is-not-operating
 research: []
 merged_from: []
 summary: An approved AI governance policy tells an institution how it intends to govern. It does not tell anyone what to do on Monday morning. This essay is about the distance between the two.

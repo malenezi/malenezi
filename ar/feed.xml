@@ -4,8 +4,16 @@
   <link href="https://malenezi.github.io/malenezi/ar/"/>
   <link rel="self" href="https://malenezi.github.io/malenezi/ar/feed.xml"/>
   <id>https://malenezi.github.io/malenezi/ar/</id>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Mamdouh Alenezi</name></author>
+  <entry>
+    <title>الاعتماد ليس تشغيلًا</title>
+    <link href="https://malenezi.github.io/malenezi/ar/ideas/approved-is-not-operating/"/>
+    <id>https://malenezi.github.io/malenezi/ar/ideas/approved-is-not-operating/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>سياسة حوكمة الذكاء الاصطناعي المعتمدة تقول كيف تنوي المؤسسة أن تحكم، لكنها لا تقول لأحد ما الذي عليه أن يفعله صباح الأحد. هذا المقال عن المسافة بين الأمرين.</summary>
+  </entry>
   <entry>
     <title>من يحكم قرار الذكاء الاصطناعي؟ الفجوة بين الأطر والمسؤولية المؤسسية</title>
     <link href="https://malenezi.github.io/malenezi/ar/ideas/who-governs-the-ai-decision/"/>
