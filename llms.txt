@@ -38,6 +38,7 @@ Author identifier: https://orcid.org/0000-0001-6852-1206
 - [Transforming a University Through Enterprise Digital Architecture](https://malenezi.github.io/malenezi/ideas/case-university-enterprise-digital-architecture/): How a university moved from separate systems to a connected digital ecosystem by treating integration, not individual applications, as the architecture.
 
 ## Essays
+- [Approved Is Not Operating](https://malenezi.github.io/malenezi/ideas/approved-is-not-operating/): An approved AI governance policy tells an institution how it intends to govern. It does not tell anyone what to do on Monday morning. This essay is about the distance between the two.
 - [From the Training Economy to the Capability Economy: Human Capital in the Age of AI](https://malenezi.github.io/malenezi/ideas/training-economy-to-capability-economy/): Investment in people is measured by what they have become able to do, not by the training they received, and AI has made the gap between the two wider and harder to see.
 - [The Future of Software Engineering in the Age of AI: Rethinking Talent, Engineering and Innovation in Saudi Arabia](https://malenezi.github.io/malenezi/ideas/future-of-software-engineering-saudi-arabia/): Code is becoming cheap. The Kingdom's opportunity lies in engineers and institutions that can specify, verify and own what intelligent systems produce.
 - [Your AI Agent Works. Can You Prove It?](https://malenezi.github.io/malenezi/ideas/can-you-prove-your-agent-works/): Why validation became the bottleneck of AI engineering, and what it takes to fix it

@@ -4,8 +4,16 @@
   <link href="https://malenezi.github.io/malenezi/"/>
   <link rel="self" href="https://malenezi.github.io/malenezi/feed.xml"/>
   <id>https://malenezi.github.io/malenezi/</id>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Mamdouh Alenezi</name></author>
+  <entry>
+    <title>Approved Is Not Operating</title>
+    <link href="https://malenezi.github.io/malenezi/ideas/approved-is-not-operating/"/>
+    <id>https://malenezi.github.io/malenezi/ideas/approved-is-not-operating/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>An approved AI governance policy tells an institution how it intends to govern. It does not tell anyone what to do on Monday morning. This essay is about the distance between the two.</summary>
+  </entry>
   <entry>
     <title>Modularity Is Not Modernization</title>
     <link href="https://malenezi.github.io/malenezi/ideas/modularity-is-not-modernization/"/>

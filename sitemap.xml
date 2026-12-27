@@ -157,13 +157,19 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/absorption-problem/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/ai-sovereignty/</loc>
     <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://malenezi.github.io/malenezi/ideas/approved-is-not-operating/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -319,7 +325,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/who-decides-on-what-evidence-and-for-how-long/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -511,7 +517,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/collections/ai-adoption-to-institutional-value/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/ai-adoption-to-institutional-value/"/>
@@ -547,7 +553,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/"/>
@@ -1669,7 +1675,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/collections/ai-adoption-to-institutional-value/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/ai-adoption-to-institutional-value/"/>
