@@ -10,7 +10,7 @@ first_published: 2026-12-27
 original_venue: 
 original_url: 
 updated: 
-counterpart_slug: 
+counterpart_slug: oversight-needs-judgment
 research: []
 merged_from: []
 summary: An institution can name the person accountable for an AI decision in an afternoon. Whether that person can exercise the judgment the role assumes is a separate question, and it belongs to the institution’s leadership.
