@@ -1,0 +1,48 @@
+/* =====================================================================
+   Executive reference pages under AI Strategy (first: Institutional Capability).
+   Loaded only by those pages. Uses the tokens in site.css and the reference
+   rail in publication.css; nothing here changes any other page.
+   ===================================================================== */
+.refp .ref{min-height:70vh}
+.refp .read{max-width:none;margin:0;padding:clamp(2.2rem,5vw,4.5rem) clamp(1.25rem,4vw,4rem) 4rem}
+.refp .prose{max-width:none}
+.refp .prose > *{max-width:42rem}
+.refp .prose > table{max-width:64rem}
+.refp .prose > figure{max-width:46rem}
+.refp .prose :is(h2,h3){scroll-margin-top:calc(var(--nav-h) + 1rem)}
+.refp .prose h2{padding-top:1.6rem;border-top:1px solid var(--line)}
+.refp .prose td{min-width:9.5rem}
+.refp .prose td:first-child{min-width:5.5rem;font-weight:600;color:var(--accent)}
+.refp .prose blockquote{font-size:1.25rem;line-height:1.5}
+
+/* Downloadable instruments */
+.refp-res{max-width:42rem;margin:2.4rem 0 0;padding:1.4rem 0 0;border-top:1px solid var(--accent)}
+.refp-res h2{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;margin:0 0 .4rem}
+.refp-res ul{list-style:none;margin:0;padding:0}
+.refp-res li{padding:1rem 0;border-bottom:1px solid var(--line)}
+.refp-res a{display:inline-block;font-weight:600;font-size:1.08rem;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;min-height:44px;line-height:44px}
+.refp-res li p{margin:0;color:var(--ink-2);font-size:.98rem}
+.refp-res .label{display:block;margin-top:.35rem}
+.refp-res__status{margin:1rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* Contents for narrow screens, where the rail is hidden */
+.refp-toc{display:none;max-width:42rem;margin:2rem 0 0;border-block:1px solid var(--line)}
+.refp-toc summary{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-ink);cursor:pointer;min-height:44px;display:flex;align-items:center}
+.refp-toc ol{margin:0 0 1rem;padding-inline-start:1.4rem}
+.refp-toc a{display:block;padding:.45rem 0}
+@media (max-width:980px){.refp-toc{display:block}}
+
+/* Four-stage figure */
+.refp-fig{margin:2rem 0;overflow-x:auto}
+.refp-fig svg{display:block;width:100%;min-width:35rem;height:auto;font-family:var(--sans)}
+.refp-fig .f-band{fill:none;stroke:var(--muted);stroke-width:1;stroke-dasharray:4 3}
+.refp-fig .f-box{fill:var(--navy)}
+.refp-fig .f-h{fill:var(--accent);font-size:14px;font-weight:600}
+.refp-fig .f-s{fill:var(--muted);font-size:12px}
+.refp-fig .f-n{fill:var(--brass-light);font-family:var(--mono);font-size:11px}
+.refp-fig .f-t{fill:#fff;font-size:15px;font-weight:600}
+.refp-fig .f-q{fill:var(--on-navy-2);font-size:11.5px}
+.refp-fig .f-l{fill:var(--brass-ink);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em}
+.refp-fig :is(.f-in,.f-arr){fill:none;stroke:var(--accent);stroke-width:1.4}
+.refp-fig .f-back{fill:none;stroke:var(--brass-ink);stroke-width:1.4}
+@media print{.ref-rail,.refp-toc{display:none}.refp .ref{display:block}}

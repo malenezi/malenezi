@@ -1020,7 +1020,7 @@ def subscribe(site, lang):
 # Existing pages added to the search index: read from the built HTML, so the index never restates them.
 SEARCH_PAGES = {
     "en": ["about.html", "leadership.html", "projects.html", "speaking.html", "academy.html", "bio.html",
-           "ai-strategy/index.html", "contact.html"],
+           "ai-strategy/index.html", "ai-strategy/institutional-capability/index.html", "contact.html"],
     "ar": ["ar/about/index.html", "ar/ai-strategy/index.html", "leadership_arabic.html", "projects_arabic.html",
            "academy_arabic.html"],
 }
@@ -1150,6 +1150,130 @@ def reference_layout(page_html, lang="en", sections=REFERENCE_SECTIONS, depth=".
     return out.replace("</head>", head, 1).replace("</body>", tail, 1)
 
 
+# --------------------------------------------------------------------------- executive references (under AI Strategy)
+# Long-form references that sit beside the AI Strategy page (owner's ruling, 27 Dec 2026): one Markdown
+# file per reference in _content/_references/<lang>/, written to ai-strategy/<slug>/ with a contents rail.
+REFERENCES = os.path.join(CONTENT, "_references")
+REF_HOME = {"en": "ai-strategy/", "ar": "ar/ai-strategy/"}
+REF_T = {
+    "en": dict(section="AI Strategy", kind="Executive reference", method="Practitioner’s method",
+               resources="Instruments to download", contents="Contents"),
+    "ar": dict(section="استراتيجية الذكاء الاصطناعي", kind="مرجع تنفيذي", method="منهج ممارس",
+               resources="أدوات للتنزيل", contents="المحتويات"),
+}
+
+
+SHOW_PENDING = False     # previews set this to show references whose front matter says 'release: pending'
+
+
+def pending(piece):
+    """A reference stays out of production builds until its release date is set (remove 'release: pending'
+    and put the actual publication date in 'first_published')."""
+    return (piece.get("release") or "").lower() == "pending"
+
+
+def released_references(lang=None):
+    return [r for r in load_references() if (lang is None or r["language"] == lang) and (SHOW_PENDING or not pending(r))]
+
+
+def load_references():
+    refs = []
+    for lang in ("en", "ar"):
+        folder = os.path.join(REFERENCES, lang)
+        if not os.path.isdir(folder):
+            continue
+        for name in sorted(os.listdir(folder)):
+            if name.endswith(".md"):
+                p = parse(os.path.join(folder, name))
+                if p["language"] != lang:
+                    raise ValueError("%s: language header does not match its folder" % name)
+                p["path"] = REF_HOME[lang] + p["slug"] + "/"
+                refs.append(p)
+    return refs
+
+
+def file_size(n):
+    return "%d KB" % round(n / 1024.0) if n < 1024 * 1024 else "%.1f MB" % (n / 1048576.0)
+
+
+def reference_page(site, piece):
+    """One executive reference: reading column, contents rail, downloadable instruments."""
+    from urllib.parse import quote
+    lang, t, rt = piece["language"], L[piece["language"]], REF_T[piece["language"]]
+    page = piece["path"] + "index.html"
+    root = site.rel(page, ROOT)
+    heads = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', piece["html"])
+    if not heads:
+        raise ValueError("%s: a reference needs '##' sections" % piece["slug"])
+    def short(h):
+        return re.sub(r"^\d+\.\s+", "", plain(h))
+    rail = "".join('<li><a href="#%s">%s</a></li>' % (i, esc(short(h))) for i, h in heads)
+    toc = "".join('<li><a href="#%s">%s</a></li>' % (i, esc(plain(h))) for i, h in heads)
+
+    items = []
+    for key in ("pdf", "xlsx"):
+        name = piece.get("resource_" + key)
+        if not name:
+            continue
+        full = os.path.join(ROOT, piece["path"], name)
+        if not os.path.exists(full):
+            raise ValueError("%s: resource file %r is missing" % (piece["slug"], name))
+        items.append('<li><a href="%s%s%s" download>%s</a><p>%s</p><span class="label">%s · %s</span></li>' % (
+            root, piece["path"], quote(name), esc(piece.get("resource_%s_name" % key) or name),
+            esc(piece.get("resource_%s_note" % key) or ""), esc(name), file_size(os.path.getsize(full))))
+    resources = ""
+    if items:
+        resources = '<section class="refp-res" id="instruments" aria-labelledby="instruments-h"><h2 id="instruments-h">%s</h2><ul>%s</ul>%s</section>' % (
+            rt["resources"], "".join(items),
+            '<p class="refp-res__status">%s</p>' % esc(piece["resource_status"]) if piece.get("resource_status") else "")
+
+    held = pending(piece)        # no publication date is shown or recorded until the release date is set
+    by = "%s %s" % (t["first"], fmt_date(piece["first_published"], lang))
+    if piece.get("updated"):
+        by += " · %s %s" % (t["updated"], fmt_date(piece["updated"], lang))
+    by = "" if held else '<p class="byline">%s</p>' % by
+    label_row = '<p class="label-row"><span><a href="%s%s">%s</a></span><span>·</span><span>%s</span><span>·</span><span>%s</span></p>' % (
+        root, REF_HOME[lang], esc(rt["section"]), esc(rt["kind"]), esc(rt["method"]))
+    year = str(piece["first_published"])[:4]
+    foot = ['<p class="notice">%s <a href="%s%s">%s</a></p>' % (t["other_none"], root, REF_HOME[t["switch_lang"]], t["other_alt"])]
+    if not held:
+        foot.append('<p class="cite"><span class="label">%s</span> <span dir="auto">%s (%s). %s. %s</span></p>' % (
+            t["cite"], AUTHOR[lang], year, esc(piece["title"]), SITE + piece["path"]))
+    body = """<div class="refp"><div class="ref"><nav class="ref-rail" aria-label="{contents}"><details open><summary>{contents}</summary><ol>{rail}</ol></details></nav>
+<div class="ref-body">
+<article class="read">
+  <header class="read__head">
+    {label_row}
+    <h1>{title}</h1>
+    <p class="standfirst">{summary}</p>
+    {by}
+  </header>
+  {resources}
+  <details class="refp-toc"><summary>{contents}</summary><ol>{toc}</ol></details>
+  <div class="prose">
+<p>{lede}</p>
+{html}
+  </div>
+  <footer class="read__foot">
+{foot}
+  </footer>
+</article>
+</div></div></div>""".format(contents=rt["contents"], rail=rail, toc=toc, label_row=label_row, title=esc(piece["title"]),
+                             summary=esc(piece.get("summary") or ""), by=by, resources=resources,
+                             lede=esc(piece.get("lede") or ""), html=piece["html"], foot="\n".join(foot))
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": piece["title"],
+           "inLanguage": lang, "datePublished": str(piece["first_published"]),
+           "dateModified": str(piece.get("updated") or piece["first_published"]),
+           "author": {"@type": "Person", "name": "Mamdouh Alenezi", "url": SITE},
+           "mainEntityOfPage": SITE + piece["path"], "description": piece.get("summary") or ""}]
+    if held:
+        del ld[0]["datePublished"], ld[0]["dateModified"]
+    out = shell(site, lang, page, "%s — %s" % (piece["title"], AUTHOR[lang]), piece.get("summary"), body, "read", None, ld, "article")
+    out = out.replace("</head>", '<link rel="stylesheet" href="%sassets/reference-page.css">\n</head>' % root, 1)
+    out = out.replace("</body>", '<script src="%sassets/publication.js" defer></script>\n</body>' % root, 1)
+    site.write(page, out)
+
+
 def feed(site, lang, pieces):
     t = L[lang]
     mine = sorted((p for p in pieces.values() if p["language"] == lang),
@@ -1213,6 +1337,10 @@ def llms(site, pieces, colls):
            "- [Ideas: all essays](%sideas/)" % SITE, "- [Cases](%scases/)" % SITE,
            "- [Research: publications and briefs](%sresearch/)" % SITE, "- [AI Strategy](%sai-strategy/)" % SITE,
            "- [Arabic edition](%sar/)" % SITE, "", "## Collections"]
+    refs = released_references("en")
+    if refs:
+        i = out.index("## Collections")
+        out[i:i] = ["## Executive references"] + ["- [%s](%s%s): %s" % (r["title"], SITE, r["path"], r.get("summary") or "") for r in refs] + [""]
     for c in colls.values():
         out.append("- [%s](%scollections/%s/): %s" % (c["en"]["name"], SITE, c["slug"], c["en"].get("thesis") or ""))
     for head, lang, kinds in (("Cornerstone essays", "en", ("cornerstone",)), ("Leadership cases", "en", ("case",)),
@@ -1247,6 +1375,13 @@ def build(out="_preview", samples=False, person_ld=None):
     catalog.update(pieces)
     for p in pieces.values():
         article(site, p, catalog, colls, pubs)
+    global SHOW_PENDING
+    SHOW_PENDING = SHOW_PENDING or bool(out)      # a preview build shows references that are not yet released
+    for r in load_references():
+        if pending(r) and not SHOW_PENDING:
+            print("held back (release: pending): %s" % r["path"])
+            continue
+        reference_page(site, r)
     for lang in ("en", "ar"):
         for c in colls.values():
             collection(site, c, lang, catalog, pubs)

@@ -182,6 +182,16 @@ def build(B, insights):
             u=html.escape(p["url"]), d=html.escape(p["date"]), s=html.escape(p["source"]),
             t=html.escape(p["title"]), a=arrow) for p in related)
 
+    # ---- executive references that sit beside this page (_content/_references, built by publication.py) ----
+    import publication
+    refs = publication.released_references("en")
+    exec_refs = ""
+    if refs:
+        exec_refs = '<h3 class="ax-related-h">Executive references</h3>\n    <div class="grid grid--3">%s</div>\n    ' % "".join(
+            '<a class="card" href="{u}/"><span class="card__num">Executive reference</span>'
+            '<h3>{t}</h3><span class="card__link">Read {a}</span></a>'.format(
+                u=html.escape(r["slug"]), t=html.escape(r["title"]), a=arrow) for r in refs)
+
     toc = "".join('<li><a href="#%s">%s</a></li>' % (k, l) for k, l in TOC)
     year = UPDATED[:4]
     _u = datetime.strptime(UPDATED, "%Y-%m-%d")
@@ -442,7 +452,7 @@ def build(B, insights):
         <button class="btn btn--ghost btn--sm copy-btn" type="button" data-copy="#ax-cite-text">Copy citation</button>
       </div>
     </div>
-    <h3 class="ax-related-h">Related essays on AI strategy</h3>
+    {exec_refs}<h3 class="ax-related-h">Related essays on AI strategy</h3>
     <div class="grid grid--3">{related}</div>
     <div class="btn-row" style="margin-top:1.6rem">
       <a class="btn btn--ghost" href="../myblog/">All insights {arrow}</a>
@@ -461,7 +471,7 @@ def build(B, insights):
                             "Filter cases"),
            cases=cases, priorities=priorities, scope=scope, saudi=supplement(B, "en"),
            ref_chips=chips("#refList", [("all", "All")] + list(types.items()), "Filter sources by type"),
-           sources=sources, related=related_cards, arrow=arrow, checked=CHECKED, year=year, url=url,
+           sources=sources, related=related_cards, exec_refs=exec_refs, arrow=arrow, checked=CHECKED, year=year, url=url,
            updated=UPDATED, updated_h=updated_h)
 
     article = {

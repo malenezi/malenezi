@@ -14,6 +14,9 @@ Author identifier: https://orcid.org/0000-0001-6852-1206
 - [AI Strategy](https://malenezi.github.io/malenezi/ai-strategy/)
 - [Arabic edition](https://malenezi.github.io/malenezi/ar/)
 
+## Executive references
+- [From Digital Transformation to Institutional Capability](https://malenezi.github.io/malenezi/ai-strategy/institutional-capability/): A practitioner’s method in four stages: Intent, Ownership, Capability, Proof.
+
 ## Collections
 - [Governing AI Agents](https://malenezi.github.io/malenezi/collections/governing-ai-agents/): Capability is not authority. An agent's permission to act should be granted on evidence, scaled to risk, and answerable to a named owner.
 - [Evidence and Verification in AI-Enabled Software Engineering](https://malenezi.github.io/malenezi/collections/evidence-and-verification/): When machines write the code, proving that it works becomes the scarce engineering skill, and the one the profession must teach.
