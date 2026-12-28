@@ -1,0 +1,65 @@
+/* Shared stylesheet for the Executive Resume, CV and Arabic CV.
+   Single column, real text, standard headings: readable by applicant tracking systems. */
+@font-face{font-family:"IBM Plex Sans";font-weight:400;src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026,U+00AE}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;src:url(fonts/ibm-plex-sans-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-024F}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;font-style:italic;src:url(fonts/ibm-plex-sans-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:500;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:400;src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:500;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:400;src:url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:500;src:url(fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:600;src:url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Markazi Text";font-weight:600;src:url(fonts/markazi-text-arabic-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Markazi Text";font-weight:700;src:url(fonts/markazi-text-arabic-700-normal.woff2) format("woff2")}
+
+:root{--navy:#1C355E;--charcoal:#101820;--bronze:#B58A5A;--bronze-text:#8A6436;--slate:#526174;--mist:#DCE2E8;--size:9.6pt}
+@page{size:A4;margin:15mm 16mm 16mm 16mm;
+  @bottom-left{content:var(--running);font:400 7pt "IBM Plex Sans","IBM Plex Sans Arabic";color:#526174}
+  @bottom-right{content:counter(page) " / " counter(pages);font:400 7pt "IBM Plex Mono";color:#526174}}
+*{box-sizing:border-box}
+html{font-size:var(--size)}
+body{margin:0;font-family:"IBM Plex Sans",sans-serif;font-size:1rem;line-height:1.42;color:var(--charcoal);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:inherit;text-decoration:none}
+p{margin:0;orphans:2;widows:2}
+header{border-bottom:1.2pt solid var(--navy);padding-bottom:7pt;margin-bottom:2pt;position:relative}
+header::after{content:"";position:absolute;inset-inline-start:0;bottom:-1.2pt;width:42pt;height:1.2pt;background:var(--bronze)}
+h1{margin:0;font-size:2.25rem;line-height:1.1;font-weight:600;color:var(--navy);letter-spacing:-.01em}
+.role{font-size:1.18rem;font-weight:500;color:var(--charcoal);margin-top:3pt}
+.contact{margin-top:4pt;color:var(--slate);font-size:.95rem}
+.contact .sep{color:var(--bronze);padding:0 4pt}
+h2{margin:11pt 0 5pt;padding-bottom:2.5pt;border-bottom:.6pt solid var(--mist);font-size:.9rem;font-weight:600;color:var(--navy);text-transform:uppercase;letter-spacing:.07em;break-after:avoid}
+.entry{margin-top:7pt;break-inside:auto}
+.entry:first-of-type{margin-top:0}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:10pt;break-after:avoid}
+h3{margin:0;font-size:1.06rem;font-weight:600;color:var(--charcoal)}
+.date{flex:none;font-family:"IBM Plex Mono",monospace;font-size:.86rem;color:var(--bronze-text);white-space:nowrap}
+.org{font-weight:500;color:var(--navy);break-after:avoid}
+.ctx{color:var(--slate);margin-top:1pt}
+ul{margin:2.5pt 0 0;padding-inline-start:11pt}
+li{margin:0 0 1.6pt;padding-inline-start:1pt;break-inside:avoid}
+li::marker{color:var(--bronze);font-size:.9em}
+li b,.kv b{font-weight:600}
+.kv{margin-top:2.6pt}
+.kv b{color:var(--navy)}
+.row{display:flex;gap:10pt;margin-top:2pt;break-inside:avoid}
+.row .date{width:54pt;text-align:start}
+.row.mid .date{width:62pt}
+.keep{break-inside:avoid}
+.note{color:var(--slate)}
+.pubs{list-style:decimal;padding-inline-start:21pt}
+.pubs li{margin-bottom:2.6pt}
+.pubs li::marker{color:var(--slate);font-family:"IBM Plex Mono";font-size:.85em}
+.pubs a,.plain a{color:var(--navy)}
+h4{margin:6pt 0 2pt;font-size:1rem;font-weight:600;color:var(--charcoal);break-after:avoid}
+i{font-style:italic}
+
+/* Arabic */
+html[dir=rtl] body{font-family:"IBM Plex Sans Arabic","IBM Plex Sans",sans-serif;line-height:1.62}
+html[dir=rtl] h1{font-family:"Markazi Text",serif;font-weight:700;font-size:3rem;letter-spacing:0;line-height:1}
+html[dir=rtl] h2{font-family:"Markazi Text",serif;font-weight:700;font-size:1.5rem;letter-spacing:0;text-transform:none;line-height:1.2;margin-top:9pt}
+html[dir=rtl] h3{font-size:1.08rem}
+html[dir=rtl] .date{font-family:"IBM Plex Sans Arabic","IBM Plex Mono";font-size:.9rem}
+html[dir=rtl] .row .date{width:74pt}
+html[dir=rtl] li{margin-bottom:1pt}
+.ltr{direction:ltr;unicode-bidi:isolate}
