@@ -36,4 +36,6 @@ exclude:
   - data/research-classification.json
   - data/research-records.json
   - data/research-abstracts.json
+  - data/pillars.json
+  - data/source-registry.json
   - requirements.txt

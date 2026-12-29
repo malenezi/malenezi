@@ -1,0 +1,107 @@
+{
+ "note": "The five editorial pillars of Website Roadmap 2027, Version 3. A pillar is an editorial program that sits above the six collections; it changes no collection. Texts are written natively in each language, not translated; approved by the owner on 29 Dec 2026. The section is built when data/site.json has \"live\": {\"pillars\": true}.",
+ "en": {
+  "title": "Research agenda",
+  "lede": "Five lines of inquiry run through the work on this site. Each draws on the collections below, and each will carry its own reports, references and tools as they are completed."
+ },
+ "ar": {
+  "title": "الأجندة البحثية",
+  "lede": "خمسة مسارات بحثية تنتظم ما يُنشر في هذا الموقع. يستند كلٌّ منها إلى المجموعات الفكرية أدناه، وتُضاف إليه تقاريره ومراجعه وأدواته كلما اكتمل منها شيء."
+ },
+ "pillars": [
+  {
+   "slug": "future-of-higher-education",
+   "collections": [
+    "higher-education-and-the-future-of-work"
+   ],
+   "en": {
+    "name": "The Future of Higher Education",
+    "question": "What will a university be in 2035 and 2050, and what must change first?",
+    "summary": "How artificial intelligence, demographic change, the labor market and the economics of education reshape the university as an institution: its academic model, its credentials, its governance and its finances.",
+    "coming": "The University Futures Observatory and an annual University Futures Report."
+   },
+   "ar": {
+    "name": "مستقبل التعليم العالي",
+    "question": "كيف ستكون الجامعة في 2035 و2050، وما الذي ينبغي أن يتغيّر أولاً؟",
+    "summary": "كيف يعيد الذكاء الاصطناعي والتحولات السكانية وسوق العمل واقتصاديات التعليم تشكيل الجامعة بوصفها مؤسسة: نموذجها الأكاديمي، وشهاداتها، وحوكمتها، ومواردها.",
+    "coming": "مرصد مستقبل الجامعات، وتقرير سنوي عن مستقبل الجامعات."
+   }
+  },
+  {
+   "slug": "enterprise-ai-and-transformation",
+   "collections": [
+    "ai-adoption-to-institutional-value",
+    "governing-ai-agents",
+    "institutional-memory-and-ai-sovereignty"
+   ],
+   "en": {
+    "name": "Enterprise AI and Transformation",
+    "question": "How does AI adoption become measurable institutional value?",
+    "summary": "Who owns AI inside the enterprise, how it is funded, governed and held to account, and what evidence shows that it has improved how the institution performs.",
+    "coming": "An executive reference on enterprise AI strategy and transformation."
+   },
+   "ar": {
+    "name": "الذكاء الاصطناعي والتحوّل في المؤسسات",
+    "question": "كيف يتحوّل تبنّي الذكاء الاصطناعي إلى قيمة مؤسسية تُقاس؟",
+    "summary": "من يملك قرار الذكاء الاصطناعي داخل المؤسسة، وكيف يُموَّل ويُحكَم ويُساءَل عنه، وما الدليل على أنه حسّن أداءها.",
+    "coming": "مرجع تنفيذي في استراتيجية الذكاء الاصطناعي في المؤسسات وتحوّلها."
+   }
+  },
+  {
+   "slug": "national-data-and-ai-capabilities",
+   "collections": [
+    "institutional-and-national-capabilities"
+   ],
+   "en": {
+    "name": "National Data and AI Capabilities",
+    "question": "How does a country move from training programs to a capability system?",
+    "summary": "Competencies, talent pipelines, professional credentials and the institutions behind them, judged by what people can do at work and what the economy gains.",
+    "coming": "Work on measuring national AI capability beyond training numbers and certificates."
+   },
+   "ar": {
+    "name": "القدرات الوطنية في البيانات والذكاء الاصطناعي",
+    "question": "كيف تنتقل الدولة من برامج التدريب إلى منظومةٍ تبني القدرات؟",
+    "summary": "الجدارات ومسارات المواهب والشهادات المهنية والمؤسسات القائمة عليها، ومعيار الحكم فيها ما يُتقنه الناس في أعمالهم وما يجنيه الاقتصاد.",
+    "coming": "دراسات في قياس القدرة الوطنية في الذكاء الاصطناعي بما يتجاوز أعداد المتدربين والشهادات."
+   }
+  },
+  {
+   "slug": "future-of-work-and-jobs",
+   "collections": [
+    "higher-education-and-the-future-of-work",
+    "evidence-and-verification"
+   ],
+   "en": {
+    "name": "Future of Work and Jobs",
+    "question": "How does AI change tasks, roles and organizations, beyond the question of which jobs disappear?",
+    "summary": "Tasks, roles, skills and the organization of work when people and AI agents work side by side.",
+    "coming": "Occupation transformation profiles and a series on the skills that gain value."
+   },
+   "ar": {
+    "name": "مستقبل العمل والوظائف",
+    "question": "ماذا يغيّر الذكاء الاصطناعي في المهام والأدوار وبنية المؤسسات، بعيداً عن سؤال: أيّ الوظائف ستختفي؟",
+    "summary": "المهام والأدوار والمهارات وتنظيم العمل حين يعمل الإنسان ووكلاء الذكاء الاصطناعي جنباً إلى جنب.",
+    "coming": "ملفات عن تحوّل المهن، وسلسلة عن المهارات التي تزداد قيمتها."
+   }
+  },
+  {
+   "slug": "technology-leadership-and-institutional-transformation",
+   "collections": [
+    "institutional-and-national-capabilities"
+   ],
+   "cases": true,
+   "en": {
+    "name": "Technology Leadership and Institutional Transformation",
+    "question": "What does it take to turn strategic ambition into institutional capability?",
+    "summary": "The executive's part: governance, architecture, operating models, and the evidence that an institution can do, and keep doing, what it set out to do.",
+    "coming": "A diagnostic built on the four-stage method: Intent, Ownership, Capability, Proof."
+   },
+   "ar": {
+    "name": "القيادة التقنية والتحوّل المؤسسي",
+    "question": "ما الذي يلزم ليصير الطموح الاستراتيجي قدرةً مؤسسية؟",
+    "summary": "نصيب القائد التنفيذي: الحوكمة والبنية المؤسسية ونماذج التشغيل، والبرهان على أن المؤسسة قادرة على ما عزمت عليه، وماضية فيه.",
+    "coming": "أداة تشخيصية مبنية على منهج المراحل الأربع: المقصد، الملكية، القدرة، البرهان."
+   }
+  }
+ ]
+}

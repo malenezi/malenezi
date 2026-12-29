@@ -1,0 +1,282 @@
+{
+ "note": "Source registry for the five pillars (Website Operational Plan 2027, D05). A working file: no page reads it and Jekyll does not publish it. One entry per source. 'last_verified' is the date the source was last opened and checked; null means listed but not yet checked, and such a source must not be cited. 'reliability' follows the roadmap's source hierarchy: official-statistics, peer-reviewed, international-organization (which includes recognized research institutes), institutional-case, industry-report, expert-commentary. 'domain' names the pillar or pillars a source serves.",
+ "fields": {
+  "id": "short stable identifier",
+  "source": "publishing organization",
+  "title": "dataset, report or publication",
+  "url": "address checked (required once verified)",
+  "domain": "pillar slugs from data/pillars.json",
+  "publication_type": "report | dataset | survey | research-paper | official-statistics | standard | policy-document",
+  "frequency": "continuous | monthly | quarterly | annual | biennial | occasional | one-off",
+  "reliability": "class in the source hierarchy",
+  "geographic_scope": "global, regional, national or other",
+  "indicators": "data points worth monitoring",
+  "last_verified": "YYYY-MM-DD or null",
+  "notes": "sample, method, caveats, what was and was not read"
+ },
+ "sources": [
+  {
+   "id": "unesco-iesalc-he-trends-2026",
+   "source": "UNESCO IESALC",
+   "title": "Higher education global trends report (2026), as summarized by the Higher Education Policy Observatory",
+   "url": "https://hepo.iesalc.unesco.org/pc/page/content/202606_HEPO_New/",
+   "domain": [
+    "future-of-higher-education"
+   ],
+   "publication_type": "report",
+   "frequency": "occasional",
+   "reliability": "international-organization",
+   "geographic_scope": "Global, 146 countries",
+   "indicators": [
+    "Global tertiary enrollment",
+    "Gross graduation ratio",
+    "Public funding of higher education as a share of GDP",
+    "Share of universities with a formal AI policy"
+   ],
+   "last_verified": "2026-12-28",
+   "notes": "First edition, launched May 2026. Checked on the observatory's summary page; the full report is at https://unesdoc.unesco.org/ark:/48223/pf0000398121 and has not been read in full."
+  },
+  {
+   "id": "oecd-eag-2026-a1",
+   "source": "OECD",
+   "title": "Education at a Glance 2026: OECD Indicators, Chapter A1",
+   "url": "https://www.oecd.org/en/publications/2026/09/education-at-a-glance-2026_3bce4131/full-report/to-what-level-have-adults-studied_b5466dac.html",
+   "domain": [
+    "future-of-higher-education",
+    "national-data-and-ai-capabilities"
+   ],
+   "publication_type": "official-statistics",
+   "frequency": "annual",
+   "reliability": "official-statistics",
+   "geographic_scope": "OECD and partner countries",
+   "indicators": [
+    "Tertiary attainment, ages 25 to 64 and 25 to 34",
+    "Share of low-skilled adults holding a tertiary qualification (PIAAC 2023)"
+   ],
+   "last_verified": "2026-12-28",
+   "notes": "Published September 29, 2026. Chapter A1 only was checked."
+  },
+  {
+   "id": "hepi-student-genai-2026",
+   "source": "Higher Education Policy Institute",
+   "title": "Student Generative Artificial Intelligence Survey 2026 (HEPI Report 199)",
+   "url": "https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/",
+   "domain": [
+    "future-of-higher-education"
+   ],
+   "publication_type": "survey",
+   "frequency": "annual",
+   "reliability": "industry-report",
+   "geographic_scope": "United Kingdom",
+   "indicators": [
+    "Share of undergraduates using AI",
+    "Share using generative AI for assessed work",
+    "Share who feel encouraged by their institution to use AI"
+   ],
+   "last_verified": "2026-12-29",
+   "notes": "1,054 full-time UK undergraduates; fieldwork by Savanta, December 2025; sponsored by Kortext. Checked on the report page, not the PDF. The page gives both 36% and 37% for students who feel encouraged."
+  },
+  {
+   "id": "stanford-del-canaries-2026",
+   "source": "Stanford Digital Economy Lab",
+   "title": "Canaries in the Coal Mine? Six Facts About the Recent Employment Effects of Artificial Intelligence (revised, August 2026)",
+   "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+   "domain": [
+    "future-of-work-and-jobs",
+    "future-of-higher-education"
+   ],
+   "publication_type": "research-paper",
+   "frequency": "occasional",
+   "reliability": "international-organization",
+   "geographic_scope": "United States",
+   "indicators": [
+    "Employment of workers aged 22 to 25 in AI-exposed occupations",
+    "Gap between most and least exposed occupations"
+   ],
+   "last_verified": "2026-12-28",
+   "notes": "Working paper from a university research lab on ADP payroll data; not peer-reviewed, so classed with recognized research institutes. Checked on the lab's announcement page, not the paper. Authors state the findings are descriptive, not causal."
+  },
+  {
+   "id": "wef-future-of-jobs-2025",
+   "source": "World Economic Forum",
+   "title": "The Future of Jobs Report 2025, Chapter 3: Skills outlook",
+   "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/",
+   "domain": [
+    "future-of-work-and-jobs",
+    "future-of-higher-education",
+    "national-data-and-ai-capabilities"
+   ],
+   "publication_type": "survey",
+   "frequency": "biennial",
+   "reliability": "international-organization",
+   "geographic_scope": "Global",
+   "indicators": [
+    "Share of workers' core skills expected to change by 2030",
+    "Core skills ranking"
+   ],
+   "last_verified": "2026-12-25",
+   "notes": "Employer survey. Chapter 3 only was checked; survey size and publication date are not stated on that page."
+  },
+  {
+   "id": "mckinsey-state-of-ai-2026",
+   "source": "McKinsey & Company",
+   "title": "The State of AI in 2026: On the Road to ROI",
+   "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+   "domain": [
+    "enterprise-ai-and-transformation"
+   ],
+   "publication_type": "survey",
+   "frequency": "annual",
+   "reliability": "industry-report",
+   "geographic_scope": "Global, 97 countries",
+   "indicators": [
+    "Share reporting AI scaling across the enterprise",
+    "Share reporting positive EBIT contribution from AI",
+    "Share reporting individual productivity gains",
+    "Share constrained by AI operating costs"
+   ],
+   "last_verified": "2026-12-28",
+   "notes": "Online survey, 1,719 participants, fielded May 4 to June 8, 2026, weighted by GDP. Self-reported. Publisher sells AI services."
+  },
+  {
+   "id": "ibm-ibv-caio-2025",
+   "source": "IBM Institute for Business Value, Dubai Future Foundation, Oxford Economics",
+   "title": "Solving the AI ROI Puzzle: How Chief AI Officers Cut Through Complexity to Create New Paths to Value",
+   "url": "https://www.ibm.com/downloads/documents/us-en/1379d32d7fdaec18",
+   "domain": [
+    "enterprise-ai-and-transformation",
+    "technology-leadership-and-institutional-transformation"
+   ],
+   "publication_type": "survey",
+   "frequency": "one-off",
+   "reliability": "industry-report",
+   "geographic_scope": "Global, 22 countries",
+   "indicators": [
+    "Share of organizations with a chief AI officer",
+    "Reported AI return by operating model",
+    "Share of AI initiatives delivering expected return"
+   ],
+   "last_verified": "2026-12-19",
+   "notes": "624 respondents, fielded Q1 2025, published July 2025. Self-reported; operating models are not defined in the report. Publisher sells AI services."
+  },
+  {
+   "id": "ibm-think-caio-2026",
+   "source": "IBM",
+   "title": "The rise and ROI of the chief AI officer (IBM Think article)",
+   "url": "https://www.ibm.com/think/news/rise-chief-ai-officer",
+   "domain": [
+    "enterprise-ai-and-transformation"
+   ],
+   "publication_type": "report",
+   "frequency": "one-off",
+   "reliability": "expert-commentary",
+   "geographic_scope": "Global",
+   "indicators": [
+    "Share of organizations with a chief AI officer, 2026"
+   ],
+   "last_verified": "2026-12-27",
+   "notes": "Article of April 27, 2026, citing an IBM Institute for Business Value study; sample and method are not stated. Use for the 76% figure only, with that caveat."
+  },
+  {
+   "id": "unesco-uis",
+   "source": "UNESCO Institute for Statistics",
+   "title": "Education statistics database",
+   "url": null,
+   "domain": [
+    "future-of-higher-education",
+    "national-data-and-ai-capabilities"
+   ],
+   "publication_type": "dataset",
+   "frequency": "annual",
+   "reliability": "official-statistics",
+   "geographic_scope": "Global",
+   "indicators": [],
+   "last_verified": null,
+   "notes": "Named in Roadmap Version 3 as a likely source. Not yet opened and checked; the frequency and type recorded here are provisional until it is."
+  },
+  {
+   "id": "stanford-hai-ai-index",
+   "source": "Stanford Institute for Human-Centered AI",
+   "title": "AI Index Report",
+   "url": null,
+   "domain": [
+    "enterprise-ai-and-transformation",
+    "national-data-and-ai-capabilities"
+   ],
+   "publication_type": "report",
+   "frequency": "annual",
+   "reliability": "international-organization",
+   "geographic_scope": "Global",
+   "indicators": [],
+   "last_verified": null,
+   "notes": "Named in Roadmap Version 3 as a likely source. Not yet opened and checked; the frequency and type recorded here are provisional until it is."
+  },
+  {
+   "id": "ilo",
+   "source": "International Labour Organization",
+   "title": "Research on occupational exposure to generative AI",
+   "url": null,
+   "domain": [
+    "future-of-work-and-jobs"
+   ],
+   "publication_type": "research-paper",
+   "frequency": "occasional",
+   "reliability": "international-organization",
+   "geographic_scope": "Global",
+   "indicators": [],
+   "last_verified": null,
+   "notes": "Named in Roadmap Version 3 as a likely source. Not yet opened and checked; the frequency and type recorded here are provisional until it is."
+  },
+  {
+   "id": "world-bank",
+   "source": "World Bank",
+   "title": "Human capital and education finance indicators; GovTech Maturity Index",
+   "url": null,
+   "domain": [
+    "future-of-higher-education",
+    "national-data-and-ai-capabilities",
+    "technology-leadership-and-institutional-transformation"
+   ],
+   "publication_type": "dataset",
+   "frequency": "annual",
+   "reliability": "international-organization",
+   "geographic_scope": "Global",
+   "indicators": [],
+   "last_verified": null,
+   "notes": "Named in Roadmap Version 3 as a likely source. Not yet opened and checked; the frequency and type recorded here are provisional until it is."
+  },
+  {
+   "id": "un-egov-survey",
+   "source": "United Nations",
+   "title": "E-Government Survey",
+   "url": null,
+   "domain": [
+    "technology-leadership-and-institutional-transformation"
+   ],
+   "publication_type": "report",
+   "frequency": "biennial",
+   "reliability": "international-organization",
+   "geographic_scope": "Global",
+   "indicators": [],
+   "last_verified": null,
+   "notes": "Named in Roadmap Version 3 as a likely source. Not yet opened and checked; the frequency and type recorded here are provisional until it is."
+  },
+  {
+   "id": "gastat",
+   "source": "General Authority for Statistics, Saudi Arabia",
+   "title": "Labor market and education statistics",
+   "url": null,
+   "domain": [
+    "national-data-and-ai-capabilities",
+    "future-of-work-and-jobs"
+   ],
+   "publication_type": "official-statistics",
+   "frequency": "quarterly",
+   "reliability": "official-statistics",
+   "geographic_scope": "Saudi Arabia",
+   "indicators": [],
+   "last_verified": null,
+   "notes": "Named in Roadmap Version 3 as a likely source. Not yet opened and checked; the frequency and type recorded here are provisional until it is."
+  }
+ ]
+}

@@ -96,7 +96,8 @@ def clip(text, limit):
     return cut + "…"
 CONTENT = os.path.join(ROOT, "_content")
 # Sections that exist in code but are not public yet. Set in data/site.json under "live".
-LIVE = {"cases": False, "subscribe": False}
+LIVE = {"cases": False, "subscribe": False, "pillars": False}
+import agenda   # the 2027 pillar layer, the evidence card and the working registries (additive; see _build/agenda.py)
 # The Cases pages list the cases in this order (Case 1 to Case 5); a case not named here follows them.
 CASE_ORDER = ["case-university-enterprise-digital-architecture", "case-institutional-quality-strategy-measurement",
               "case-enterprise-technology-governance-ai-readiness", "case-national-ai-academy-capability-development",
@@ -118,7 +119,8 @@ L = {
         q_external="on", q_other="",
         switch="العربية", switch_lang="ar", switch_label="العربية: النسخة العربية",
         types={"essay": "Essay", "cornerstone": "Cornerstone", "perspective": "Perspective",
-               "executive-seat": "Executive seat", "brief": "Research brief", "case": "Case"},
+               "executive-seat": "Executive seat", "brief": "Research brief", "case": "Case",
+               "foresight": "Foresight", "data-insight": "Data insight"},
         evidence={"peer-reviewed": "Peer-reviewed", "working-paper": "Working paper",
                   "practitioner-analysis": "Practitioner analysis", "opinion": "Opinion",
                   "case": "Case from experience"},
@@ -130,7 +132,7 @@ L = {
         ideas="Ideas", ideas_lede="Essays, perspectives and research briefs, organized around a few ideas.",
         collections="Collections", cornerstone="Start with", path="Reading path", in_other="In Arabic",
         pubs="Research", empty="Pieces in this collection are being prepared.", essays="Essays",
-        cornerstones="Cornerstones", perspectives="Perspectives", contact="Contact", feed="Feed",
+        cornerstones="Cornerstones", perspectives="Perspectives", foresight="Foresight and data insights", contact="Contact", feed="Feed",
         peer="Peer-reviewed", working="Working paper", home_label="Home",
         h_collections="Collections", h_featured="Featured collection", h_start="Start with", h_selected="Selected writing",
         h_research="Research", h_research_lede="A research record in software engineering, now centered on AI-native and agentic software engineering.",
@@ -164,7 +166,8 @@ L = {
         q_external="في", q_other="بالإنجليزية",
         switch="English", switch_lang="en", switch_label="English edition",
         types={"essay": "مقال", "cornerstone": "مقال مرجعي", "perspective": "رؤى وتأملات",
-               "executive-seat": "من مقعد القيادة", "brief": "موجز بحثي", "case": "حالة"},
+               "executive-seat": "من مقعد القيادة", "brief": "موجز بحثي", "case": "حالة",
+               "foresight": "استشراف", "data-insight": "قراءة في البيانات"},
         evidence={"peer-reviewed": "بحث محكّم", "working-paper": "ورقة عمل",
                   "practitioner-analysis": "تحليل ممارس", "opinion": "رأي", "case": "حالة من التجربة"},
         first="نُشر أول مرة", venue_on="في", updated="حُدّث", research="الأبحاث التي يستند إليها المقال",
@@ -176,7 +179,7 @@ L = {
         ideas_meta="مقالات ورؤى وموجزات بحثية لممدوح العنزي في حوكمة الذكاء الاصطناعي والقيادة التقنية وبناء القدرات المؤسسية، مرتّبة في مجموعات فكرية.",   # search description only; the page shows ideas_lede
         collections="المجموعات الفكرية", cornerstone="ابدأ من هنا", path="مسار القراءة", in_other="بالإنجليزية",
         pubs="الأبحاث", empty="موادّ هذه المجموعة قيد الإعداد.", essays="مقالات",
-        cornerstones="مقالات مرجعية", perspectives="رؤى وتأملات", contact="تواصل", feed="الخلاصة",
+        cornerstones="مقالات مرجعية", perspectives="رؤى وتأملات", foresight="استشراف وقراءات في البيانات", contact="تواصل", feed="الخلاصة",
         peer="بحث محكّم", working="ورقة عمل", home_label="الرئيسية",
         h_collections="المجموعات الفكرية", h_featured="المجموعة المختارة", h_start="ابدأ بمقال", h_selected="مختارات",
         h_research="الأبحاث", h_research_lede="سجلّ بحثي في هندسة البرمجيات، يتركّز اليوم على هندسة البرمجيات في عصر الذكاء الاصطناعي والوكلاء.",
@@ -225,18 +228,20 @@ def parse(path):
     for k in ("title", "slug", "language", "type", "first_published"):
         if not meta.get(k):
             raise ValueError("%s: header needs '%s'" % (path, k))
-    for k in ("research", "merged_from"):
+    for k in ("research", "merged_from", "pillars"):
         meta[k] = meta.get(k) or []
     md = markdown.Markdown(extensions=["extra", "sane_lists", "smarty", "toc"], output_format="html5")
-    meta["html"] = md.convert(m.group(2))
+    meta["html"] = md.convert(agenda.evidence_cards(m.group(2), meta["language"]))
     meta["words"] = len(re.sub(r"<[^>]+>", " ", meta["html"]).split())
     meta["path"] = ("ar/" if meta["language"] == "ar" else "") + "ideas/%s/" % meta["slug"]
     return meta
 
 
-def load_pieces(samples=False):
+def load_pieces(samples=False, drafts=False):
     pieces = {}
     folders = [(lang, os.path.join(CONTENT, lang)) for lang in ("en", "ar")]
+    if drafts:      # manuscripts awaiting approval; a preview build can show them, a published build never reads them
+        folders += [(lang, os.path.join(CONTENT, "_drafts", lang)) for lang in ("en", "ar")]
     if samples:
         folders += [(lang, os.path.join(CONTENT, "_samples", lang)) for lang in ("en", "ar")]
     for lang, folder in folders:
@@ -563,8 +568,10 @@ def ideas_index(site, lang, pieces, colls):
     rows = "".join('<li class="entry"><a href="%s%scollections/%s/"><b>%s</b></a><p>%s</p></li>' % (
         pub, t["home"], c["slug"], esc(c[lang]["name"]), esc(c[lang]["thesis"])) for c in colls.values())
     parts = ['<section><h2 class="label">%s</h2><ol class="entries entries--path">%s</ol></section>' % (t["collections"], rows)]
+    if LIVE["pillars"]:      # the five pillars sit above the six collections; off until the owner approves the texts
+        parts.insert(0, agenda.research_agenda(lang, colls, pub, t["home"], bool(CASES.get(lang))))
     groups = [(t["cornerstones"], ("cornerstone",)), (t["essays"], ("essay", "executive-seat", "brief", "case")),
-              (t["perspectives"], ("perspective",))]
+              (t["foresight"], ("foresight", "data-insight")), (t["perspectives"], ("perspective",))]
     for name, kinds in groups:
         items = [p for p in mine if p["type"] in kinds]
         if items:
@@ -1350,6 +1357,7 @@ def check(pieces, colls):
                 raise ValueError("%s/%s: counterpart %r does not exist" % (lang, slug, cs))
             if other.get("counterpart_slug") != slug:
                 raise ValueError("%s/%s: counterpart %r does not point back" % (lang, slug, cs))
+    agenda.check(pieces, colls)
 
 
 def llms(site, pieces, colls):
@@ -1379,7 +1387,8 @@ def llms(site, pieces, colls):
         out.append("- [%s](%scollections/%s/): %s" % (c["en"]["name"], SITE, c["slug"], c["en"].get("thesis") or ""))
     for head, lang, kinds in (("Cornerstone essays", "en", ("cornerstone",)), ("Leadership cases", "en", ("case",)),
                               ("Essays and perspectives", "en", ("essay", "perspective", "executive-seat")), ("Research briefs", "en", ("brief",)),
-                              ("Arabic essays, cases and briefs", "ar", ("cornerstone", "essay", "perspective", "executive-seat", "case", "brief"))):
+                              ("Foresight and data insights", "en", ("foresight", "data-insight")),
+                              ("Arabic essays, cases and briefs", "ar", ("cornerstone", "essay", "perspective", "executive-seat", "case", "brief", "foresight", "data-insight"))):
         rows = group(lang, kinds)
         if rows:
             out += ["", "## " + head] + [line(p) for p in rows]
@@ -1402,12 +1411,14 @@ def llms(site, pieces, colls):
 
 def build(out="_preview", samples=False, person_ld=None):
     site = Site(out)
-    pieces = load_pieces(samples)
+    pieces = load_pieces(samples, drafts=bool(out) and "--drafts" in sys.argv)
     colls = {c["slug"]: c for c in load_json("collections.json")["collections"]}
     pubs = load_json("publications.json")
     cfg = load_json("site.json")
     PERSON.update(person_ld or {})
     LIVE.update(cfg.get("live") or {})
+    if "--pillars" in sys.argv:          # preview the Research Agenda before it is switched on in data/site.json
+        LIVE["pillars"] = True
     themes = load_json("research-themes.json")
     check(pieces, colls)
     for lang in ("en", "ar"):

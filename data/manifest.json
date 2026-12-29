@@ -2,6 +2,7 @@
  "generated": "2026-12-20",
  "base_url": "https://malenezi.github.io/malenezi",
  "note": "First-release selection approved by the owner on 20 Dec 2026, subject to his review of the texts before publication. Collection names approved 20 Dec 2026.",
+ "note_pillars": "Pillar tags added 29 Dec 2026 (Website Operational Plan 2027, D02) and approved by the owner the same day; see _docs/PILLAR-TAGS.md. Tags are metadata: they change no collection and no page.",
  "items": [
   {
    "id": "N1",
@@ -22,7 +23,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation"
+   ]
   },
   {
    "id": "N2",
@@ -43,7 +47,11 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "national-data-and-ai-capabilities",
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "N3",
@@ -65,7 +73,8 @@
    "counterpart_slug": "brief-ai-native-software-engineering-review",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": []
   },
   {
    "id": "0",
@@ -86,7 +95,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "1",
@@ -107,7 +119,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "2",
@@ -128,7 +141,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "3",
@@ -149,7 +165,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "4",
@@ -170,7 +189,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "5",
@@ -191,7 +213,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "6",
@@ -212,7 +235,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "7",
@@ -233,7 +259,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "8",
@@ -254,7 +283,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "9",
@@ -275,7 +307,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "10",
@@ -296,7 +331,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-higher-education"
+   ]
   },
   {
    "id": "11",
@@ -317,7 +355,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "12",
@@ -338,7 +377,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "13",
@@ -359,7 +399,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "14",
@@ -380,7 +423,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-higher-education"
+   ]
   },
   {
    "id": "15",
@@ -401,7 +447,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "16",
@@ -422,7 +471,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "17",
@@ -443,7 +495,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "18",
@@ -464,7 +517,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "19",
@@ -485,7 +541,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "20",
@@ -506,7 +565,11 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "national-data-and-ai-capabilities",
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "21",
@@ -527,7 +590,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "22",
@@ -548,7 +614,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "23",
@@ -569,7 +638,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "24",
@@ -590,7 +662,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "25",
@@ -611,7 +684,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "26",
@@ -632,7 +708,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "27",
@@ -653,7 +732,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "28",
@@ -674,7 +756,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "29",
@@ -695,7 +778,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "30",
@@ -716,7 +800,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "31",
@@ -737,7 +824,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "32",
@@ -758,7 +846,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "33",
@@ -779,7 +870,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "34",
@@ -800,7 +894,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "35",
@@ -821,7 +918,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "36",
@@ -842,7 +940,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "37",
@@ -863,7 +962,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "38",
@@ -884,7 +986,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "39",
@@ -905,7 +1010,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "40",
@@ -926,7 +1034,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "41",
@@ -947,7 +1058,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "42",
@@ -968,7 +1082,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-higher-education"
+   ]
   },
   {
    "id": "43",
@@ -989,7 +1106,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "44",
@@ -1010,7 +1130,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "45",
@@ -1031,7 +1152,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "46",
@@ -1052,7 +1176,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "47",
@@ -1073,7 +1200,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "48",
@@ -1094,7 +1222,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "49",
@@ -1115,7 +1246,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "50",
@@ -1136,7 +1270,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "51",
@@ -1157,7 +1292,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "52",
@@ -1178,7 +1316,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "53",
@@ -1199,7 +1338,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "54",
@@ -1220,7 +1360,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "55",
@@ -1241,7 +1382,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "56",
@@ -1262,7 +1404,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "57",
@@ -1283,7 +1426,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "58",
@@ -1304,7 +1448,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "59",
@@ -1325,7 +1470,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "60",
@@ -1346,7 +1492,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "61",
@@ -1367,7 +1516,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "62",
@@ -1388,7 +1538,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "63",
@@ -1409,7 +1560,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "64",
@@ -1430,7 +1582,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "65",
@@ -1451,7 +1604,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "66",
@@ -1472,7 +1626,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "67",
@@ -1493,7 +1648,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "68",
@@ -1514,7 +1670,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "69",
@@ -1535,7 +1694,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "70",
@@ -1556,7 +1716,11 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-higher-education",
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "71",
@@ -1577,7 +1741,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-higher-education"
+   ]
   },
   {
    "id": "72",
@@ -1598,7 +1765,11 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-higher-education",
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "73",
@@ -1619,7 +1790,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "74",
@@ -1640,7 +1812,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "75",
@@ -1661,7 +1834,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "76",
@@ -1682,7 +1856,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "77",
@@ -1703,7 +1878,11 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-higher-education",
+    "technology-leadership-and-institutional-transformation"
+   ]
   },
   {
    "id": "78",
@@ -1724,7 +1903,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "79",
@@ -1745,7 +1925,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "80",
@@ -1766,7 +1947,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "81",
@@ -1787,7 +1969,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "82",
@@ -1808,7 +1991,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation"
+   ]
   },
   {
    "id": "83",
@@ -1829,7 +2015,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "84",
@@ -1850,7 +2037,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "85",
@@ -1871,7 +2059,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "86",
@@ -1892,7 +2083,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "87",
@@ -1913,7 +2105,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "88",
@@ -1934,7 +2127,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "89",
@@ -1955,7 +2149,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "90",
@@ -1976,7 +2171,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "91",
@@ -1997,7 +2193,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "92",
@@ -2018,7 +2215,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "93",
@@ -2039,7 +2237,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "94",
@@ -2060,7 +2259,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "95",
@@ -2081,7 +2281,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "96",
@@ -2102,7 +2303,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "97",
@@ -2123,7 +2325,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "98",
@@ -2144,7 +2347,8 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": []
   },
   {
    "id": "99",
@@ -2165,7 +2369,11 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "national-data-and-ai-capabilities",
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "100",
@@ -2186,7 +2394,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "101",
@@ -2207,7 +2418,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "102",
@@ -2228,7 +2442,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "103",
@@ -2249,7 +2466,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "104",
@@ -2270,7 +2490,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "105",
@@ -2291,7 +2514,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "106",
@@ -2312,7 +2538,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "N4",
@@ -2334,7 +2563,10 @@
    "counterpart_slug": "brief-devops-adoption-saudi-software-teams",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "N5",
@@ -2356,7 +2588,8 @@
    "counterpart_slug": "brief-specification-governance-ai-native-engineering",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": []
   },
   {
    "id": "N6",
@@ -2378,7 +2611,10 @@
    "counterpart_slug": "brief-swebok-v4-software-engineering-programs",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "future-of-higher-education"
+   ]
   },
   {
    "id": "N7",
@@ -2400,7 +2636,10 @@
    "counterpart_slug": "training-economy-to-capability-economy",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "N8",
@@ -2422,7 +2661,10 @@
    "counterpart_slug": "training-economy-to-capability-economy",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "N9",
@@ -2444,7 +2686,11 @@
    "counterpart_slug": "case-university-enterprise-digital-architecture",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation",
+    "future-of-higher-education"
+   ]
   },
   {
    "id": "N10",
@@ -2466,7 +2712,11 @@
    "counterpart_slug": "case-institutional-quality-strategy-measurement",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation",
+    "future-of-higher-education"
+   ]
   },
   {
    "id": "N11",
@@ -2488,7 +2738,10 @@
    "counterpart_slug": "case-enterprise-technology-governance-ai-readiness",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation"
+   ]
   },
   {
    "id": "N12",
@@ -2510,7 +2763,11 @@
    "counterpart_slug": "case-national-ai-academy-capability-development",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation",
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "N13",
@@ -2532,7 +2789,10 @@
    "counterpart_slug": "case-leadership-philosophy-institutional-capability",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation"
+   ]
   },
   {
    "id": "N14",
@@ -2554,7 +2814,8 @@
    "counterpart_slug": "brief-ai-native-software-engineering-review",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": []
   },
   {
    "id": "N15",
@@ -2576,7 +2837,10 @@
    "counterpart_slug": "brief-devops-adoption-saudi-software-teams",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "N16",
@@ -2598,7 +2862,8 @@
    "counterpart_slug": "brief-specification-governance-ai-native-engineering",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": []
   },
   {
    "id": "N17",
@@ -2620,7 +2885,10 @@
    "counterpart_slug": "brief-swebok-v4-software-engineering-programs",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "future-of-higher-education"
+   ]
   },
   {
    "id": "N18",
@@ -2642,7 +2910,11 @@
    "counterpart_slug": "case-university-enterprise-digital-architecture",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation",
+    "future-of-higher-education"
+   ]
   },
   {
    "id": "N19",
@@ -2664,7 +2936,11 @@
    "counterpart_slug": "case-institutional-quality-strategy-measurement",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation",
+    "future-of-higher-education"
+   ]
   },
   {
    "id": "N20",
@@ -2686,7 +2962,10 @@
    "counterpart_slug": "case-enterprise-technology-governance-ai-readiness",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation"
+   ]
   },
   {
    "id": "N21",
@@ -2708,7 +2987,11 @@
    "counterpart_slug": "case-national-ai-academy-capability-development",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation",
+    "national-data-and-ai-capabilities"
+   ]
   },
   {
    "id": "N22",
@@ -2730,7 +3013,10 @@
    "counterpart_slug": "case-leadership-philosophy-institutional-capability",
    "medium_url": null,
    "linkedin_url": null,
-   "has_counterpart": false
+   "has_counterpart": false,
+   "pillars": [
+    "technology-leadership-and-institutional-transformation"
+   ]
   },
   {
    "id": "N23",
@@ -2751,7 +3037,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "N24",
@@ -2772,7 +3061,11 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-higher-education",
+    "future-of-work-and-jobs"
+   ]
   },
   {
    "id": "N25",
@@ -2793,7 +3086,10 @@
    "updated": null,
    "counterpart_slug": null,
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "N26",
@@ -2814,7 +3110,10 @@
    "updated": null,
    "counterpart_slug": "approved-is-not-operating",
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "N27",
@@ -2835,7 +3134,10 @@
    "updated": null,
    "counterpart_slug": "approved-is-not-operating",
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "N28",
@@ -2856,7 +3158,10 @@
    "updated": null,
    "counterpart_slug": "oversight-needs-judgment",
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "N29",
@@ -2877,7 +3182,10 @@
    "updated": null,
    "counterpart_slug": "six-decisions-one-page",
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "N30",
@@ -2898,7 +3206,10 @@
    "updated": null,
    "counterpart_slug": "oversight-needs-judgment",
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   },
   {
    "id": "N31",
@@ -2919,7 +3230,58 @@
    "updated": null,
    "counterpart_slug": "six-decisions-one-page",
    "medium_url": null,
-   "linkedin_url": null
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
+  },
+  {
+   "id": "N32",
+   "title": "The University of 2035: What Must Change Before It Is Too Late?",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 29, 2026",
+   "slug": "university-of-2035",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/university-of-2035/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/university-of-2035/",
+   "type": "Cornerstone",
+   "theme": "Institutional & Human Capability",
+   "collection": "higher-education-and-the-future-of-work",
+   "treatment": "New original article; Phase 1 of the 2027 plan",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-higher-education"
+   ]
+  },
+  {
+   "id": "N33",
+   "title": "From AI Adoption to Enterprise Transformation: The Missing Operating Model",
+   "language": "en",
+   "original_host": "Site (new)",
+   "original_url": null,
+   "first_published": "December 29, 2026",
+   "slug": "missing-operating-model",
+   "new_url": "https://malenezi.github.io/malenezi/ideas/missing-operating-model/",
+   "canonical_url": "https://malenezi.github.io/malenezi/ideas/missing-operating-model/",
+   "type": "Cornerstone",
+   "theme": "AI Strategy & Transformation",
+   "collection": "ai-adoption-to-institutional-value",
+   "treatment": "New original article; Phase 1 of the 2027 plan",
+   "migration_status": "Wave 1: published on the site",
+   "distribution_action": "None decided",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
   }
  ]
 }

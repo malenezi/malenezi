@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://malenezi.github.io/malenezi/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/"/>
@@ -157,7 +157,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/absorption-problem/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -169,7 +169,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/approved-is-not-operating/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/approved-is-not-operating/"/>
@@ -285,14 +285,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://malenezi.github.io/malenezi/ideas/missing-operating-model/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://malenezi.github.io/malenezi/ideas/modularity-is-not-modernization/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/oversight-needs-judgment/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/oversight-needs-judgment/"/>
@@ -301,7 +307,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/rebuilding-the-bsse/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -313,7 +319,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/six-decisions-one-page/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/six-decisions-one-page/"/>
@@ -345,8 +351,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/training-economy-to-capability-economy/"/>
   </url>
   <url>
+    <loc>https://malenezi.github.io/malenezi/ideas/university-of-2035/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://malenezi.github.io/malenezi/ideas/who-decides-on-what-evidence-and-for-how-long/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -583,7 +595,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/collections/ai-adoption-to-institutional-value/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/ai-adoption-to-institutional-value/"/>
@@ -610,7 +622,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/collections/higher-education-and-the-future-of-work/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/higher-education-and-the-future-of-work/"/>
@@ -619,7 +631,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/"/>
@@ -1741,7 +1753,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/collections/ai-adoption-to-institutional-value/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/ai-adoption-to-institutional-value/"/>
@@ -1768,7 +1780,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/collections/higher-education-and-the-future-of-work/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/collections/higher-education-and-the-future-of-work/"/>
@@ -1777,7 +1789,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/"/>
