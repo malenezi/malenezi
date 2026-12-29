@@ -179,3 +179,45 @@ def check(pieces, colls):
             if tag not in slugs:
                 raise ValueError("%s/%s: unknown pillar %r" % (lang, slug, tag))
     check_registry(load("source-registry.json"), slugs)
+    check_indicators(load("indicator-record.json"), slugs)
+
+
+INDICATOR_FIELDS = ("id", "name", "pillar", "cycle", "cycle_window", "what_it_measures", "definition_and_scope",
+                    "measurement_approach", "potential_sources", "source", "source_url", "publication_date",
+                    "period_covered", "value", "geographic_coverage", "update_frequency", "limitations", "status",
+                    "last_reviewed", "last_verified", "interpretation")
+VERIFIED_FIELDS = ("source", "source_url", "publication_date", "period_covered", "last_verified", "interpretation")
+
+
+def check_indicators(record, pillar_slugs):
+    """Three indicators per pillar. A candidate carries no value; nothing is verified with a field missing."""
+    seen, per = set(), {}
+    for i, r in enumerate(record["indicators"]):
+        where = "indicator-record.json entry %d (%s)" % (i + 1, r.get("id"))
+        missing = [k for k in INDICATOR_FIELDS if k not in r]
+        extra = [k for k in r if k not in INDICATOR_FIELDS]
+        if missing or extra:
+            raise ValueError("%s: missing %s; unknown %s" % (where, missing, extra))
+        if not r["id"] or r["id"] in seen:
+            raise ValueError("%s: id is empty or repeated" % where)
+        seen.add(r["id"])
+        if r["pillar"] not in pillar_slugs:
+            raise ValueError("%s: unknown pillar %r" % (where, r["pillar"]))
+        per[r["pillar"]] = per.get(r["pillar"], 0) + 1
+        if r["status"] not in record["statuses"]:
+            raise ValueError("%s: unknown status %r" % (where, r["status"]))
+        if r["update_frequency"] not in FREQUENCIES:
+            raise ValueError("%s: unknown update_frequency %r" % (where, r["update_frequency"]))
+        for k in ("name", "what_it_measures", "definition_and_scope", "measurement_approach", "potential_sources",
+                  "geographic_coverage", "limitations", "last_reviewed"):
+            if not r[k]:
+                raise ValueError("%s: '%s' is empty" % (where, k))
+        if r["status"] == "Candidate" and r["value"] is not None:
+            raise ValueError("%s: a candidate carries no value" % where)
+        if r["status"] != "Candidate":
+            empty = [k for k in VERIFIED_FIELDS if not r[k]]
+            if empty:
+                raise ValueError("%s: status %s with empty %s" % (where, r["status"], empty))
+    wrong = {p: n for p, n in per.items() if n > 3}
+    if wrong:
+        raise ValueError("indicator-record.json: more than three indicators for %s" % wrong)

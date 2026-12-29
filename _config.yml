@@ -38,4 +38,5 @@ exclude:
   - data/research-abstracts.json
   - data/pillars.json
   - data/source-registry.json
+  - data/indicator-record.json
   - requirements.txt
