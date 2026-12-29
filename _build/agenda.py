@@ -153,6 +153,24 @@ def check_registry(registry, pillar_slugs):
 
 
 # --------------------------------------------------------------------------- checks
+_TAGS = None
+
+
+def pillar_links(piece, pub, home):
+    """One line linking an article to its pillar section on the Ideas page. Empty when the piece has no pillar."""
+    global _TAGS
+    if _TAGS is None:
+        _TAGS = {(it.get("language"), it.get("slug")): it.get("pillars") or [] for it in load("manifest.json")["items"]}
+    lang = piece["language"]
+    tags = piece.get("pillars") or _TAGS.get((lang, piece["slug"])) or []
+    data = pillars()
+    names = {p["slug"]: p[lang]["name"] for p in data["pillars"]}
+    links = ['<a href="%s%sideas/#pillar-%s">%s</a>' % (pub, home, tag, html.escape(names[tag])) for tag in tags if tag in names]
+    if not links:
+        return ""
+    return '<p class="agenda__ref">%s: %s</p>' % (html.escape(data[lang]["title"]), (" · ").join(links))
+
+
 def check(pieces, colls):
     data = pillars()
     slugs = [p["slug"] for p in data["pillars"]]

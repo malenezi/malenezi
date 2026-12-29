@@ -473,6 +473,10 @@ def article(site, piece, pieces, colls, pubs):
         if same:
             blocks.append('<section class="aside"><h2>%s</h2><ul class="entries">%s</ul><p><a href="%s%scollections/%s/">%s: %s</a></p></section>' % (
                 t["next"], card(same[0], t, pub), pub, t["home"], coll["slug"], t["collection"], esc(coll[lang]["name"])))
+    if LIVE["pillars"]:
+        ref = agenda.pillar_links(piece, pub, t["home"])
+        if ref:
+            blocks.append(ref)
     if counterpart:
         blocks.append('<p class="notice">%s: <a href="%s%s" lang="%s" dir="auto">%s</a></p>' % (
             t["other_have"], pub, counterpart["path"], other_lang, esc(counterpart["title"])))

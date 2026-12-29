@@ -39,7 +39,7 @@ Pages: the two cornerstones in English and Arabic, and both Ideas pages.
 | 1 Indexing readiness | Pass | Pass | Pass | Pass | Pass | Pass |
 | 2 Title, h1, description | Pass (150) | Pass (159) | Pass (160) | Pass (155) | Pass (71) | Pass (131) |
 | 3 Canonical | Pass | Pass | Pass | Pass | Pass | Pass |
-| 4 Internal linking | **Gap** | **Gap** | **Gap** | **Gap** | Pass | Pass |
+| 4 Internal linking | Pass | Pass | Pass | Pass | Pass | Pass |
 | 5 Structured data | Pass | Pass | Pass | Pass | Pass | Pass |
 | 8 Sitemap | Pass | Pass | Pass | Pass | Pass | Pass |
 | 9 Feed and search | Pass | Pass | Pass | Pass | n/a | n/a |
@@ -51,7 +51,7 @@ Pages: the two cornerstones in English and Arabic, and both Ideas pages.
 
 The host-root `llms.txt` was refreshed in the same release.
 
-**The gap in check 4.** The essay pages link to their collection but not to their pillar section, although the pillar sections link to them. Closing it means adding a pillar link to the article template, which would change the generated HTML of every tagged article. That is a change to existing pages and is held for the owner's decision.
+**Check 4.** A gap found on the first run is closed: each categorized article now carries one line linking to its pillar section on the Ideas page, in its own language. The owner approved the change; it added one line to 47 article pages and changed nothing else.
 
 **External checks not performed.** Google Search Console inspection and indexing requests, Bing Webmaster Tools submission, structured-data validation in an external validator, and the LinkedIn share preview. None is authorized, and none has been submitted.
 
