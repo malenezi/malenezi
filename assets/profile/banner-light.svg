@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Mamdouh Alenezi. Technology Executive and Professor of Software Engineering. Technology Leadership. AI Transformation. Institutional Impact.">
+  <rect width="1280" height="300" fill="#F5F3EE"/>
+  <g stroke="#DCE2E8" stroke-width="1">
+    <line x1="64" y1="56" x2="1216" y2="56"/>
+    <line x1="64" y1="244" x2="1216" y2="244"/>
+    <line x1="832" y1="56" x2="832" y2="244"/>
+  </g>
+  <rect x="64" y="54" width="96" height="4" fill="#B58A5A"/>
+  <text x="64" y="40" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="2.4" fill="#526174">TECHNOLOGY EXECUTIVE  /  PROFESSOR OF SOFTWARE ENGINEERING</text>
+  <text x="64" y="150" font-family="'IBM Plex Sans','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="68" font-weight="600" letter-spacing="-1.2" fill="#1C355E">Mamdouh Alenezi</text>
+  <text x="64" y="200" font-family="'IBM Plex Sans','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="22" fill="#526174">Technology Leadership. AI Transformation. Institutional Impact.</text>
+  <text x="1216" y="150" text-anchor="start" direction="rtl" font-family="'Markazi Text','IBM Plex Sans Arabic','Noto Naskh Arabic','Geeza Pro','Segoe UI',Tahoma,sans-serif" font-size="50" font-weight="500" fill="#1C355E">ممدوح العنزي</text>
+  <text x="1216" y="200" text-anchor="start" direction="rtl" font-family="'IBM Plex Sans Arabic','Noto Naskh Arabic','Geeza Pro','Segoe UI',Tahoma,sans-serif" font-size="19" fill="#526174">قيادي تقني وأستاذ هندسة البرمجيات</text>
+  <text x="64" y="274" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="2.4" fill="#526174">RIYADH, SAUDI ARABIA</text>
+  <text x="1216" y="274" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="1.2" fill="#526174">malenezi.github.io/malenezi</text>
+</svg>
