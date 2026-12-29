@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/"/>
@@ -289,6 +289,9 @@
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/missing-operating-model/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/missing-operating-model/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/missing-operating-model/"/>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/modularity-is-not-modernization/</loc>
@@ -355,6 +358,9 @@
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/university-of-2035/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/university-of-2035/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/university-of-2035/"/>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ideas/who-decides-on-what-evidence-and-for-how-long/</loc>
@@ -370,7 +376,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/ai-adoption-to-value/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -394,7 +400,7 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/approved-is-not-operating/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/approved-is-not-operating/"/>
@@ -498,8 +504,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/future-of-software-engineering-saudi-arabia/"/>
   </url>
   <url>
+    <loc>https://malenezi.github.io/malenezi/ar/ideas/missing-operating-model/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/missing-operating-model/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/missing-operating-model/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/missing-operating-model/"/>
+  </url>
+  <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/oversight-needs-judgment/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/oversight-needs-judgment/"/>
@@ -508,19 +523,19 @@
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/rethinking-university-assessment/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/saudi-university-2035/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/six-decisions-one-page/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/six-decisions-one-page/"/>
@@ -552,8 +567,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://malenezi.github.io/malenezi/ar/ideas/university-of-2035/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malenezi.github.io/malenezi/ideas/university-of-2035/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malenezi.github.io/malenezi/ar/ideas/university-of-2035/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malenezi.github.io/malenezi/ideas/university-of-2035/"/>
+  </url>
+  <url>
     <loc>https://malenezi.github.io/malenezi/ar/ideas/who-governs-the-ai-decision/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

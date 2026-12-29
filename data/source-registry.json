@@ -178,6 +178,24 @@
    "notes": "Article of April 27, 2026, citing an IBM Institute for Business Value study; sample and method are not stated. Use for the 76% figure only, with that caveat."
   },
   {
+   "id": "ibm-ibv-ceo-study-2026",
+   "source": "IBM Institute for Business Value, in cooperation with Oxford Economics",
+   "title": "Rewiring the C-suite: The fast track to 2030 (2026 CEO Study)",
+   "url": "https://www.ibm.com/downloads/documents/us-en/16951f1373e17e3f",
+   "domain": [
+    "enterprise-ai-and-transformation"
+   ],
+   "publication_type": "survey",
+   "frequency": "annual",
+   "reliability": "industry-report",
+   "geographic_scope": "Global",
+   "indicators": [
+    "Share of surveyed organizations with a chief AI officer, 2026"
+   ],
+   "last_verified": "2026-12-29",
+   "notes": "Published May 2026. 2,000 CEOs in 33 geographies and 21 industries, surveyed February to April 2026. Primary source for the 76% figure. Confirmed from the study's methodology text and IBM's press release; the PDF was not read in full. IBM presents 76% as a rise from 26% in 2025; the 2025 figure comes from a different study with a different sample, so the difference is not a measured trend. Publisher sells AI services."
+  },
+  {
    "id": "unesco-uis",
    "source": "UNESCO Institute for Statistics",
    "title": "Education statistics database",
