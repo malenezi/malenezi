@@ -1,22 +1,25 @@
 /* =====================================================================
    Prof. Mamdouh Alenezi — site design system (Dec 2026)
-   Design DNA v1.0: Deep Navy, Midnight Charcoal, Warm Ivory, Muted Bronze; IBM Plex Sans and Mono; Markazi Text and IBM Plex Sans Arabic.
+   Deep Navy, Midnight Charcoal, Warm Ivory, Muted Bronze. Typography: Source Serif 4 and Inter; Noto Naskh Arabic and Noto Sans Arabic; IBM Plex Mono for labels and figures.
    Layout uses logical properties throughout, so the Arabic pages inherit a
    correct right-to-left layout; the [dir="rtl"] layer at the end only
    changes typography and mirrors directional icons.
    ===================================================================== */
 
 /* Self-hosted fonts (SIL Open Font License 1.1; see assets/fonts/LICENSES.txt). */
-@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/source-serif-4-latin-wght-normal.woff2) format("woff2-variations");unicode-range:U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+329, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2-variations");unicode-range:U+0, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+1DE-1DF, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF}
+@font-face{font-family:"Noto Sans Arabic";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-sans-arabic-arabic-400-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+870-88E, U+890-891, U+898-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC2, U+FBD3-FD8F, U+FD92-FDC7, U+FDCF, U+FDF0-FDFF, U+FE70-FE74, U+FE76-FEFC, U+10EFD-10EFF}
+@font-face{font-family:"Noto Sans Arabic";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-sans-arabic-arabic-500-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+870-88E, U+890-891, U+898-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC2, U+FBD3-FD8F, U+FD92-FDC7, U+FDCF, U+FDF0-FDFF, U+FE70-FE74, U+FE76-FEFC, U+10EFD-10EFF}
+@font-face{font-family:"Noto Sans Arabic";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/noto-sans-arabic-arabic-600-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+870-88E, U+890-891, U+898-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC2, U+FBD3-FD8F, U+FD92-FDC7, U+FDCF, U+FDF0-FDFF, U+FE70-FE74, U+FE76-FEFC, U+10EFD-10EFF}
+@font-face{font-family:"Noto Sans Arabic";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/noto-sans-arabic-arabic-400-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+870-88E, U+890-891, U+898-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC2, U+FBD3-FD8F, U+FD92-FDC7, U+FDCF, U+FDF0-FDFF, U+FE70-FE74, U+FE76-FEFC, U+10EFD-10EFF}
+@font-face{font-family:"Noto Sans Arabic";font-style:italic;font-weight:500;font-display:swap;src:url(fonts/noto-sans-arabic-arabic-500-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+870-88E, U+890-891, U+898-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC2, U+FBD3-FD8F, U+FD92-FDC7, U+FDCF, U+FDF0-FDFF, U+FE70-FE74, U+FE76-FEFC, U+10EFD-10EFF}
+@font-face{font-family:"Noto Sans Arabic";font-style:italic;font-weight:600;font-display:swap;src:url(fonts/noto-sans-arabic-arabic-600-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+870-88E, U+890-891, U+898-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC2, U+FBD3-FD8F, U+FD92-FDC7, U+FDCF, U+FDF0-FDFF, U+FE70-FE74, U+FE76-FEFC, U+10EFD-10EFF}
+@font-face{font-family:"Noto Naskh Arabic";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/noto-naskh-arabic-arabic-600-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+870-88E, U+890-891, U+898-8E1, U+8E3-8FF, U+200C-200E, U+2010, U+204F, U+2E41, U+FB50-FBC2, U+FBD3-FD8F, U+FD92-FDC7, U+FDCF, U+FDF0-FDFF, U+FE70-FE74, U+FE76-FEFC, U+10EFD-10EFF}
+@font-face{font-family:"Noto Naskh Arabic";font-style:italic;font-weight:600;font-display:swap;src:url(fonts/noto-naskh-arabic-arabic-600-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+870-88E, U+890-891, U+898-8E1, U+8E3-8FF, U+200C-200E, U+2010, U+204F, U+2E41, U+FB50-FBC2, U+FBD3-FD8F, U+FD92-FDC7, U+FDCF, U+FDF0-FDFF, U+FE70-FE74, U+FE76-FEFC, U+10EFD-10EFF}
+@font-face{font-family:"Noto Naskh Arabic";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/noto-naskh-arabic-latin-600-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212, U+FEFF}
 @font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
-@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
-@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
-@font-face{font-family:"Markazi Text";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/markazi-text-arabic-500-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
-@font-face{font-family:"Markazi Text";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/markazi-text-arabic-600-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
 
 :root{
   /* colour */
@@ -42,9 +45,11 @@
   --brass-light:#b58a5a;
 
   /* type */
-  --display:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --display:"Source Serif 4",Georgia,"Times New Roman",serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --latin-serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --latin-sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
 
   /* metrics */
   --max:1160px;
@@ -184,7 +189,7 @@ hr{border:0;border-top:1px solid var(--line);margin:0}
 }
 
 .nav-wrap{display:contents}
-.nav-en{font-family:"IBM Plex Sans",sans-serif;font-size:.6rem;font-weight:600;letter-spacing:.04em;color:var(--muted);
+.nav-en{font-family:"Inter",sans-serif;font-size:.6rem;font-weight:600;letter-spacing:.04em;color:var(--muted);
   border:1px solid var(--line);border-radius:3px;padding:0 .25rem;line-height:1.5}
 
 /* ---------- buttons ---------- */
@@ -633,8 +638,8 @@ a.article:hover h3{color:var(--accent);text-decoration:underline;text-decoration
    Arabic type system and flips the few directional details that remain.
    ===================================================================== */
 [dir="rtl"]{
-  --display:"Markazi Text","IBM Plex Sans Arabic",serif;
-  --sans:"IBM Plex Sans Arabic","IBM Plex Sans",Tahoma,"Segoe UI",sans-serif;
+  --display:"Noto Naskh Arabic",Georgia,"Times New Roman",serif;
+  --sans:"Noto Sans Arabic","Inter",Tahoma,"Segoe UI",sans-serif;
 }
 [dir="rtl"] body{line-height:1.85}
 [dir="rtl"] :is(h1,h2,h3,h4,.brand,.eyebrow,.card__num,.tl__date,.case__dl dt,.folio__meta,.result__tag,
@@ -648,8 +653,8 @@ a.article:hover h3{color:var(--accent);text-decoration:underline;text-decoration
 [dir="rtl"] .lede{line-height:1.95}
 [dir="rtl"] :is(.card p,.rows p,.case__dl dd,.bullets li,.folio p,.result p,.dim p){line-height:1.9}
 [dir="rtl"] .nav > li > a::after,[dir="rtl"] .nav-more__btn::after{transform-origin:right}
-[dir="rtl"] .nav a.nav-lang{font-family:"IBM Plex Sans",sans-serif}
-[dir="rtl"] :is(.metric b,.result b,.ledger b,.status b){font-family:"IBM Plex Mono","IBM Plex Sans",var(--sans);font-weight:600}
+[dir="rtl"] .nav a.nav-lang{font-family:"Inter",sans-serif}
+[dir="rtl"] :is(.metric b,.result b,.ledger b,.status b){font-family:"IBM Plex Mono","Inter",var(--sans);font-weight:600}
 [dir="rtl"] .hero .portrait::before{inset:14px 14px -14px -14px}
 [dir="rtl"] :is(.card__link svg,.btn svg.flip,.rows svg){transform:scaleX(-1)}
 [dir="rtl"] .page-head h1{max-width:none}
@@ -661,4 +666,38 @@ a.article:hover h3{color:var(--accent);text-decoration:underline;text-decoration
 @media (max-width:1080px){
   .lang-quick{display:inline-flex;align-items:center;min-height:44px;padding:0 .8rem;margin-inline-start:auto;margin-inline-end:.5rem;border:1px solid var(--line);border-radius:6px;background:var(--paper-2);color:var(--ink);font-size:.85rem;font-weight:600;text-decoration:none}
 }
-[dir="rtl"] .lang-quick[lang="en"]{font-family:"IBM Plex Sans",sans-serif}
+[dir="rtl"] .lang-quick[lang="en"]{font-family:"Inter",sans-serif}
+
+/* =====================================================================
+   Typography · Editorial Academic (approved 30 Dec 2026)
+   English: Source Serif 4 for display, Inter for text. Arabic: Noto Naskh Arabic for display
+   and section headings, Noto Sans Arabic for everything else. IBM Plex Mono for labels and figures.
+   The two languages are calibrated separately. Family tokens are set in :root and [dir="rtl"] above;
+   this block holds the site-wide sizes, weights and line heights.
+   ===================================================================== */
+:root:not([dir="rtl"]) :is(p,h2,h3,h4,li,blockquote)[dir="rtl"]{--display:"Noto Naskh Arabic",Georgia,serif;--sans:"Noto Sans Arabic","Inter",Tahoma,sans-serif;font-family:var(--sans);letter-spacing:0;line-height:1.85}
+:root:not([dir="rtl"]) :is(h3,h4)[dir="rtl"]{font-family:var(--sans);font-weight:600;line-height:1.6}
+:root[dir="rtl"] .nav a.nav-lang,:root[dir="rtl"] .lang-quick[lang="en"],:root .nav-en{font-family:var(--latin-sans)}
+:root[dir="rtl"] :is(.metric b,.result b,.ledger b,.status b){font-family:var(--mono),var(--latin-sans)}
+:where(:root:not([dir="rtl"])) :is(h1,h2,h3,h4){font-weight:600;letter-spacing:-.008em}
+:where(:root:not([dir="rtl"])) h1{letter-spacing:-.014em;line-height:1.1}
+:where(:root:not([dir="rtl"])) h2{line-height:1.16}
+:where(:root:not([dir="rtl"])) h4{font-family:var(--sans);font-size:1rem;letter-spacing:0;line-height:1.4}
+:root:not([dir="rtl"]) .brand{font-size:1.16rem;letter-spacing:-.005em}
+:root:not([dir="rtl"]) body{font-size:16.5px;font-feature-settings:"calt"}
+:root[dir="rtl"] :is(h1,h2){font-weight:600}
+:root[dir="rtl"] h1{font-size:clamp(2rem,1.4rem + 2.6vw,3.1rem);line-height:1.45}
+:root[dir="rtl"] h2{font-size:clamp(1.6rem,1.25rem + 1.6vw,2.25rem);line-height:1.5}
+:root[dir="rtl"] .brand{font-family:var(--display);font-weight:600;font-size:1.22rem}
+:root[dir="rtl"] body{font-size:16.5px}
+:root[dir="rtl"] em{font-style:normal;font-weight:600;color:var(--ink)}
+@media (max-width:640px){
+  :root:not([dir="rtl"]) body{font-size:16px}
+  :root[dir="rtl"] body{font-size:16px}
+}
+:root:not([dir="rtl"]) .page-head h1{max-width:13.2em}
+:root:not([dir="rtl"]) .hero h1{max-width:10.2em}
+:root[dir="rtl"] .hero h1{max-width:11.5em}
+:root[dir="rtl"] .card h3{font-size:1.08rem;line-height:1.65}
+/* Wrapped headings break into even lines, so a single word is not left alone. Ignored where unsupported. */
+:root :is(h1,h2,h3,.entry a,.home-coll){text-wrap:balance}

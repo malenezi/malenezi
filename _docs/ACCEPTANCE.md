@@ -36,5 +36,6 @@ No merge to `master` until every line is checked and the owner has approved the 
 - Sitemap: 18 URLs.
 - A clean rebuild reproduces the committed pages; only dates change (`index.html`, `sitemap.xml`).
 - Fonts in production: Fraunces, Inter, IBM Plex Sans Arabic, Noto Naskh Arabic. The branch uses IBM Plex Sans, IBM Plex Mono, Markazi Text and IBM Plex Sans Arabic.
+- Fonts from 30 Dec 2026 (Editorial Academic typography): Source Serif 4, Inter, Noto Naskh Arabic, Noto Sans Arabic and IBM Plex Mono. Font data transferred per page, measured in the validation preview: English 101 to 130 KB, Arabic 254 to 283 KB, Speaking 194 KB.
 - Contrast measured on the branch palette: #8A6436 on ivory 4.79:1; #B58A5A on ivory 2.81:1 (decorative only), on charcoal 5.75:1, on navy 3.92:1 (large text only); slate on ivory 5.70:1.
 - Analytics and search baselines: to be exported from GoatCounter and Search Console by the owner before launch.

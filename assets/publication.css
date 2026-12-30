@@ -59,7 +59,7 @@ h2.label{margin:0 0 .2rem;padding-bottom:.7rem;border-bottom:1px solid var(--acc
 .pub-foot__in{max-width:var(--max);margin:0 auto;padding:2rem var(--gut) 3rem;font-size:.95rem}
 .pub-foot__meta{color:var(--muted);font-size:.86rem}
 
-/* Arabic: Markazi Text for display, IBM Plex Sans Arabic for reading; larger and looser than English. */
+/* Arabic: Noto Naskh Arabic for display, Noto Sans Arabic for reading; sized and spaced separately from English (final values at the end of this file). */
 [dir="rtl"] :is(.label,.label-row,.aside h2,.prose th){font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:.86rem}
 [dir="rtl"] :is(.read h1,.coll h1){font-size:clamp(2.6rem,1.8rem + 3.4vw,4rem);line-height:1.25}
 [dir="rtl"] .standfirst{font-size:1.3rem;line-height:1.85}
@@ -234,3 +234,45 @@ h2.label{margin:0 0 .2rem;padding-bottom:.7rem;border-bottom:1px solid var(--acc
   .evidence-card__figure,.evidence-card__measures,.evidence-card dl{grid-column:1}
   .evidence-card__measures{margin-top:.5rem}
 }
+
+/* =====================================================================
+   Typography · Editorial Academic (approved 30 Dec 2026): publication templates.
+   Long-form reading width: English 42rem (unchanged), Arabic 38rem.
+   ===================================================================== */
+:root:not([dir="rtl"]) .hero-x h1{font-size:clamp(2.2rem,1.35rem + 3.1vw,3.55rem);line-height:1.08}
+:root:not([dir="rtl"]) :is(.read h1,.coll h1){font-size:clamp(2.05rem,1.4rem + 2.7vw,3.2rem);line-height:1.12}
+:root:not([dir="rtl"]) .prose h2{font-size:1.65rem;line-height:1.2}
+:root:not([dir="rtl"]) .prose h3{font-size:1.28rem;line-height:1.3;letter-spacing:0}
+:root:not([dir="rtl"]) .prose h4{font-family:var(--sans);font-size:1rem;font-weight:600;letter-spacing:0;line-height:1.4}
+:root:not([dir="rtl"]) :is(.home-feature h3,.home-ref h3){line-height:1.14;letter-spacing:-.01em}
+:root:not([dir="rtl"]) .home-stages{font-weight:500;letter-spacing:-.005em}
+:root:not([dir="rtl"]) .prose{font-size:1.06rem;line-height:1.72}
+:root:not([dir="rtl"]) :is(.standfirst,.hero-x__statement,.prose blockquote){font-family:var(--display);font-weight:400}
+:root:not([dir="rtl"]) .standfirst{font-size:1.32rem;line-height:1.45}
+:root:not([dir="rtl"]) .hero-x__statement{font-size:1.2rem;line-height:1.5;max-width:40rem}
+:root:not([dir="rtl"]) .prose blockquote{font-size:1.2rem;line-height:1.55;color:var(--ink)}
+:root:not([dir="rtl"]) :is(.prose :is(th,td),.cred dt,.home-figs b,.evidence-card__figure,.pub-ref,.rec-count){font-variant-numeric:tabular-nums lining-nums}
+:root[dir="rtl"] .hero-x h1{font-size:clamp(2.1rem,1.35rem + 3vw,3.5rem);line-height:1.4}
+:root[dir="rtl"] :is(.read h1,.coll h1){font-size:clamp(2rem,1.4rem + 2.6vw,3.05rem);line-height:1.45}
+:root[dir="rtl"] .prose h2{font-size:1.7rem;line-height:1.55}
+:root[dir="rtl"] .prose h3{font-family:var(--display);font-weight:600;font-size:1.36rem;line-height:1.6}
+:root[dir="rtl"] :is(.home-feature h3,.home-ref h3){font-family:var(--display);font-weight:600;font-size:clamp(1.6rem,1.25rem + 1.3vw,2.2rem);line-height:1.45}
+:root[dir="rtl"] .entries--lead .entry a b{font-weight:600;font-size:clamp(1.5rem,1.2rem + 1.2vw,2rem);line-height:1.5}
+:root[dir="rtl"] :is(h2.label,.aside h2,.refp-res h2){font-size:.86rem;line-height:1.6;font-weight:600}
+:root[dir="rtl"] .home-stages{font-weight:600;font-size:clamp(1.05rem,.7rem + 1.5vw,1.6rem);line-height:1.6}
+:root[dir="rtl"] .prose{font-size:1.1rem;line-height:1.95}
+:root[dir="rtl"] .standfirst{font-size:1.24rem;line-height:1.85}
+:root[dir="rtl"] .hero-x__statement{font-size:1.16rem;line-height:1.85}
+:root[dir="rtl"] .prose blockquote{font-size:1.2rem;line-height:1.9;color:var(--ink)}
+:root[dir="rtl"] .home-coll b{font-size:1.1rem}
+:root[dir="rtl"] .entry a b{font-size:1.16rem}
+@media (max-width:640px){
+  :root:not([dir="rtl"]) .prose{font-size:1rem;line-height:1.7}
+  :root:not([dir="rtl"]) .standfirst{font-size:1.2rem}
+  :root:not([dir="rtl"]) .prose h2{font-size:1.5rem}
+  :root[dir="rtl"] .standfirst{font-size:1.16rem}
+  :root[dir="rtl"] .prose h2{font-size:1.5rem}
+}
+:root[dir="rtl"] :is(.read__head,.prose,.read__foot){max-width:38rem}
+:root[dir="rtl"] .refp .prose{max-width:none}
+:root[dir="rtl"] .refp .prose > :not(table,figure){max-width:38rem}

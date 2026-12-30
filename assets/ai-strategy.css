@@ -274,7 +274,7 @@ html:not(.ax-js) .ax-panel{margin-bottom:1.2rem}
 [dir="rtl"] .ax-kicker{font-size:.9rem}
 [dir="rtl"] .ax-term h3{font-size:.95rem}
 [dir="rtl"] .aisx p.ax-q{line-height:1.6}
-[dir="rtl"] .ax-gap__lab b,[dir="rtl"] .card.ax-ev p.ax-num,[dir="rtl"] .ax-big,[dir="rtl"] .ax-kpi b,[dir="rtl"] .ax-prio li::before{font-family:"IBM Plex Sans","IBM Plex Sans Arabic",sans-serif}
+[dir="rtl"] .ax-gap__lab b,[dir="rtl"] .card.ax-ev p.ax-num,[dir="rtl"] .ax-big,[dir="rtl"] .ax-kpi b,[dir="rtl"] .ax-prio li::before{font-family:"Inter","Noto Sans Arabic",sans-serif}
 [dir="rtl"] .card.ax-ev p.ax-num{font-size:2.5rem;line-height:1.2}
 [dir="rtl"] .ax-refs a[lang="en"]{unicode-bidi:isolate}
 [dir="rtl"] .ax-refs div>b{display:block}
@@ -292,3 +292,16 @@ html:not(.ax-js) .ax-panel{margin-bottom:1.2rem}
 .ax-sup td:first-child{font-weight:600;min-width:9.5rem}
 .ax-sup>p:last-child{margin-top:1.8rem;font-size:.86rem;color:var(--muted)}
 [dir="rtl"] .ax-sup th,[dir="rtl"] .ax-sup td{line-height:1.85}
+
+/* =====================================================================
+   Typography · Editorial Academic (approved 30 Dec 2026): AI Strategy pages.
+   Heading widths are stated in em, not ch, so they do not depend on the width of a digit in the font.
+   ===================================================================== */
+:root[dir="rtl"] :is(.ax-gap__lab b,.card.ax-ev p.ax-num,.ax-big,.ax-kpi b),:root[dir="rtl"] .ax-prio li::before{font-family:var(--latin-sans),"Noto Sans Arabic",sans-serif;font-weight:600}
+:root[dir="rtl"] .aisx p.ax-pull{font-family:var(--sans);font-weight:500;font-size:clamp(1.1rem,.95rem + .7vw,1.3rem);line-height:1.8}
+:root[dir="rtl"] .aisx p.ax-q{font-family:var(--sans);font-weight:600;font-size:clamp(1.15rem,1rem + .8vw,1.45rem);line-height:1.7}
+:root:not([dir="rtl"]) .aisx h2{max-width:15.6em}
+:root[dir="rtl"] .aisx h2{max-width:17em}
+:root:not([dir="rtl"]) .ax-hero h1{font-size:clamp(2.1rem,1.25rem + 3.1vw,3.35rem);line-height:1.1}
+:root[dir="rtl"] .ax-hero h1{font-size:clamp(2rem,1.3rem + 2.8vw,3.2rem);line-height:1.4}
+:root[dir="rtl"] .card.ax-ev p.ax-num{line-height:1.2}
