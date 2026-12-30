@@ -15,11 +15,11 @@ Status: approved by the owner on 29 December 2026. Tags live in `data/manifest.j
 | Pillar | Pieces tagged |
 | --- | --- |
 | 1 Higher education | 14 |
-| 2 Enterprise AI | 37 |
+| 2 Enterprise AI | 38 |
 | 3 National capability | 17 |
 | 4 Future of work | 13 |
 | 5 Technology leadership | 13 |
-| Untagged | 57 |
+| Untagged | 59 |
 
 ## Mapping
 
@@ -135,6 +135,9 @@ Status: approved by the owner on 29 December 2026. Tags live in `data/manifest.j
 | 104 | en | Your Org Chart Is Killing Your AI Strategy | — | 2 Enterprise AI | override |
 | 105 | en | From Personal Productivity to Organizational Learning | — | 2 Enterprise AI | override |
 | 106 | ar | 74% يستخدمون الذكاء الاصطناعي في السعودية، لكن 8% فقط يستخدمونه يومياً في العمل. ماذا تخبرنا الأرقام؟ | — | 3 National capability | override |
+| 107 | ar | كيف وصلنا إلى مستقبل أصبح فيه الذكاء الاصطناعي قوة نافعة للمجتمع؟ | — | — | none |
+| 108 | en | Building Got Cheap. Being Wrong Didn’t. | — | — | none |
+| 109 | en | Government AI Is Scaling. Government Authority Isn’t. | — | 2 Enterprise AI | override |
 | N4 | en | What Holds Back DevOps in Saudi Software Teams | institutional-and-national-capabilities | 3 National capability | from collection |
 | N5 | en | When AI Writes the Code, Govern the Specification | evidence-and-verification | — | from collection |
 | N6 | en | What Saudi Software Engineering Programs Still Leave Out | evidence-and-verification | 1 Higher education | override |
