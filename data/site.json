@@ -46,9 +46,36 @@
     "2020–2024",
     "Three international accreditations led at Prince Sultan University.",
     "case-institutional-quality-strategy-measurement"
+   ],
+   [
+    "2015–2019",
+    "Prince Sultan University’s first enterprise resource planning environment, with the initial deployment live within four months.",
+    "case-university-enterprise-digital-architecture"
    ]
   ],
-  "ai_strategy": "An executive reference on AI strategy: the evidence, nine frameworks, six cases and seven working tools, each with its sources and limits."
+  "impact_note": [
+   "Founding dean of the College of Space & Aviation Sciences at Prince Sultan University, 2024.",
+   "More in the executive profile"
+  ],
+  "approach": {
+   "label": "Leadership approach",
+   "stages": [
+    "Intent",
+    "Ownership",
+    "Capability",
+    "Proof"
+   ],
+   "line": "Adoption is acquiring access; capability is building ownership.",
+   "case": "case-leadership-philosophy-institutional-capability"
+  },
+  "ai_strategy": "An executive reference on AI strategy: the evidence, nine frameworks, six cases and seven working tools, each with its sources and limits.",
+  "route_cues": {
+   "advisory": "Include the institution, the mandate or question, and your timeline.",
+   "speaking": "Include the event or outlet, the date, format, audience and language.",
+   "research": "Include the research question, your affiliation, and the form of collaboration you have in mind.",
+   "partnerships": "Include the institution, the program or initiative, and what you would like to build together.",
+   "general": "A short note on who you are and what you need is enough."
+  }
  },
  "ar": {
   "descriptor": "قيادي تقني وأستاذ هندسة البرمجيات",
@@ -95,9 +122,36 @@
     "2020–2024",
     "قيادة الحصول على ثلاثة اعتمادات دولية في جامعة الأمير سلطان.",
     "case-institutional-quality-strategy-measurement"
+   ],
+   [
+    "2015–2019",
+    "أول نظام لتخطيط الموارد المؤسسية في جامعة الأمير سلطان، اكتمل تشغيله الأولي في أربعة أشهر.",
+    "case-university-enterprise-digital-architecture"
    ]
   ],
-  "ai_strategy": "مرجع تنفيذي في استراتيجية الذكاء الاصطناعي: الأدلة، وتسعة أطر، وست حالات، وسبع أدوات عملية، مع مصادرها وحدودها."
+  "impact_note": [
+   "العميد المؤسس لكلية علوم الفضاء والطيران في جامعة الأمير سلطان، 2024.",
+   "المزيد في السيرة التنفيذية"
+  ],
+  "approach": {
+   "label": "النهج القيادي",
+   "stages": [
+    "المقصد",
+    "الملكية",
+    "القدرة",
+    "البرهان"
+   ],
+   "line": "التبنّي هو أن تحوز الوصول، والقدرة هي أن تبني الملكية.",
+   "case": "case-leadership-philosophy-institutional-capability"
+  },
+  "ai_strategy": "مرجع تنفيذي في استراتيجية الذكاء الاصطناعي: الأدلة، وتسعة أطر، وست حالات، وسبع أدوات عملية، مع مصادرها وحدودها.",
+  "route_cues": {
+   "advisory": "يُرجى ذكر الجهة المعنية، وطبيعة التكليف أو المسألة المطروحة، والإطار الزمني المتوقع.",
+   "speaking": "يُرجى ذكر اسم الفعالية أو الوسيلة الإعلامية، وتاريخ المشاركة، وصيغتها، والجمهور المستهدف، ولغة المشاركة.",
+   "research": "يُرجى توضيح السؤال البحثي، والجهة الأكاديمية أو المؤسسية التي تنتمي إليها، وطبيعة التعاون البحثي أو الأكاديمي المقترح.",
+   "partnerships": "يُرجى ذكر الجهة المعنية، والبرنامج أو المبادرة، وما تطمحون إلى تطويره أو إنجازه من خلال التعاون.",
+   "general": "تكفي رسالة موجزة تعرّف فيها بنفسك وتوضح ما تحتاج إليه."
+  }
  },
  "live": {
   "cases": false,

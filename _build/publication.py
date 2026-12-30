@@ -623,8 +623,21 @@ def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
         more = '<p class="home-impact__more"><a href="%s">%s</a></p>' % (esc(pub + case["path"]), t["h_case"]) if case else ""
         return '<li><span class="label" dir="ltr">%s</span><p>%s</p>%s</li>' % (esc(row[0]), esc(row[1]), more)
     impact = "".join(impact_item(row) for row in c["impact"])
-    routes = "".join('<li><a href="%scontact.html#%s">%s</a></li>' % (root, k, esc(v)) for k, v in t["h_routes"])
     about = pub + (t["nav"][-1][0])
+    # Optional: one line under the impact items that points to the executive profile (text, link label).
+    note = c.get("impact_note")
+    impact_note = '<p class="home-impact__note">%s <a href="%s">%s</a></p>' % (esc(note[0]), esc(about), esc(note[1])) if note else ""
+    # Optional: the leadership sequence from the cross-institution case, linked to that case.
+    ap = c.get("approach")
+    ap_case = pieces.get((lang, ap["case"])) if ap else None
+    approach = ('<div class="home-approach"><p class="label label--bronze">%s</p><ol class="home-stages">%s</ol>'
+                '<p>%s <a href="%s">%s</a></p></div>' % (
+                    esc(ap["label"]), "".join("<li>%s</li>" % esc(x) for x in ap["stages"]), esc(ap["line"]),
+                    esc(pub + ap_case["path"]), t["h_case"])) if ap_case else ""
+    # Optional: one line under each contact route saying what to include in the message.
+    cues = c.get("route_cues", {})
+    routes = "".join('<li><a href="%scontact.html#%s">%s</a>%s</li>' % (
+        root, k, esc(v), '<p class="home-routes__cue">%s</p>' % esc(cues[k]) if k in cues else "") for k, v in t["h_routes"])
     other = L[t["switch_lang"]]
     alternates = [(lang, t["home"]), (t["switch_lang"], other["home"]), ("x-default", "")]
     body = """<section class="hero-x">
@@ -675,6 +688,8 @@ def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
 <section class="home-sec">
   <header class="home-sec__head"><h2 class="label"><span dir="ltr">04</span> / {l_impact}</h2><a href="{about}">{l_about}</a></header>
   <ul class="home-impact">{impact}</ul>
+  {impact_note}
+  {approach}
 </section>
 <section class="home-sec home-ref">
   <p class="label label--bronze">{l_ref}</p>
@@ -692,7 +707,7 @@ def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
                  fslug=feat["slug"], fname=esc(feat[lang]["name"]), fthesis=esc(feat[lang]["thesis"]), start=start, others=others,
                  l_sel=t["h_selected"], selected=selected, l_res=t["h_research"], l_allpubs=t["h_all_pubs"],
                  l_res_lede=t["h_research_lede"], l_themes=t["h_themes"], themes=themes, l_impact=t["h_impact"],
-                 about=about, l_about=t["h_about"], impact=impact, l_ref=t["h_reference"], l_refname=t["h_reference_name"],
+                 about=about, l_about=t["h_about"], impact=impact, impact_note=impact_note, approach=approach, l_ref=t["h_reference"], l_refname=t["h_reference_name"],
                  ai=esc(c["ai_strategy"]), ref_path=t["home"] + "ai-strategy/", l_open=t["h_open"], l_engage=t["h_engage"], routes=routes)
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "url": SITE + t["home"], "name": t["brand"],
            "alternateName": AUTHOR["ar" if lang == "en" else "en"], "inLanguage": lang}]
