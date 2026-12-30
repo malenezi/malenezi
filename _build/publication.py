@@ -106,7 +106,7 @@ CASES = {}   # language -> published case pieces; the Cases page and its navigat
 
 L = {
     "en": dict(
-        dir="ltr", locale="en_US", home="", brand="Mamdouh Alenezi", skip="Skip to content", menu="Menu",
+        dir="ltr", locale="en_US", home="", brand="Mamdouh Alenezi", skip="Skip to content", menu="Menu", nav_label="Primary", h_case="Read the case",
         nav=[("ideas/", "Ideas"), ("research/", "Research"), ("ai-strategy/", "AI Strategy"),
              ("about.html", "About")], nav_cases=("cases/", "Cases"), nav_search=("search/", "Search"),
         q_title="Search", q_lede="Search the essays, the research record and the reference pages on this site.",
@@ -153,7 +153,7 @@ L = {
         s_soon="Email subscription is being set up. Until it opens, the feed carries every new piece.", s_feed="Subscribe to the feed",
         ref_contents="Contents", kinds={"evidence": "Evidence", "concept": "Concept", "recommendation": "Recommendation", "tool": "Tool"}),
     "ar": dict(
-        dir="rtl", locale="ar_SA", home="ar/", brand="ممدوح العنزي", skip="انتقل إلى المحتوى", menu="القائمة",
+        dir="rtl", locale="ar_SA", home="ar/", brand="ممدوح العنزي", skip="انتقل إلى المحتوى", menu="القائمة", nav_label="التنقل الرئيسي", h_case="اقرأ الحالة",
         nav=[("ar/ideas/", "أفكار"), ("ar/research/", "أبحاث"), ("ar/ai-strategy/", "استراتيجية الذكاء الاصطناعي"),
              ("ar/about/", "عن الكاتب")], nav_cases=("ar/cases/", "حالات"), nav_search=("ar/search/", "بحث"),
         q_title="بحث", q_lede="ابحث في المقالات والسجل البحثي والصفحات المرجعية في هذا الموقع.",
@@ -369,7 +369,7 @@ def shell(site, lang, page, title, description, body, register="read", alternate
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="{menu}">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
-    <nav class="nav-wrap" aria-label="Primary">
+    <nav class="nav-wrap" aria-label="{nav_label}">
     <ul class="nav" id="primary-nav">
       {nav}
       <li class="nav-util"><a class="nav-lang" href="{switch_href}" hreflang="{sl}" lang="{sl}" aria-label="{switch_label}">{switch}</a></li>
@@ -391,7 +391,7 @@ def shell(site, lang, page, title, description, body, register="read", alternate
 """.format(lang=lang, dir=t["dir"], title=esc(title), head_title=esc(head_title), meta_desc=esc(clip(description, DESC_MAX)), desc=esc(description or ""), canonical=canonical, alt=alt,
            analytics=('<script data-goatcounter="https://%s.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n' % GOATCOUNTER) if GOATCOUNTER else "",
            site=SITE, home=t["home"], brand=esc(t["brand"]), root=root, pub=pub, og_type=og_type,
-           locale=t["locale"], ld=ld_tags, register=register, skip=t["skip"], menu=t["menu"],
+           locale=t["locale"], ld=ld_tags, register=register, skip=t["skip"], menu=t["menu"], nav_label=t["nav_label"],
            nav=nav, switch_href=switch_href, sl=t["switch_lang"], switch_label=t["switch_label"],
            switch=t["switch"], body=body,
            subscribe_line=('    <p>%s <a href="%s%ssubscribe/">%s</a></p>\n' % (t["subscribe"], pub, t["home"], t["subscribe_link"])) if LIVE["subscribe"] else "",
@@ -617,7 +617,12 @@ def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
     chosen = [pieces[(lang, s)] for s in c["selected"] if (lang, s) in pieces] or first[:5]
     selected = ('<ul class="entries">%s</ul>' % "".join(card(p, t, pub) for p in chosen)) if chosen else '<p class="notice">%s</p>' % t["h_soon"]
     themes = "".join('<li><a href="%s%sresearch/%s/">%s</a></li>' % (pub, t["home"], slug, esc(name)) for slug, name in c["themes"])
-    impact = "".join('<li><span class="label" dir="ltr">%s</span><p>%s</p></li>' % (esc(y), esc(x)) for y, x in c["impact"])
+    def impact_item(row):
+        # Optional third element: slug of the published case that documents the item.
+        case = pieces.get((lang, row[2])) if len(row) > 2 else None
+        more = '<p class="home-impact__more"><a href="%s">%s</a></p>' % (esc(pub + case["path"]), t["h_case"]) if case else ""
+        return '<li><span class="label" dir="ltr">%s</span><p>%s</p>%s</li>' % (esc(row[0]), esc(row[1]), more)
+    impact = "".join(impact_item(row) for row in c["impact"])
     routes = "".join('<li><a href="%scontact.html#%s">%s</a></li>' % (root, k, esc(v)) for k, v in t["h_routes"])
     about = pub + (t["nav"][-1][0])
     other = L[t["switch_lang"]]

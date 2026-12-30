@@ -115,6 +115,7 @@ h2.label{margin:0 0 .2rem;padding-bottom:.7rem;border-bottom:1px solid var(--acc
 .home-list li::before{content:counter(th,decimal-leading-zero);font-family:var(--mono);font-size:.8rem;color:var(--brass-ink);padding-top:.25rem}
 .home-impact{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem 2.5rem}
 .home-impact p{margin:.5rem 0 0;color:var(--ink-2)}
+.home-impact .home-impact__more{margin-top:.6rem;font-size:.92rem;font-weight:500}
 .home-ref{border-block:1px solid var(--line);padding-block:2.2rem;max-width:none}
 .home-ref p{max-width:44rem;color:var(--ink-2)}
 .home-link{font-weight:600}
