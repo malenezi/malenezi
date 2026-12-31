@@ -125,6 +125,21 @@ h2.label{margin:0 0 .2rem;padding-bottom:.7rem;border-bottom:1px solid var(--acc
 .home-ref{border-block:1px solid var(--line);padding-block:2.2rem;max-width:none}
 .home-ref p{max-width:44rem;color:var(--ink-2)}
 .home-link{font-weight:600}
+/* Signature project band: the reference band with a drawing beside the text */
+.home-project{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:3rem;align-items:center}
+.home-project__native{margin:-.3rem 0 0;font-size:1.3rem}
+.proj-native{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;font-weight:600;line-height:1.6}
+.home-ref .home-project__q{font-family:var(--display);font-size:1.35rem;line-height:1.4;color:var(--ink);margin:1.1rem 0 .7rem}
+.home-project__by{margin-top:.8rem;font-size:.92rem}
+.home-project__links{display:flex;flex-wrap:wrap;gap:.2rem 2rem;margin-top:1rem}
+.home-project__links a{display:inline-flex;align-items:center;gap:.35rem;min-height:44px}
+.proj-map{display:block;width:100%;max-width:25rem;height:auto;margin-inline:auto;fill:none;stroke-width:1.3}
+.proj-map__known{stroke:var(--accent)}
+.proj-map__unknown{stroke:#8293a7;stroke-dasharray:3 6}
+.proj-map__probe{stroke:var(--brass);stroke-width:2}
+.proj-map__tip{fill:var(--brass)}
+[dir="rtl"] .proj-map{transform:scaleX(-1)}
+[dir="rtl"] .home-ref .home-project__q{font-weight:600;font-size:1.4rem;line-height:1.7}
 .home-routes{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem 2.5rem}
 .home-routes a{display:inline-block;padding:.7rem 1.1rem;border:1px solid var(--accent);color:var(--accent);font-weight:500;min-height:44px}
 .home-routes a:hover{background:var(--accent);color:#fff;text-decoration:none}
@@ -139,10 +154,11 @@ h2.label{margin:0 0 .2rem;padding-bottom:.7rem;border-bottom:1px solid var(--acc
 [dir="rtl"] .label--bronze{font-family:var(--sans)}
 
 @media (max-width:860px){
-  .hero-x__in,.home-colls,.home-two{grid-template-columns:minmax(0,1fr)}
+  .hero-x__in,.home-colls,.home-two,.home-project{grid-template-columns:minmax(0,1fr)}
   .cred{padding-inline-start:0;border-inline-start:0;border-top:1px solid var(--navy-line);padding-top:1.4rem;margin-top:2rem}
   .home-feature{padding-inline-end:0;border-inline-end:0;padding-bottom:1.6rem;margin-bottom:1.6rem;border-bottom:1px solid var(--line)}
   .home-two > div + div{margin-top:2.4rem}
+  .home-project .proj-map{max-width:17rem;margin:1.8rem 0 0}
   .home-impact,.home-routes{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:560px){.home-colls__rest{grid-template-columns:minmax(0,1fr)}}

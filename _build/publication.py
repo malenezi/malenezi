@@ -574,6 +574,7 @@ def ideas_index(site, lang, pieces, colls):
     parts = ['<section><h2 class="label">%s</h2><ol class="entries entries--path">%s</ol></section>' % (t["collections"], rows)]
     if LIVE["pillars"]:      # the five pillars sit above the six collections; off until the owner approves the texts
         parts.insert(0, agenda.research_agenda(lang, colls, pub, t["home"], bool(CASES.get(lang))))
+    parts += [x for x in [project_entries(lang, pub)] if x]
     groups = [(t["cornerstones"], ("cornerstone",)), (t["essays"], ("essay", "executive-seat", "brief", "case")),
               (t["foresight"], ("foresight", "data-insight")), (t["perspectives"], ("perspective",))]
     for name, kinds in groups:
@@ -671,6 +672,7 @@ def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
   <header class="home-sec__head"><h2 class="label"><span dir="ltr">02</span> / {l_sel}</h2><a href="{pub}{home}ideas/">{l_all}</a></header>
   {selected}
 </section>
+{projects}
 <section class="home-sec home-two">
   <div>
     <header class="home-sec__head"><h2 class="label"><span dir="ltr">03</span> / {l_res}</h2><a href="{root}publications.html">{l_allpubs}</a></header>
@@ -705,7 +707,7 @@ def home(site, lang, pieces, colls, pubs, cfg, person_ld=None):
                  n_peer=n_peer, n_work=n_work, h=cfg["h_index"], l_pubs=t["h_pubs"], l_h=t["h_hindex"], l_work=t["h_working"],
                  pub=pub, root=root, home=t["home"], l_coll=t["h_collections"], l_all=t["all_ideas"], l_feat=t["h_featured"],
                  fslug=feat["slug"], fname=esc(feat[lang]["name"]), fthesis=esc(feat[lang]["thesis"]), start=start, others=others,
-                 l_sel=t["h_selected"], selected=selected, l_res=t["h_research"], l_allpubs=t["h_all_pubs"],
+                 l_sel=t["h_selected"], selected=selected, projects=project_feature(lang, pub), l_res=t["h_research"], l_allpubs=t["h_all_pubs"],
                  l_res_lede=t["h_research_lede"], l_themes=t["h_themes"], themes=themes, l_impact=t["h_impact"],
                  about=about, l_about=t["h_about"], impact=impact, impact_note=impact_note, approach=approach, l_ref=t["h_reference"], l_refname=t["h_reference_name"],
                  ai=esc(c["ai_strategy"]), ref_path=t["home"] + "ai-strategy/", l_open=t["h_open"], l_engage=t["h_engage"], routes=routes)
@@ -1125,6 +1127,10 @@ def search(site, lang, catalog, colls, pubs):
     for c in colls.values():
         entries.append(dict(t=c[lang]["name"], u="%scollections/%s/" % (t["home"], c["slug"]), k=kinds["collection"],
                             s=c[lang]["thesis"]))
+    for p in load_projects(lang):
+        entries.append(dict(t=p["title"], u=p["path"], k=PROJECT_T[lang]["kind"], s=p["summary"],
+                            x=" ".join([p["question"], p.get("native_name") or "", p["map_text"], p["probe_text"],
+                                        plain(re.sub(r"\[\[\w+\]\]", "", p["html"]))])))
     for path in SEARCH_PAGES[lang]:
         e = page_entry(site, path, kinds["page"])
         if e:
@@ -1172,6 +1178,142 @@ REFERENCE_SECTIONS = [
     ("sources", None, "Sources"),
     ("about-this-reference", None, "About this reference"),
 ]
+
+
+# --------------------------------------------------------------------------- signature projects
+# A project with its own website, introduced here on one page per language. Everything a project needs is in
+# _content/_projects/<lang>/<slug>.md; the drawings are generated below and carry no wording of their own.
+PROJECTS = os.path.join(CONTENT, "_projects")
+PROJECT_T = {
+    "en": dict(label="Signature project", kind="Project", about="About the project", visit="Visit messred.com",
+               articles="Articles", frameworks="Frameworks", external="external site", steps="The five steps of Al-Misbar"),
+    "ar": dict(label="مشروع معرفي", kind="مشروع", about="عن المشروع", visit="زيارة موقع messred.com",
+               articles="المقالات", frameworks="الأطر", external="موقع خارجي", steps="المحطات الخمس في المسبار"),
+}
+# Contour lines: solid where the ground is known, dashed where it is not. The vertical line is the probe.
+PROJECT_MAP = """<svg class="proj-map" viewBox="0 0 320 250" aria-hidden="true" focusable="false">
+<g class="proj-map__known"><path d="M172 24C96 14 22 60 25 128C28 198 98 234 172 224"/><path d="M172 52C112 45 53 80 55 129C57 180 113 205 172 196"/><path d="M172 80C128 74 84 98 85 130C86 163 129 178 172 169"/><path d="M172 106C146 103 117 113 117 132C117 149 146 153 172 147"/></g>
+<g class="proj-map__unknown"><path d="M172 24C244 32 298 72 294 130C289 188 234 219 172 224"/><path d="M172 52C224 57 265 86 262 130C258 172 218 192 172 196"/><path d="M172 80C204 83 231 101 229 131C226 157 202 166 172 169"/><path d="M172 106C188 108 200 116 199 130C197 141 187 145 172 147"/></g>
+<path class="proj-map__probe" d="M172 2V118"/><path class="proj-map__tip" d="M172 117l7 10-7 10-7-10z"/>
+</svg>"""
+
+
+def load_projects(lang=None):
+    out = []
+    for code in ("en", "ar"):
+        folder = os.path.join(PROJECTS, code)
+        for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+            if name.endswith(".md"):
+                p = parse(os.path.join(folder, name))
+                if p["language"] != code:
+                    raise ValueError("%s: language header does not match its folder" % name)
+                if lang in (None, code):
+                    out.append(p)
+    return out
+
+
+def external_link(url, text, t, cls=""):
+    """A link to the project's own site: same tab, marked visibly and for screen readers."""
+    return '<a%s href="%s" hreflang="ar" aria-label="%s (%s)">%s <span class="ext" aria-hidden="true">\u2197</span></a>' % (
+        ' class="%s"' % cls if cls else "", esc(url), esc(text), esc(t["external"]), esc(text))
+
+
+def native_name(p, key="native_name", cls="proj-native"):
+    return '<span class="%s" lang="ar" dir="rtl">%s</span>' % (cls, esc(p[key])) if p.get(key) else ""
+
+
+def project_feature(lang, pub):
+    """The unnumbered band on the home page, one per project."""
+    pt, out = PROJECT_T[lang], []
+    for p in load_projects(lang):
+        out.append("""<section class="home-sec home-ref home-project" aria-labelledby="project-{slug}">
+  <div class="home-project__text">
+    <p class="label label--bronze">{label}</p>
+    <h3 id="project-{slug}">{title}</h3>
+    {native}
+    <p class="home-project__q">{question}</p>
+    <p>{summary} {scope}</p>
+    <p class="home-project__by">{by}</p>
+    <p class="home-project__links"><a class="home-link" href="{href}">{about}</a> {visit}</p>
+  </div>
+  {drawing}
+</section>""".format(slug=p["slug"], label=pt["label"], title=esc(p["title"]),
+                     native='<p class="home-project__native">%s</p>' % native_name(p) if p.get("native_name") else "",
+                     question=esc(p["question"]), summary=esc(p["summary"]), scope=esc(p["scope"]), by=esc(p["attribution"]),
+                     href=esc(pub + p["path"]), about=pt["about"], visit=external_link(p["site_url"], pt["visit"], pt),
+                     drawing=PROJECT_MAP))
+    return "\n".join(out)
+
+
+def project_entries(lang, pub):
+    """The project section on the Ideas index, after the collections."""
+    rows = "".join('<li class="entry"><a href="%s"><b>%s</b></a><p>%s</p><p>%s</p></li>' % (
+        esc(pub + p["path"]), esc(p["title"]), esc(p["question"]), esc(p["summary"])) for p in load_projects(lang))
+    return '<section><h2 class="label">%s</h2><ul class="entries">%s</ul></section>' % (PROJECT_T[lang]["label"], rows) if rows else ""
+
+
+def project_pillars(p, pt):
+    """The two pillars as one figure: assumptions pass from the map to the probe, evidence passes back."""
+    def pillar(k):
+        code = ' <span class="proj-code" lang="en" dir="ltr">%s</span>' % esc(p[k + "_code"]) if p.get(k + "_code") else ""
+        return '<div class="proj-pillar"><p class="label label--bronze">%s</p><h3>%s %s%s</h3><p>%s</p></div>' % (
+            esc(p[k + "_label"]), esc(p[k + "_name"]), native_name(p, k + "_native"), code, esc(p[k + "_text"]))
+    steps = "".join("<li><b>%s</b><span>%s</span></li>" % tuple(esc(x.strip()) for x in row.split("|")) for row in p["steps"].split(";"))
+    return """<div class="proj-pair">
+{map}
+<div class="proj-flow"><p class="proj-flow__out">{out}</p><p class="proj-flow__back">{back}</p></div>
+{probe}
+</div>
+<p class="label label--bronze proj-steps__label" id="proj-steps">{label}</p>
+<ol class="proj-steps" aria-labelledby="proj-steps">{steps}</ol>""".format(
+        map=pillar("map"), probe=pillar("probe"), out=esc(p["to_probe"]), back=esc(p["to_map"]), label=esc(pt["steps"]), steps=steps)
+
+
+def project_page(site, p):
+    lang, t, pt = p["language"], L[p["language"]], PROJECT_T[p["language"]]
+    page = p["path"] + "index.html"
+    pub, root = site.rel(page, site.out), site.rel(page, ROOT)
+    links = '<p class="proj-links">%s</p>' % " ".join([
+        external_link(p["site_url"], pt["visit"], pt, "proj-btn"),
+        external_link(p["site_url"] + "articles", pt["articles"], pt), external_link(p["site_url"] + "frameworks", pt["frameworks"], pt)])
+    before, after = p["html"].replace("<p>[[links]]</p>", links).split("<p>[[pillars]]</p>")
+    twin = next((x for x in load_projects(t["switch_lang"]) if x["slug"] == p["slug"]), None)
+    alternates = [(lang, p["path"]), (t["switch_lang"], twin["path"]),
+                  ("x-default", (p if lang == "en" else twin)["path"])] if twin else None
+    gloss = ' <span class="proj-tagline__gloss">%s</span>' % esc(p["tagline_gloss"]) if p.get("tagline_gloss") else ""
+    body = """<article class="read proj">
+  <header class="proj__head">
+    <div>
+      <p class="label-row"><span><a href="{pub}{home}ideas/">{ideas}</a></span><span>·</span><span>{label}</span></p>
+      <h1>{title}</h1>
+      {native}
+      <p class="proj__q">{question}</p>
+      <p class="standfirst">{summary}</p>
+      <p class="proj-tagline"><span lang="ar" dir="rtl">{tagline}</span>{gloss}</p>
+    </div>
+    {drawing}
+  </header>
+  <div class="prose">
+{before}
+  </div>
+  {pillars}
+  <div class="prose">
+{after}
+  </div>
+  <footer class="read__foot"><p class="notice">{by}</p></footer>
+</article>""".format(pub=pub, home=t["home"], ideas=t["ideas"], label=pt["label"], title=esc(p["title"]),
+                     native='<p class="proj__native">%s</p>' % native_name(p) if p.get("native_name") else "",
+                     question=esc(p["question"]), summary=esc(p["summary"]), tagline=esc(p["tagline"]), gloss=gloss,
+                     drawing=PROJECT_MAP, before=before, pillars=project_pillars(p, pt), after=after, by=esc(p["attribution"]))
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": p["title"], "description": p["summary"],
+           "url": SITE + p["path"], "inLanguage": lang, "isPartOf": website_node(lang), "author": person_node(),
+           "mainEntity": {"@type": "CreativeWork", "name": "Messred & Al-Misbar", "alternateName": "المسرد والمسبار",
+                          "url": p["site_url"], "inLanguage": "ar",
+                          "creator": [{"@type": "Person", "name": "Ahmad Al-Shagra", "alternateName": "أحمد الشكَرة"},
+                                      {"@id": PERSON_ID}]}}]
+    name = " | ".join(x for x in (p["title"], p.get("native_name")) if x)
+    out = shell(site, lang, page, "%s — %s" % (name, AUTHOR[lang]), p["summary"], body, "read", alternates, ld)
+    site.write(page, out.replace("</head>", '<link rel="stylesheet" href="%sassets/project-page.css">\n</head>' % root, 1))
 
 
 def reference_layout(page_html, lang="en", sections=REFERENCE_SECTIONS, depth="../"):
@@ -1407,6 +1549,11 @@ def llms(site, pieces, colls):
         i = out.index("## Collections")
         out[i:i] = (["## Executive references"] + ["- [%s](%s%s): %s" % (r["title"], SITE, r["path"], r.get("summary") or "") for r in refs]
                     + ["- [%s](%s%s): Arabic edition." % (r["title"], SITE, r["path"]) for r in released_references("ar")] + [""])
+    projects = load_projects()
+    if projects:
+        i = out.index("## Collections")
+        out[i:i] = ["## Signature projects"] + ["- [%s](%s%s): %s %s" % (
+            p["title"], SITE, p["path"], p["summary"], p["attribution"]) for p in projects] + [""]
     for c in colls.values():
         out.append("- [%s](%scollections/%s/): %s" % (c["en"]["name"], SITE, c["slug"], c["en"].get("thesis") or ""))
     for head, lang, kinds in (("Cornerstone essays", "en", ("cornerstone",)), ("Leadership cases", "en", ("case",)),
@@ -1465,6 +1612,8 @@ def build(out="_preview", samples=False, person_ld=None):
             print("held back (release: pending): %s" % r["path"])
             continue
         reference_page(site, r)
+    for p in load_projects():
+        project_page(site, p)
     for lang in ("en", "ar"):
         for c in colls.values():
             collection(site, c, lang, catalog, pubs)
