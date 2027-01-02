@@ -2612,6 +2612,54 @@
    ]
   },
   {
+   "id": "110",
+   "title": "Government Doesn’t Need More AI. It Needs Better Reasons to Use It.",
+   "language": "en",
+   "original_host": "Medium",
+   "original_url": "https://medium.com/@malenezi/government-doesnt-need-more-ai-it-needs-better-reasons-to-use-it-455bf32a6030",
+   "first_published": "December 31, 2026",
+   "slug": null,
+   "new_url": null,
+   "canonical_url": "https://medium.com/@malenezi/government-doesnt-need-more-ai-it-needs-better-reasons-to-use-it-455bf32a6030",
+   "type": "Essay",
+   "theme": "AI Strategy & Transformation",
+   "collection": null,
+   "treatment": "Keep external",
+   "migration_status": "External (listed in archive)",
+   "distribution_action": "None",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "pillars": [
+    "enterprise-ai-and-transformation"
+   ]
+  },
+  {
+   "id": "111",
+   "title": "المركز الوطني للمهارات والجامعات السعودية: من مواءمة المخرجات إلى بناء القدرات",
+   "language": "ar",
+   "original_host": "LinkedIn",
+   "original_url": "https://www.linkedin.com/pulse/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%85%D9%86-%D9%85%D9%88%D8%A7%D8%A1%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%B1%D8%AC%D8%A7%D8%AA-alenezi-vocjf/",
+   "first_published": "January 2, 2027",
+   "slug": null,
+   "new_url": null,
+   "canonical_url": "https://www.linkedin.com/pulse/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%85%D9%86-%D9%85%D9%88%D8%A7%D8%A1%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%B1%D8%AC%D8%A7%D8%AA-alenezi-vocjf/",
+   "type": "Essay",
+   "theme": "Institutional & Human Capability",
+   "collection": null,
+   "treatment": "Keep external",
+   "migration_status": "External (listed in archive)",
+   "distribution_action": "None",
+   "updated": null,
+   "counterpart_slug": null,
+   "medium_url": null,
+   "linkedin_url": null,
+   "pillars": [
+    "future-of-higher-education"
+   ]
+  },
+  {
    "id": "N4",
    "title": "What Holds Back DevOps in Saudi Software Teams",
    "language": "en",

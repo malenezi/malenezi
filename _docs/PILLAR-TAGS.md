@@ -14,8 +14,8 @@ Status: approved by the owner on 29 December 2026. Tags live in `data/manifest.j
 
 | Pillar | Pieces tagged |
 | --- | --- |
-| 1 Higher education | 14 |
-| 2 Enterprise AI | 38 |
+| 1 Higher education | 15 |
+| 2 Enterprise AI | 39 |
 | 3 National capability | 17 |
 | 4 Future of work | 13 |
 | 5 Technology leadership | 13 |
@@ -138,6 +138,8 @@ Status: approved by the owner on 29 December 2026. Tags live in `data/manifest.j
 | 107 | ar | كيف وصلنا إلى مستقبل أصبح فيه الذكاء الاصطناعي قوة نافعة للمجتمع؟ | — | — | none |
 | 108 | en | Building Got Cheap. Being Wrong Didn’t. | — | — | none |
 | 109 | en | Government AI Is Scaling. Government Authority Isn’t. | — | 2 Enterprise AI | override |
+| 110 | en | Government Doesn’t Need More AI. It Needs Better Reasons to Use It. | — | 2 Enterprise AI | override |
+| 111 | ar | المركز الوطني للمهارات والجامعات السعودية: من مواءمة المخرجات إلى بناء القدرات | — | 1 Higher education | override |
 | N4 | en | What Holds Back DevOps in Saudi Software Teams | institutional-and-national-capabilities | 3 National capability | from collection |
 | N5 | en | When AI Writes the Code, Govern the Specification | evidence-and-verification | — | from collection |
 | N6 | en | What Saudi Software Engineering Programs Still Leave Out | evidence-and-verification | 1 Higher education | override |
